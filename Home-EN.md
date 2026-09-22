@@ -11,8 +11,8 @@ Go directly to the **[SELECTION GUIDE](KEUZE-TOETS-EN)** for **[tests](KEUZE-TOE
 <table>
 <tr>
   <th></th>
-  <th>Designing</th>
-  <th>Analyzing</th>
+  <th>Design</th>
+  <th>Analyse</th>
   <th>Other</th>
 </tr>
 <tr>
