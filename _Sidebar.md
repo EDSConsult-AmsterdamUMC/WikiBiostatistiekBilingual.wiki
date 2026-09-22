@@ -27,7 +27,7 @@
 
 #### Statistische maten / Statistical measures
 - [gemiddelde en mediaan](Gemiddelde-en-mediaan) / [Mean and median](Gemiddelde-en-mediaan-EN)
-- [standaardfout / standard error](Standaardfout-standard-error) / [Standard error](Standaardfout-standard-error-EN)
+- [standaardfout](Standaardfout-standard-error) / [Standard error](Standaardfout-standard-error-EN)
 - [betrouwbaarheidsinterval](Betrouwbaarheidsinterval) / [Confidence interval](Betrouwbaarheidsinterval-EN)
 - [effectmaten](Effect-maten) / [Effect measures](Effect-maten-EN)
 - [proporties](Proporties) / [Proportions](Proporties-EN)
