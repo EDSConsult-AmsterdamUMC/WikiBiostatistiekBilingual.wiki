@@ -10,13 +10,13 @@ Deze pagina lezen in het [Nederlands](Wilcoxon-signed-rank-toets).
 - [Where do I find the Wilcoxon signed-rank test in SPSS?](#where-do-i-find-the-wilcoxon-signed-rank-test-in-spss)
 - [References](#references)
 
-The Wilcoxon signed-rank test is a non-parametric test for comparing a (semi-)continuous variable between two [paired](KEUZE-TOETS-EN#heb-ik-gepaarde-of-ongepaarde-data) groups.
+The Wilcoxon signed-rank test is a non-parametric test for comparing a (semi-)continuous variable between two [paired](KEUZE-TOETS-EN#do-i-have-paired-or-unpaired-data) groups.
 
 ## When do I use the Wilcoxon signed-rank test?
 
 If you want to test whether the values of a twice-measured, paired, (semi-)continuous variable differ, you can use the Wilcoxon signed-rank test. For example, if you want to test whether the results of two CT scans of a patient differ from each other.
 
-The Wilcoxon signed-rank test is often used as an alternative to the [paired t-test](T-toets-EN), because the Wilcoxon signed-rank test does not assume normally distributed data. The test may always be used, for all [ordinal](KEUZE-TOETS-EN#van-welk-type-is-mijn-uitkomstmaat) data.
+The Wilcoxon signed-rank test is often used as an alternative to the [paired t-test](T-toets-EN), because the Wilcoxon signed-rank test does not assume normally distributed data. The test may always be used, for all [ordinal](KEUZE-TOETS-EN#ordinal-variables) data.
 
 Example of the use of the Wilcoxon signed-rank test:
 

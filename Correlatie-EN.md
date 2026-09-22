@@ -37,7 +37,7 @@ You can find this correlation technique in SPSS under Analyze -> Correlate -> Bi
 
 ### When do I use Spearman's rank correlation?
 
-The variables X and Y are not always continuous in nature. If both, or one, of the variables is not continuous (but [discrete ordinal](KEUZE-TOETS-EN#van-welk-type-is-mijn-data)) in nature, a Pearson correlation cannot be calculated. In that case, you can best express the association between X and Y as a Spearman rank correlation. The Spearman rank correlation coefficient is essentially equal to the Pearson correlation coefficient, calculated on the ranks of the data. The Spearman correlation is also a good alternative to the Pearson correlation when your dataset contains outliers. By replacing the data with ranks, outliers are given much less weight than when calculating the Pearson correlation.
+The variables X and Y are not always continuous in nature. If both, or one, of the variables is not continuous (but [discrete ordinal](KEUZE-TOETS-EN#what-type-is-my-data)) in nature, a Pearson correlation cannot be calculated. In that case, you can best express the association between X and Y as a Spearman rank correlation. The Spearman rank correlation coefficient is essentially equal to the Pearson correlation coefficient, calculated on the ranks of the data. The Spearman correlation is also a good alternative to the Pearson correlation when your dataset contains outliers. By replacing the data with ranks, outliers are given much less weight than when calculating the Pearson correlation.
 
 ### Where do I find Spearman's rank correlation in SPSS?
 

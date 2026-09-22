@@ -21,7 +21,7 @@ Deze pagina lezen in het [Nederlands](Intraclass-correlatie-coefficient).
 - [How can I compare 2 ICCs with each other?](#how-can-i-compare-2-iccs-with-each-other)
 - [References](#references)
 
-The intraclass correlation coefficient (ICC) is used to quantify the degree of agreement between two (or more) repeatedly measured values on a [(semi-)continuous scale](KEUZE-TOETS-EN#van-welk-type-is-mijn-data). For example, when looking at the extent to which radiologists detect the same number of microbleeds when assessing a brain MRI. The ICC is a generalization of [Cohen's kappa](Cohen's-kappa-EN) (in which agreement is examined for the assessment of a [dichotomous or ordinal](KEUZE-TOETS-EN#van-welk-type-is-mijn-data) value).
+The intraclass correlation coefficient (ICC) is used to quantify the degree of agreement between two (or more) repeatedly measured values on a [(semi-)continuous scale](KEUZE-TOETS-EN#what-type-is-my-data). For example, when looking at the extent to which radiologists detect the same number of microbleeds when assessing a brain MRI. The ICC is a generalization of [Cohen's kappa](Cohen's-kappa-EN) (in which agreement is examined for the assessment of a [dichotomous or ordinal](KEUZE-TOETS-EN#what-type-is-my-data) value).
 
 ## Why is an 'ordinary' correlation coefficient not sufficient for assessing agreement?
 

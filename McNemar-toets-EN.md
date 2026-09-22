@@ -13,7 +13,7 @@ Deze pagina lezen in het [Nederlands](McNemar-toets).
 - [Where do I find McNemar's test in SPSS?](#where-do-i-find-mcnemars-test-in-spss)
 - [References](#references)
 
-McNemar's test is a test for comparing [paired](KEUZE-TOETS-EN#heb-ik-gepaarde-of-ongepaarde-data) proportions. For example, when comparing a before and an after measurement. The test is also known as McNemar's test of symmetry or the McNemar symmetry chi-square test, because it examines whether the cells of the 2x2 table are symmetrically distributed.
+McNemar's test is a test for comparing [paired](KEUZE-TOETS-EN#do-i-have-paired-or-unpaired-data) proportions. For example, when comparing a before and an after measurement. The test is also known as McNemar's test of symmetry or the McNemar symmetry chi-square test, because it examines whether the cells of the 2x2 table are symmetrically distributed.
 
 If the two measurements are not paired (but determined in different groups of patients), the [Chi-kwadraat toets](Chi-kwadraat-toets-EN) or [Fisher's exact toets](Fisher's-exact-toets-EN) is used to compare proportions.
 

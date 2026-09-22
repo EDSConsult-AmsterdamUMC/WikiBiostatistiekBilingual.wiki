@@ -21,7 +21,7 @@ De Mann-Whitney U toets (ook wel Mann–Whitney–Wilcoxon, Wilcoxon rank-sum to
 
 Als je wilt toetsen of de waardes van een (semi-)continue variable verschillen tussen twee aparte groepen kun je de Mann-Whitney U toets gebruiken. Bijvoorbeeld als je wilt testen of het aantal behandelde lesies verschilt tussen twee armen van een studie.
 
-De Mann-Whitney U toets wordt vaak gebruikt als alternatief voor de [ongepaarde t-toets](T-toets), omdat de Mann-Whitney geen normaal verdeelde data veronderstelt. De Mann-Whitney U toets mag altijd gebruikt worden, voor alle [ordinale](KEUZE-TOETS#van-welk-type-is-mijn-uitkomstmaat) data. Als de data toch normaal verdeeld zijn, zal de Mann-Whitney iets minder [power](Poweranalyse) hebben dan de [ongepaarde t-toets](T-toets) om een verschil tussen de twee groepen te bemerken. 
+De Mann-Whitney U toets wordt vaak gebruikt als alternatief voor de [ongepaarde t-toets](T-toets), omdat de Mann-Whitney geen normaal verdeelde data veronderstelt. De Mann-Whitney U toets mag altijd gebruikt worden, voor alle [ordinale](KEUZE-TOETS#ordinale-variabelen) data. Als de data toch normaal verdeeld zijn, zal de Mann-Whitney iets minder [power](Poweranalyse) hebben dan de [ongepaarde t-toets](T-toets) om een verschil tussen de twee groepen te bemerken. 
 
 Voorbeeld van het gebruik van de Mann-Whitney U toets:
 

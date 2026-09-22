@@ -18,7 +18,7 @@ Deze pagina lezen in het [Nederlands](T-toets).
   - [When do I use the one sample t-test?](#when-do-i-use-the-one-sample-t-test)
 - [Where do I find the t-test in SPSS?](#where-do-i-find-the-t-test-in-spss)
 
-The t-test is a parametric test for testing hypotheses about the means of (semi-)continuous data. The most commonly used t-test is the [unpaired t-test](T-toets-EN#ongepaarde-t-toets). This test compares the means of 2 independent groups. For [paired](KEUZE-TOETS-EN#heb-ik-gepaarde-of-ongepaarde-data) groups there is the [paired t-test](T-toets-EN#gepaarde-t-toets), and for hypotheses about the mean in 1 group there is the [one sample t-test](T-toets-EN#one-sample-t-toets).
+The t-test is a parametric test for testing hypotheses about the means of (semi-)continuous data. The most commonly used t-test is the [unpaired t-test](T-toets-EN#ongepaarde-t-toets). This test compares the means of 2 independent groups. For [paired](KEUZE-TOETS-EN#do-i-have-paired-or-unpaired-data) groups there is the [paired t-test](T-toets-EN#gepaarde-t-toets), and for hypotheses about the mean in 1 group there is the [one sample t-test](T-toets-EN#one-sample-t-toets).
 
 # Unpaired t-test
 
@@ -83,7 +83,7 @@ Here the guidelines are not black and white. You can take into account what your
 
 ## When do I use the paired t-test?
 
-If you want to test whether the means of a variable measured twice, [paired](KEUZE-TOETS-EN#heb-ik-gepaarde-of-ongepaarde-data), are equal to each other, you can use the paired t-test. For example, if you want to test whether blood values differ before and after administering a medication.
+If you want to test whether the means of a variable measured twice, [paired](KEUZE-TOETS-EN#do-i-have-paired-or-unpaired-data), are equal to each other, you can use the paired t-test. For example, if you want to test whether blood values differ before and after administering a medication.
 
 The paired t-test assumes that the difference between two paired measurements is normally distributed (more precisely: that the sampling distribution of mean differences is normally distributed). To assess whether your data is suitable for a paired t-test, you can calculate the difference between the two measurements for each pair and plot the histogram. Testing the normality of your data with a formal test, such as the Kolmogorov-Smirnov test, is discouraged in this context <https://doi.org/10.1111/j.1365-2230.2006.02206.x>. The larger the sample, the less you need to worry - thanks to the central limit theorem - about the normality of the data. [This blog post](https://statisticsbyjim.com/basics/central-limit-theorem/) explains what the central limit theorem is and why it is relevant here.
 

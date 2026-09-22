@@ -16,7 +16,7 @@ De Wilcoxon signed-rank toets is een niet-parametrische toets voor het vergelijk
 
 Als je wilt toetsen of de waardes een van twee maal gemeten, gepaarde, (semi-)continue variabele verschillen, kun je de Wilcoxon signed-rank toets gebruiken. Bijvoorbeeld als je wilt testen of de resultaten twee CT scans van een patiënt van elkaar verschillen.
 
-De Wilcoxon signed rank toets wordt vaak gebruikt als alternatief voor de [gepaarde t-toets](T-toets), omdat de Wilcoxon signed rank toets geen normaal verdeelde data veronderstelt. De toets mag altijd gebruikt worden, voor alle [ordinale](KEUZE-TOETS#van-welk-type-is-mijn-uitkomstmaat) data. 
+De Wilcoxon signed rank toets wordt vaak gebruikt als alternatief voor de [gepaarde t-toets](T-toets), omdat de Wilcoxon signed rank toets geen normaal verdeelde data veronderstelt. De toets mag altijd gebruikt worden, voor alle [ordinale](KEUZE-TOETS#ordinale-variabelen) data. 
 
 Voorbeeld van het gebruik van de Wilcoxon signed-rank toets:
 

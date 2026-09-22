@@ -13,7 +13,7 @@ Deze pagina lezen in het [Nederlands](Friedman-toets).
 - [The Friedman test does not work with missing data. What now?](#the-friedman-test-does-not-work-with-missing-data-what-now)
 - [References](#references)
 
-The Friedman test is a non-parametric test for comparing a (semi-)continuous variable between more than two [paired](KEUZE-TOETS-EN#heb-ik-gepaarde-of-ongepaarde-data) groups.
+The Friedman test is a non-parametric test for comparing a (semi-)continuous variable between more than two [paired](KEUZE-TOETS-EN#do-i-have-paired-or-unpaired-data) groups.
 
 ## When do I use the Friedman test?
 

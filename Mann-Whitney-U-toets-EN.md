@@ -15,13 +15,13 @@ Deze pagina lezen in het [Nederlands](Mann-Whitney-U-toets).
 - [Where do I find the Mann-Whitney U test in SPSS?](#where-do-i-find-the-mann-whitney-u-test-in-spss)
 - [References](#references)
 
-The Mann-Whitney U test (also known as Mann–Whitney–Wilcoxon, Wilcoxon rank-sum test, or Wilcoxon–Mann–Whitney test) is a non-parametric test for comparing a (semi-)continuous variable between two independent ([unpaired](KEUZE-TOETS-EN#heb-ik-gepaarde-of-ongepaarde-data)) groups.
+The Mann-Whitney U test (also known as Mann–Whitney–Wilcoxon, Wilcoxon rank-sum test, or Wilcoxon–Mann–Whitney test) is a non-parametric test for comparing a (semi-)continuous variable between two independent ([unpaired](KEUZE-TOETS-EN#do-i-have-paired-or-unpaired-data)) groups.
 
 ## When do I use the Mann-Whitney U test?
 
 If you want to test whether the values of a (semi-)continuous variable differ between two separate groups, you can use the Mann-Whitney U test. For example, if you want to test whether the number of treated lesions differs between two arms of a study.
 
-The Mann-Whitney U test is often used as an alternative to the [unpaired t-test](T-toets-EN), because the Mann-Whitney test does not assume normally distributed data. The Mann-Whitney U test may always be used, for all [ordinal](KEUZE-TOETS-EN#van-welk-type-is-mijn-uitkomstmaat) data. If the data are in fact normally distributed, the Mann-Whitney will have slightly less [power](Poweranalyse-EN) than the [unpaired t-test](T-toets-EN) to detect a difference between the two groups.
+The Mann-Whitney U test is often used as an alternative to the [unpaired t-test](T-toets-EN), because the Mann-Whitney test does not assume normally distributed data. The Mann-Whitney U test may always be used, for all [ordinal](KEUZE-TOETS-EN#ordinal-variables) data. If the data are in fact normally distributed, the Mann-Whitney will have slightly less [power](Poweranalyse-EN) than the [unpaired t-test](T-toets-EN) to detect a difference between the two groups.
 
 Example of the use of the Mann-Whitney U test:
 

@@ -19,7 +19,7 @@ Deze pagina lezen in het [Nederlands](Associatiematen-2x2-tabel).
 - [Can I interpret an OR as an RR?](#can-i-interpret-an-or-as-an-rr)
 - [Additional resources](#additional-resources)
 
-An association between two [dichotomous/binary variables](KEUZE-TOETS-EN#binaire-variabelen) can be represented as a 2x2 cross-tabulation (*contingency table*). There are various ways to quantify such associations.
+An association between two [dichotomous/binary variables](KEUZE-TOETS-EN#binary-variables) can be represented as a 2x2 cross-tabulation (*contingency table*). There are various ways to quantify such associations.
 
 ## Relative risk
 

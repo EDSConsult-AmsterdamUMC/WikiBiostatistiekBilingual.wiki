@@ -4,7 +4,7 @@ Deze pagina lezen in het [Nederlands](Home).
 
 This wiki provides answers to frequently asked questions about statistics in medical research.
 
-Go directly to the **[SELECTION GUIDE](KEUZE-TOETS-EN)** for **[tests](KEUZE-TOETS-EN#schema-welke-toets-bij-welke-vergelijking)** or **[associations](KEUZE-TOETS-EN#schema-welke-analyse-bij-welke-associatie)**</big> or start your search via the overview below.
+Go directly to the **[SELECTION GUIDE](KEUZE-TOETS-EN)** for **[tests](KEUZE-TOETS-EN#schema-which-test-for-which-comparison)** or **[associations](KEUZE-TOETS-EN#schema-which-analysis-for-which-association)**</big> or start your search via the overview below.
 
 <big> **Overview of topics** </big>
 
@@ -42,13 +42,13 @@ Go directly to the **[SELECTION GUIDE](KEUZE-TOETS-EN)** for **[tests](KEUZE-TOE
 </tr>
 <tr>
   <th>Statistical measures</th>
-  <th><a href="KEUZE-TOETS-EN#schema-welke-analyse-bij-welke-associatie">Association measures</a></th>
-  <th><a href="KEUZE-TOETS-EN#schema-welke-toets-bij-welke-vergelijking">Standard tests</a></th>
+  <th><a href="KEUZE-TOETS-EN#schema-which-analysis-for-which-association">Association measures</a></th>
+  <th><a href="KEUZE-TOETS-EN#schema-which-test-for-which-comparison">Standard tests</a></th>
   <th>Regression analysis</th>
 </tr>
 <tr>
   <td><ul>
-<li><a href="KEUZE-TOETS-EN#van-welk-type-is-mijn-data">types of data</a></li>
+<li><a href="KEUZE-TOETS-EN#what-type-is-my-data">types of data</a></li>
 <li><a href="Gemiddelde-en-mediaan-EN">mean and median</a></li>
 <li><a href="Standaardfout-standard-error-EN">standard error</a></li>
 <li><a href="Betrouwbaarheidsinterval-EN">confidence interval</a></li>
