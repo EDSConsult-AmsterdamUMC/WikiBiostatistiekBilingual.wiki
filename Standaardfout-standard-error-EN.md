@@ -2,7 +2,8 @@
 
 Deze pagina lezen in het [Nederlands](Standaardfout-standard-error).
 
-> **Author:** dr. ir. N. van Geloven
+> **Author:** dr. ir. N. van Geloven  
+> [Auteurschap](Auteurschap-EN)
 
 The standard error of an estimate indicates the precision of that estimate. The standard error (SE) is used to indicate how certain you are of an estimated value. Formally, the value represents the spread (standard deviation) of the estimate if there were multiple samples, with the estimate being made again for each sample.
 

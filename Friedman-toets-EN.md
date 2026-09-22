@@ -2,7 +2,8 @@
 
 Deze pagina lezen in het [Nederlands](Friedman-toets).
 
-> **Author:** ir. N. van Geloven
+> **Author:** ir. N. van Geloven  
+> [Auteurschap](Auteurschap-EN)
 
 ## Contents
 

@@ -2,7 +2,8 @@
 
 Read this page in [English](McNemar-toets-EN).
 
-> **Auteur:** dr. ir. N. van Geloven
+> **Auteur:** dr. ir. N. van Geloven  
+> [Auteurschap op deze site](Auteurschap)
 
 ## Inhoud
 

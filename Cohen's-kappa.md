@@ -3,7 +3,8 @@
 Read this page in [English](Cohen's-kappa-EN).
 
 > **Auteur:** prof.dr. R.J. de Haan  
-> **Co-auteur:** dr. ir. N van Geloven
+> **Co-auteur:** dr. ir. N van Geloven  
+> [Auteurschap op deze site](Auteurschap)
 
 ## Inhoud
 

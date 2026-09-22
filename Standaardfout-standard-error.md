@@ -2,7 +2,8 @@
 
 Read this page in [English](Standaardfout-standard-error-EN).
 
-> **Auteur:** dr. ir. N. van Geloven
+> **Auteur:** dr. ir. N. van Geloven  
+> [Auteurschap op deze site](Auteurschap)
 
 De standaardfout van een schatting geeft de precisie van die schatting weer. De standaardfout (Engels: standard error (SE)) wordt gebruikt om aan te geven hoe zeker je bent van een geschatte waarde. Formeel geeft de waarde de spreiding (standaarddeviatie) van de schatting weer als er meerdere samples zouden zijn, waarbij er bij iedere sample opnieuw de schatting gemaakt wordt. 
 

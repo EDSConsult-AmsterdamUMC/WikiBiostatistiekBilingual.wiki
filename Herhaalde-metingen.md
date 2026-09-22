@@ -3,7 +3,8 @@
 Read this page in [English](Herhaalde-metingen-EN).
 
 > **Auteur:** dr. ir. N van Geloven  
-> **Co-auteur:** prof. dr. A.H. Zwinderman
+> **Co-auteur:** prof. dr. A.H. Zwinderman  
+> [Auteurschap op deze site](Auteurschap)
 
 ## Inhoud
 

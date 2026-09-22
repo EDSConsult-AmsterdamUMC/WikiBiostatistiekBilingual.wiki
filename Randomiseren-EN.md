@@ -3,7 +3,8 @@
 Deze pagina lezen in het [Nederlands](Randomiseren).
 
 > **Author:** dr. J.M. Binnekade  
-> **Co-author:** dr. ir. N. van Geloven
+> **Co-author:** dr. ir. N. van Geloven  
+> [Auteurschap](Auteurschap-EN)
 
 ## Contents
 

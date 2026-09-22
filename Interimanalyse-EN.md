@@ -2,7 +2,8 @@
 
 Deze pagina lezen in het [Nederlands](Interimanalyse).
 
-> **Author:** dr. ir. N van Geloven
+> **Author:** dr. ir. N van Geloven  
+> [Auteurschap](Auteurschap-EN)
 
 An interim analysis is an intermediate analysis of the study data.
 

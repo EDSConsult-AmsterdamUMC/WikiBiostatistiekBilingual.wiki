@@ -3,7 +3,8 @@
 Read this page in [English](Intraclass-correlatie-coefficient-EN).
 
 > **Auteur:** dr. ir. N. van Geloven  
-> **Co-auteur:** Prof.dr. P.M.M. Bossuyt
+> **Co-auteur:** Prof.dr. P.M.M. Bossuyt  
+> [Auteurschap op deze site](Auteurschap)
 
 ## Inhoud
 

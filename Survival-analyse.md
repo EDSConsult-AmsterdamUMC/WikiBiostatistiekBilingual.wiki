@@ -3,7 +3,8 @@
 Read this page in [English](Survival-analyse-EN).
 
 > **Auteur:** dr. ir. N van Geloven  
-> **Co-auteur:** dr. R.B. Geskus
+> **Co-auteur:** dr. R.B. Geskus  
+> [Auteurschap op deze site](Auteurschap)
 
 ## Inhoud
 

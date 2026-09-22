@@ -2,7 +2,8 @@
 
 Read this page in [English](Lineaire-regressie-EN).
 
-> **Auteur:** prof dr R.J. de Haan
+> **Auteur:** prof dr R.J. de Haan  
+> [Auteurschap op deze site](Auteurschap)
 
 ## Inhoud
 

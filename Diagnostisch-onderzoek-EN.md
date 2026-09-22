@@ -3,7 +3,8 @@
 Deze pagina lezen in het [Nederlands](Diagnostisch-onderzoek).
 
 > **Author:** M. Soete  
-> **Co-author:** dr. ir. N van Geloven
+> **Co-author:** dr. ir. N van Geloven  
+> [Auteurschap](Auteurschap-EN)
 
 ## Contents
 

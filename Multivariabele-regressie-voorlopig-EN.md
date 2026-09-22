@@ -3,7 +3,8 @@
 Deze pagina lezen in het [Nederlands](Multivariabele-regressie-voorlopig).
 
 > **Author:** dr. M.D.J. Wolvers  
-> **Co-author:** Jeroen Hoogland en Nan van Geloven
+> **Co-author:** Jeroen Hoogland en Nan van Geloven  
+> [Auteurschap](Auteurschap-EN)
 
 ## Contents
 

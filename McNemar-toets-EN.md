@@ -2,7 +2,8 @@
 
 Deze pagina lezen in het [Nederlands](McNemar-toets).
 
-> **Author:** dr. ir. N. van Geloven
+> **Author:** dr. ir. N. van Geloven  
+> [Auteurschap](Auteurschap-EN)
 
 ## Contents
 
