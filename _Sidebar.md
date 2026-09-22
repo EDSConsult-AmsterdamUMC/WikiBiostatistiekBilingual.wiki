@@ -14,7 +14,7 @@
 - [Equivalentie design](Equivalentie-design) / [Equivalence design](Equivalentie-design-EN)
 - [Interimanalyse](Interimanalyse) / [Interim analysis](Interimanalyse-EN)
 
-#### Analyseren / Analysis
+#### Analyseren / Analyse
 - [Statistiek rapporteren](Statistiek-rapporteren) / [Reporting statistics](Statistiek-rapporteren-EN)
 - [Grafieken](Grafieken) / [Charts](Grafieken-EN)
 - [Outliers](Outliers) / [Outliers](Outliers-EN)
