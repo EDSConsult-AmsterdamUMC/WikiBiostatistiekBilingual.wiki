@@ -16,7 +16,7 @@ In both models, however, the estimated parameters always remain somewhat removed
 
 You will find multinomial logistic regression in SPSS under Analyze -> Regression -> Multinomial Logistic. See, for example, this [annotated output](https://stats.idre.ucla.edu/spss/output/multinomial-logistic-regression/) from UCLA for an explanation of how to interpret the output of this procedure.
 
-## How do I perform multinomial logistic regression in [R](Statistische-software-EN#r)?
+## How do I perform multinomial logistic regression in R?
 
 In [R](Statistische-software-EN#r) you can, for example, use the function 'multinom' in the package 'nnet' to perform a multinomial logistic regression.
 

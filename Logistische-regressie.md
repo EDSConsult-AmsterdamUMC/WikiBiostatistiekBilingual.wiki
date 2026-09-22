@@ -21,7 +21,7 @@ Read this page in [English](Logistische-regressie-EN).
 - [Ik krijg een hele grote odds ratio uit mijn logistische regressie, wat kan er mis zijn?](#ik-krijg-een-hele-grote-odds-ratio-uit-mijn-logistische-regressie-wat-kan-er-mis-zijn)
 - [Ik wil een logistische regressie doen op een dataset met gematchte patiënten, hoe doe ik dat in SPSS?](#ik-wil-een-logistische-regressie-doen-op-een-dataset-met-gematchte-patiënten-hoe-doe-ik-dat-in-spss)
 - [Het effect van een scheef verdeelde voorspeller is anders in een logistisch model dan in een Mann-Whitney-test, wat nu?](#het-effect-van-een-scheef-verdeelde-voorspeller-is-anders-in-een-logistisch-model-dan-in-een-mann-whitney-test-wat-nu)
-- [Komt univariabele logistische regressie overeen met een [Chi-kwadraat toets](Chi-kwadraat-toets)?](#komt-univariabele-logistische-regressie-overeen-met-een-chi-kwadraat-toetschi-kwadraat-toets)
+- [Komt univariabele logistische regressie overeen met een Chi-kwadraat toets?](#komt-univariabele-logistische-regressie-overeen-met-een-chi-kwadraat-toets)
 - [Waar vind ik logistische regressie in SPSS?](#waar-vind-ik-logistische-regressie-in-spss)
 - [Hoeveel variabelen mag ik meegeven aan mijn model?](#hoeveel-variabelen-mag-ik-meegeven-aan-mijn-model)
 - [Referenties](#referenties)
@@ -484,7 +484,7 @@ De verschillen tussen beide analyses zouden inderdaad veroorzaakt kunnen worden 
 
 Om te controleren of de 'iedere dag is evenveel extra risico'-aanname in het logistisch model inderdaad het verschil tussen beide analyses verklaart, zou je het volgende kunnen doen: maak een nieuwe variabele aan die de ranknummers van de opnameduur bevat (zie bijvoorbeeld deze [instructie](https://statistics.laerd.com/spss-tutorials/ranking-data-in-spss-statistics.php)). Geef deze rank-variabele mee aan een logistische regressie. Wanneer deze 'rank-regressie' wel overeenkomt in conclusie met de Mann-Whitney, dan is dat aanleiding te denken dat de 'iedere dag is evenveel extra risico' aanname niet klopt. Let op, deze analyse is alleen ter controle, het is niet zaligmakend omdat de resulterende OR een 'extra risico per ranknummer' geeft en dergelijke informatie is niet te generaliseren naar andere populaties / patiënten. Je zou - indien je toch graag een multivariabele logistische regressie doet - een transformatie van de ligdag variabele kunnen overwegen. Bijv. een log-transformatie. Kijk of je met die log transformatie beter passende informatie krijgt.
 
-## Komt univariabele logistische regressie overeen met een [Chi-kwadraat toets](Chi-kwadraat-toets)?
+## Komt univariabele logistische regressie overeen met een Chi-kwadraat toets?
 
 *Op zoek naar risicofactoren voor het ontstaan van PSC wil ik de frequentie van het optreden van een risicofactor (roken) in de PSC groep vergelijken met de controle groep, en vervolgens corrigeren voor mogelijke interacterende variabelen door middel van multivariabele logistische regressie analyse. In eerste instantie had ik voor de analyse naar risicofactoren een [Chi-kwadraat toets](Chi-kwadraat-toets) gedaan. Maar aangezien je met een univariabele logistische regressie in principe hetzelfde test, en ik verder ga met een mutivariabel model, heb ik besloten in plaatst van chi2 een univariabele logistische regressie te doen. Echter als ik uitkomsten van beide toetsen met elkaar vergelijk, valt op dat de [OR](Associatiematen-2x2-tabel#odds-ratio) en 95 [CI](Betrouwbaarheidsinterval) gelijk zijn, maar dat de p-waarde verschilt tussen beide testen. Hoe valt dit te verklaren?*
 

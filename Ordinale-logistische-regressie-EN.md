@@ -8,7 +8,7 @@ An ordinal logistic regression model is used to analyze the effect of predictors
 
 You will find ordinal logistic regression in SPSS under Analyze -> Regression -> Ordinal. See, for example, this [annotated output](https://stats.oarc.ucla.edu/spss/output/ordered-logistic-regression/) from UCLA for an explanation of how to interpret the output of this procedure.
 
-## How do I perform ordinal logistic regression in [R](Statistische-software-EN#r)?
+## How do I perform ordinal logistic regression in R?
 
 In [R](Statistische-software-EN#r) you can, for example, use the function 'lrm' in the package 'Design' to perform a multinomial logistic regression.
 

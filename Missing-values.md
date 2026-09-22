@@ -8,7 +8,7 @@ Read this page in [English](Missing-values-EN).
 
 - [Welke soorten missing values zijn er?](#welke-soorten-missing-values-zijn-er)
 - [Kan een GLM missende waarden aan?](#kan-een-glm-missende-waarden-aan)
-- [Hoe houden een [mixed model](Herhaalde-metingen#linear-mixed-model) en een GEE-analyse rekening met missende waarden?](#hoe-houden-een-mixed-modelherhaalde-metingenlinear-mixed-model-en-een-gee-analyse-rekening-met-missende-waarden)
+- [Hoe houden een mixed model en een GEE-analyse rekening met missende waarden?](#hoe-houden-een-mixed-model-en-een-gee-analyse-rekening-met-missende-waarden)
 - [Van hoeveel % van mijn patiënten moet de data compleet zijn om imputeren te rechtvaardigen?](#van-hoeveel-van-mijn-patiënten-moet-de-data-compleet-zijn-om-imputeren-te-rechtvaardigen)
 - [Welk programma kan ik het beste gebruiken om mijn missende data te imputeren?](#welk-programma-kan-ik-het-beste-gebruiken-om-mijn-missende-data-te-imputeren)
 - [Referenties](#referenties)
@@ -27,7 +27,7 @@ In het algemeen worden er drie typen missing values onderscheiden:
 
 Een GLM kan je wel uitvoeren wanneer je missende waarden hebt, maar hij neemt daarbij alleen de patiënten mee die geen missende waarden hebben. Het is dus belangrijk om te weten in hoeveel % van je patiënten de data niet compleet zijn. Als dit een zeer klein deel is en de patiënten met missende waardes zijn naar verwachting volledig vergelijkbaar met patiënten zonder missende waarden (MCAR), kun je gewoon een GLM toepassen. Zo niet, dan kun je de data wellicht imputeren of uitwijken naar een ander model die beter om kan gaan met missende waardes (bijvoorbeeld een [mixed model in geval van herhaalde metingen](Herhaalde-metingen#linear-mixed-model)).
 
-## Hoe houden een [mixed model](Herhaalde-metingen#linear-mixed-model) en een GEE-analyse rekening met missende waarden?
+## Hoe houden een mixed model en een GEE-analyse rekening met missende waarden?
 
 *Ik heb vernomen dat een mixed model en een GEE-analyse al automatisch om kunnen gaan met missings/drop out. Welke methode wordt hier dan precies toegepast en wordt hierin dan ook ‘gecorrigeerd’ voor selectieve uitval (missings at random (MAR))?* 
 

@@ -21,7 +21,7 @@ Deze pagina lezen in het [Nederlands](Logistische-regressie).
 - [I get a very large odds ratio from my logistic regression, what could be wrong?](#i-get-a-very-large-odds-ratio-from-my-logistic-regression-what-could-be-wrong)
 - [I want to perform a logistic regression on a dataset with matched patients, how do I do that in SPSS?](#i-want-to-perform-a-logistic-regression-on-a-dataset-with-matched-patients-how-do-i-do-that-in-spss)
 - [The effect of a skewed predictor is different in a logistic model than in a Mann-Whitney test, what now?](#the-effect-of-a-skewed-predictor-is-different-in-a-logistic-model-than-in-a-mann-whitney-test-what-now)
-- [Does univariable logistic regression correspond to a [Chi-kwadraat toets](Chi-kwadraat-toets-EN)?](#does-univariable-logistic-regression-correspond-to-a-chi-kwadraat-toetschi-kwadraat-toets-en)
+- [Does univariable logistic regression correspond to a Chi-kwadraat toets?](#does-univariable-logistic-regression-correspond-to-a-chi-kwadraat-toets)
 - [Where do I find logistic regression in SPSS?](#where-do-i-find-logistic-regression-in-spss)
 - [How many variables am I allowed to include in my model?](#how-many-variables-am-i-allowed-to-include-in-my-model)
 - [References](#references)
@@ -484,7 +484,7 @@ The differences between the two analyses could indeed be caused by the skewness 
 
 To check whether the 'every day gives an equal amount of extra risk' assumption in the logistic model indeed explains the difference between the two analyses, you could do the following: create a new variable containing the rank numbers of the admission duration (see, for example, this [instruction](https://statistics.laerd.com/spss-tutorials/ranking-data-in-spss-statistics.php)). Enter this rank variable into a logistic regression. If this 'rank regression' does agree in conclusion with the Mann-Whitney test, that is reason to think that the 'every day gives an equal amount of extra risk' assumption is not correct. Note that this analysis is only for checking purposes — it is not a cure-all, because the resulting OR gives an 'extra risk per rank number', and such information cannot be generalized to other populations/patients. If you would still like to do a multivariable logistic regression, you could consider a transformation of the length-of-stay variable, for example a log transformation. Check whether that log transformation gives you better-fitting information.
 
-## Does univariable logistic regression correspond to a [Chi-kwadraat toets](Chi-kwadraat-toets-EN)?
+## Does univariable logistic regression correspond to a Chi-kwadraat toets?
 
 *Searching for risk factors for the development of PSC, I want to compare the frequency of occurrence of a risk factor (smoking) in the PSC group with the control group, and then correct for possible interacting variables by means of a multivariable logistic regression analysis. Initially I had performed a [Chi-kwadraat toets](Chi-kwadraat-toets-EN) for the analysis of risk factors. But since a univariable logistic regression essentially tests the same thing, and I am going on to a multivariable model, I decided to do a univariable logistic regression instead of chi2. However, when I compare the outcomes of both tests, I notice that the [OR](Associatiematen-2x2-tabel-EN#odds-ratio) and 95% [CI](Betrouwbaarheidsinterval-EN) are the same, but the p-value differs between the two tests. How can this be explained?*
 

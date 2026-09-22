@@ -16,7 +16,7 @@ Bij beide modellen echter blijven de geschatte parameters altijd wat ver afstaan
 
 Je vindt multinomiale logistische regressie in SPSS onder Analyze -> Regression -> Multinomial Logistic. Zie bijvoorbeeld deze [annotated output](https://stats.idre.ucla.edu/spss/output/multinomial-logistic-regression/) van de UCLA voor uitleg hoe de output van deze procedure te interpreteren.
 
-## Hoe voer ik multinomiale logistische regressie uit in [R](Statistische-software#r)?
+## Hoe voer ik multinomiale logistische regressie uit in R?
 
 In [R](Statistische-software#r) kun je voor het uitvoeren van een multinomiale logistische regressie bijvoorbeeld gebruik maken van de functie 'multinom' in de package 'nnet'.
 

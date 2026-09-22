@@ -8,7 +8,7 @@ Deze pagina lezen in het [Nederlands](Missing-values).
 
 - [What types of missing values are there?](#what-types-of-missing-values-are-there)
 - [Can a GLM handle missing values?](#can-a-glm-handle-missing-values)
-- [How do a [mixed model](Herhaalde-metingen-EN#linear-mixed-model) and a GEE analysis account for missing values?](#how-do-a-mixed-modelherhaalde-metingen-enlinear-mixed-model-and-a-gee-analysis-account-for-missing-values)
+- [How do a mixed model and a GEE analysis account for missing values?](#how-do-a-mixed-model-and-a-gee-analysis-account-for-missing-values)
 - [For what percentage of my patients does the data need to be complete to justify imputation?](#for-what-percentage-of-my-patients-does-the-data-need-to-be-complete-to-justify-imputation)
 - [Which program is best to use for imputing my missing data?](#which-program-is-best-to-use-for-imputing-my-missing-data)
 - [Referenties](#referenties)
@@ -27,7 +27,7 @@ In general, three types of missing values are distinguished:
 
 You can indeed run a GLM when you have missing values, but it will then only include the patients who have no missing values. It is therefore important to know for what percentage of your patients the data are incomplete. If this is a very small proportion, and the patients with missing values are expected to be fully comparable to patients without missing values (MCAR), you can simply apply a GLM. If not, you could perhaps impute the data or switch to another model that can better handle missing values (for example a [mixed model in the case of repeated measures](Herhaalde-metingen-EN#linear-mixed-model)).
 
-## How do a [mixed model](Herhaalde-metingen-EN#linear-mixed-model) and a GEE analysis account for missing values?
+## How do a mixed model and a GEE analysis account for missing values?
 
 *I have heard that a mixed model and a GEE analysis can already automatically handle missing values/drop-out. What method is precisely applied here, and does this also 'correct' for selective drop-out (missing at random (MAR))?* 
 
