@@ -43,9 +43,7 @@ Voorbeeld van het gebuik van de Chi-kwadraat toets:
   <td align="center">0.12</td>
 </tr>
 <tr>
-  <td colspan="4" rowspan="2"><ul>
-<li>Variables are denoted as percentage (cases/n). **Group differences were tested with the chi-square test.</li>
-</ul></td>
+  <td colspan="4" rowspan="2">*Variables are denoted as percentage (cases/n). **Group differences were tested with the chi-square test.</td>
 </tr>
 </table>
 

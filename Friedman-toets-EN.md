@@ -43,9 +43,7 @@ Example of the use of the Friedman test:
   <td align="center">0.56</td>
 </tr>
 <tr>
-  <td colspan="6" rowspan="2"><ul>
-<li>Variables are denoted as median [min;max]. **Group differences were tested with the Friedman test.</li>
-</ul></td>
+  <td colspan="6" rowspan="2">*Variables are denoted as median [min;max]. **Group differences were tested with the Friedman test.</td>
 </tr>
 </table>
 

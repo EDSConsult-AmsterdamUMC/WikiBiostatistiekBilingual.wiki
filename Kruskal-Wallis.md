@@ -41,9 +41,7 @@ Stel je wilt testen of het aantal kinderen per gezin gelijk is in Nederland, Bel
   <td align="center">0.12</td>
 </tr>
 <tr>
-  <td colspan="6" rowspan="2"><ul>
-<li>Variables are denoted as median (25%th quartile ; 75%th quartile). **Group differences were tested with Kruskal Wallis.</li>
-</ul></td>
+  <td colspan="6" rowspan="2">*Variables are denoted as median (25%th quartile ; 75%th quartile). **Group differences were tested with Kruskal Wallis.</td>
 </tr>
 </table>
 

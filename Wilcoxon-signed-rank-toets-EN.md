@@ -37,9 +37,7 @@ Example of the use of the Wilcoxon signed-rank test:
   <td align="center">0.03</td>
 </tr>
 <tr>
-  <td colspan="4" rowspan="2"><ul>
-<li>Variables are denoted as median [inter quartile range]. **Differences between the two scans were tested with the Wilcoxon signed-rank test.</li>
-</ul></td>
+  <td colspan="4" rowspan="2">*Variables are denoted as median [inter quartile range]. **Differences between the two scans were tested with the Wilcoxon signed-rank test.</td>
 </tr>
 </table>
 

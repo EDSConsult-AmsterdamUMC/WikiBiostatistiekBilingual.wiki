@@ -47,9 +47,7 @@ Voorbeeld van het gebruik van de Mann-Whitney U toets:
   <td align="center">0.33</td>
 </tr>
 <tr>
-  <td colspan="4" rowspan="2"><ul>
-<li>Variables are denoted as median [inter quartile range]. **Group differences were tested with the Mann-Whitney U test.</li>
-</ul></td>
+  <td colspan="4" rowspan="2">*Variables are denoted as median [inter quartile range]. **Group differences were tested with the Mann-Whitney U test.</td>
 </tr>
 </table>
 

@@ -54,9 +54,7 @@ Example of the use of an unpaired t-test:
   <td align="center">0.33</td>
 </tr>
 <tr>
-  <td colspan="4" rowspan="2"><ul>
-<li>Variables are denoted as mean (SD). **Group differences were tested with the two sample unpaired t-test.</li>
-</ul></td>
+  <td colspan="4" rowspan="2">*Variables are denoted as mean (SD). **Group differences were tested with the two sample unpaired t-test.</td>
 </tr>
 </table>
 

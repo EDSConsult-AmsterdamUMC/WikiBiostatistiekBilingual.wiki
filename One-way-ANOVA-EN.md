@@ -41,9 +41,7 @@ Suppose you want to test whether the (10 log) CD4 count is equal for three arms 
   <td align="center">0.66</td>
 </tr>
 <tr>
-  <td colspan="5" rowspan="2"><ul>
-<li>Variables are denoted as mean (SD). **Group differences were tested with one-way ANOVA.</li>
-</ul></td>
+  <td colspan="5" rowspan="2">*Variables are denoted as mean (SD). **Group differences were tested with one-way ANOVA.</td>
 </tr>
 </table>
 ![](Figuur_ANOVA0.jpg)
