@@ -355,10 +355,7 @@ _See also [Power analysis (English)](<Power-analysis-(English)>), a pre-existing
 
 ---
 
-Back to the [Overview](Overzicht-EN) of all topics, or to [Choosing a test](KEUZE-TOETS-EN) for help picking a
-suitable test or analysis. Want to learn more about biostatistics? Follow the
-[AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Spotted something wrong, or want to
-contribute to the wiki? Get in [touch](Meeschrijven-EN) with us.
+Finished reading? You can go to the [Overview](Overzicht-EN) of all topics, or to [Choosing a test](KEUZE-TOETS-EN) for help picking a suitable test or analysis. Want to learn more about biostatistics? Then follow the [AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Did you find something on these pages that isn't correct? Does a link not work? Or would you like to contribute to the wiki? Then get in [touch](Meeschrijven-EN) with us.
 
 This biostatistics wiki is an initiative of the former statistics helpdesk of Amsterdam UMC, location AMC.
 Amsterdam UMC staff can request statistical support via
