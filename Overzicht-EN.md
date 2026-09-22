@@ -10,14 +10,14 @@ Deze pagina lezen in het [Nederlands](Overzicht).
 </tr>
 <tr>
   <td><ul>
-<li><a href="Poweranalyse-EN#wat-is-een-poweranalyse">what is a power analysis</a></li>
-<li><a href="Poweranalyse-EN#wanneer-heb-ik-een-power-analyse-nodig">when do I need a power analysis</a></li>
-<li><a href="Poweranalyse-EN#welke-software-is-beschikbaar-voor-power-analyse">what software is available for power analysis</a></li>
-<li><a href="Poweranalyse-EN#welke-informatie-heb-ik-nodig-voor-een-power-analyse">what information do I need</a></li>
-<li><a href="Poweranalyse-EN#waar-vind-ik-de-benodigde-informatie-voor-een-power-analyse">where do I find the information</a></li>
-<li><a href="Poweranalyse-EN#kan-ik-meerdere-uitkomstmaten-combineren-in-een-poweranalyse">multiple outcome measures</a></li>
-<li><a href="Poweranalyse-EN#wanneer-is-een-post-hoc-poweranalyse-zinvol">post hoc power analyses</a></li>
-<li><a href="Poweranalyse-EN#poweranalyse-in-specifieke-onderzoeksdesigns">specific study designs</a></li>
+<li><a href="Poweranalyse-EN">what is a power analysis</a></li>
+<li><a href="Poweranalyse-EN#when-do-i-need-a-power-analysis">when do I need a power analysis</a></li>
+<li><a href="Poweranalyse-EN#which-software-is-available-for-a-power-analysis">what software is available for power analysis</a></li>
+<li><a href="Poweranalyse-EN#what-information-do-i-need-for-a-power-analysis">what information do I need</a></li>
+<li><a href="Poweranalyse-EN#where-do-i-find-the-information-needed-for-a-power-analysis">where do I find the information</a></li>
+<li><a href="Poweranalyse-EN#can-i-combine-multiple-outcome-measures-in-a-power-analysis">multiple outcome measures</a></li>
+<li><a href="Poweranalyse-EN#when-is-a-post-hoc-power-analysis-useful">post hoc power analyses</a></li>
+<li><a href="Poweranalyse-EN#power-analysis-in-specific-study-designs">specific study designs</a></li>
 </ul></td>
   <td><ul>
 <li><a href="Fisher's-exact-toets-EN">Fisher's exact toets</a></li>
@@ -61,8 +61,8 @@ Deze pagina lezen in het [Nederlands](Overzicht).
 <li><a href="Mixed-effects-modellen-EN">mixed effects modellen</a></li>
 </ul></td>
   <td><ul>
-<li><a href="Survival-analyse-EN#kaplan-meier-analyse">Kaplan Meier</a></li>
-<li><a href="Survival-analyse-EN#cox-regressie">Cox regression</a></li>
+<li><a href="Survival-analyse-EN#when-do-i-use-a-kaplan-meier-analysis">Kaplan Meier</a></li>
+<li><a href="Survival-analyse-EN#when-do-i-use-a-cox-proportional-hazards-model">Cox regression</a></li>
 </ul></td>
 </tr>
 <tr>

@@ -10,11 +10,11 @@ Read this page in [English](Overzicht-EN).
 </tr>
 <tr>
   <td><ul>
-<li><a href="Poweranalyse#wat-is-een-poweranalyse">wat is een poweranalyse</a></li>
-<li><a href="Poweranalyse#wanneer-heb-ik-een-power-analyse-nodig">wanneer heb ik een poweranalyse nodig</a></li>
-<li><a href="Poweranalyse#welke-software-is-beschikbaar-voor-power-analyse">welke software is er voor poweranalyse</a></li>
-<li><a href="Poweranalyse#welke-informatie-heb-ik-nodig-voor-een-power-analyse">welke informatie heb ik nodig</a></li>
-<li><a href="Poweranalyse#waar-vind-ik-de-benodigde-informatie-voor-een-power-analyse">waar vind ik de informatie</a></li>
+<li><a href="Poweranalyse">wat is een poweranalyse</a></li>
+<li><a href="Poweranalyse#wanneer-heb-ik-een-poweranalyse-nodig">wanneer heb ik een poweranalyse nodig</a></li>
+<li><a href="Poweranalyse#welke-software-is-beschikbaar-voor-een-poweranalyse">welke software is er voor poweranalyse</a></li>
+<li><a href="Poweranalyse#welke-informatie-heb-ik-nodig-voor-een-poweranalyse">welke informatie heb ik nodig</a></li>
+<li><a href="Poweranalyse#waar-vind-ik-de-benodigde-informatie-voor-een-poweranalyse">waar vind ik de informatie</a></li>
 <li><a href="Poweranalyse#kan-ik-meerdere-uitkomstmaten-combineren-in-een-poweranalyse">meerdere uitkomstmaten</a></li>
 <li><a href="Poweranalyse#wanneer-is-een-post-hoc-poweranalyse-zinvol">post hoc poweranalyses</a></li>
 <li><a href="Poweranalyse#poweranalyse-in-specifieke-onderzoeksdesigns">specifieke onderzoeksdesigns</a></li>
@@ -61,8 +61,8 @@ Read this page in [English](Overzicht-EN).
 <li><a href="Mixed-effects-modellen">mixed effects modellen</a></li>
 </ul></td>
   <td><ul>
-<li><a href="Survival-analyse#kaplan-meier-analyse">Kaplan Meier</a></li>
-<li><a href="Survival-analyse#cox-regressie">Cox regressie</a></li>
+<li><a href="Survival-analyse#wanneer-gebruik-ik-een-kaplan-meier-analyse">Kaplan Meier</a></li>
+<li><a href="Survival-analyse#wanneer-gebruik-ik-een-cox-proportional-hazards-model">Cox regressie</a></li>
 </ul></td>
 </tr>
 <tr>
