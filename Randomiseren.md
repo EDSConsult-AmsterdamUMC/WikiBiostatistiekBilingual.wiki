@@ -208,14 +208,14 @@ Samenvattend is het in het algemeen af te raden om randomisatieposities 'vrij te
 ## Referenties
 
 <ol>
-<li id="ref-pocock1979">Pocock SJ. Allocation of patients to treatment in clinical trials. Biometrics 1979; 35: 183-197 <a href="http://dx.doi.org/10.2307/2529944">DOI 10.2307/2529944</a></li>
-<li id="ref-Kahan2011">Kahan, B. C. and Morris, T. P. (2012), Improper analysis of trials randomised using stratified blocks or minimisation. Statist. Med., 31: 328–340 <a href="http://dx.doi.org/10.1002/sim.4431">DOI: 10.1002/sim.4431</a></li>
-<li id="ref-Kahan2012">Kahan BC, Morris TP. Reporting and analysis of trials using stratified randomisation in leading medical journals: review and reanalysis. BMJ 2012; 345 :e5840 <a href="http://dx.doi.org/10.1136/bmj.e5840">DOI 10.1136/bmj.e5840</a></li>
-<li id="ref-kernan1999">Kernan WN, Viscoli CM, Makuch RW, Brass LM, Horwitz RI. Stratified randomization for clinical trials. J Clin Epidemiol. 1999 Jan;52(1):19-26. <a href="http://dx.doi.org/10.1016/S0895-4356(98)00138-3">DOI 10.1016/S0895-4356(98)00138-3</a></li>
-<li id="ref-altman2005">DG Altman, JM Bland. Treatment allocation by minimization. BMJ. 2005 April 9; 330(7495): 843. <a href="http://dx.doi.org/10.1136/bmj.330.7495.843">DOI 10.1136/bmj.330.7495.843</a></li>
-<li id="ref-scott2002">Scott NW, McPherson GC, Ramsay CR, Campbell MK. The method of minimization for allocation to clinical trials. a review. Control Clin Trials. 2002 Dec;23(6):662-74. <a href="http://dx.doi.org/10.1016/S0197-2456(02)00242-8">DOI 10.1016/S0197-2456(02)00242-8</a></li>
-<li id="ref-schulz2002">Schulz KF, Grimes DA. Generation of allocation sequences in randomised trials: chance, not choice. Lancet. 2002 Feb 9;359(9305):515-9. <a href="http://dx.doi.org/10.1016/S0140-6736(02)07683-3">DOI 10.1016/S0140-6736(02)07683-3</a></li>
-<li id="ref-kang2008">Kang M, Ragan BG, Park JH. Issues in outcomes research: an overview of randomization techniques for clinical trials. J Athl Train. 2008 Apr-Jun;43(2):215-21. <a href="http://dx.doi.org/10.4085/1062-6050-43.2.215">DOI 10.4085/1062-6050-43.2.215.</a></li>
+<li><a id="ref-pocock1979"></a>Pocock SJ. Allocation of patients to treatment in clinical trials. Biometrics 1979; 35: 183-197 <a href="http://dx.doi.org/10.2307/2529944">DOI 10.2307/2529944</a></li>
+<li><a id="ref-Kahan2011"></a>Kahan, B. C. and Morris, T. P. (2012), Improper analysis of trials randomised using stratified blocks or minimisation. Statist. Med., 31: 328–340 <a href="http://dx.doi.org/10.1002/sim.4431">DOI: 10.1002/sim.4431</a></li>
+<li><a id="ref-Kahan2012"></a>Kahan BC, Morris TP. Reporting and analysis of trials using stratified randomisation in leading medical journals: review and reanalysis. BMJ 2012; 345 :e5840 <a href="http://dx.doi.org/10.1136/bmj.e5840">DOI 10.1136/bmj.e5840</a></li>
+<li><a id="ref-kernan1999"></a>Kernan WN, Viscoli CM, Makuch RW, Brass LM, Horwitz RI. Stratified randomization for clinical trials. J Clin Epidemiol. 1999 Jan;52(1):19-26. <a href="http://dx.doi.org/10.1016/S0895-4356(98)00138-3">DOI 10.1016/S0895-4356(98)00138-3</a></li>
+<li><a id="ref-altman2005"></a>DG Altman, JM Bland. Treatment allocation by minimization. BMJ. 2005 April 9; 330(7495): 843. <a href="http://dx.doi.org/10.1136/bmj.330.7495.843">DOI 10.1136/bmj.330.7495.843</a></li>
+<li><a id="ref-scott2002"></a>Scott NW, McPherson GC, Ramsay CR, Campbell MK. The method of minimization for allocation to clinical trials. a review. Control Clin Trials. 2002 Dec;23(6):662-74. <a href="http://dx.doi.org/10.1016/S0197-2456(02)00242-8">DOI 10.1016/S0197-2456(02)00242-8</a></li>
+<li><a id="ref-schulz2002"></a>Schulz KF, Grimes DA. Generation of allocation sequences in randomised trials: chance, not choice. Lancet. 2002 Feb 9;359(9305):515-9. <a href="http://dx.doi.org/10.1016/S0140-6736(02)07683-3">DOI 10.1016/S0140-6736(02)07683-3</a></li>
+<li><a id="ref-kang2008"></a>Kang M, Ragan BG, Park JH. Issues in outcomes research: an overview of randomization techniques for clinical trials. J Athl Train. 2008 Apr-Jun;43(2):215-21. <a href="http://dx.doi.org/10.4085/1062-6050-43.2.215">DOI 10.4085/1062-6050-43.2.215.</a></li>
 </ol>
 
 ---

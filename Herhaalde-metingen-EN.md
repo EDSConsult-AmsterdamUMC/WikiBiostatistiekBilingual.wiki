@@ -59,9 +59,9 @@ What is used in this kind of setting is applying a factor correction. See also t
 # References
 
 <ol>
-<li id="ref-Ruijter2006">Ruijter JM et al.. Factor correction as a tool to eliminate between-session variation in replicate experiments: application to molecular biology and retrovirology. Retrovirology. 2006;3:2 <a href="https://pubmed.ncbi.nlm.nih.gov/16398936/">PMID: 16398936</a></li>
-<li id="ref-Gueorguieva2004">Gueorguieva R et al.. Move over ANOVA: progress in analyzing repeated-measures data and its reflection in papers published in the Archives of General Psychiatry. Arch Gen Psychiatry. 2004;61(3):310-7 <a href="https://pubmed.ncbi.nlm.nih.gov/14993119/">PMID: 14993119</a></li>
-<li id="ref-West2009">West BT. Analyzing longitudinal data with the linear mixed models procedure in SPSS. Eval Health Prof. 2009;32(3):207-28 <a href="https://pubmed.ncbi.nlm.nih.gov/19679634/">PMID: 19679634</a></li>
+<li><a id="ref-Ruijter2006"></a>Ruijter JM et al.. Factor correction as a tool to eliminate between-session variation in replicate experiments: application to molecular biology and retrovirology. Retrovirology. 2006;3:2 <a href="https://pubmed.ncbi.nlm.nih.gov/16398936/">PMID: 16398936</a></li>
+<li><a id="ref-Gueorguieva2004"></a>Gueorguieva R et al.. Move over ANOVA: progress in analyzing repeated-measures data and its reflection in papers published in the Archives of General Psychiatry. Arch Gen Psychiatry. 2004;61(3):310-7 <a href="https://pubmed.ncbi.nlm.nih.gov/14993119/">PMID: 14993119</a></li>
+<li><a id="ref-West2009"></a>West BT. Analyzing longitudinal data with the linear mixed models procedure in SPSS. Eval Health Prof. 2009;32(3):207-28 <a href="https://pubmed.ncbi.nlm.nih.gov/19679634/">PMID: 19679634</a></li>
 </ol>
 
 # Additional resources

@@ -106,8 +106,8 @@ Fisher's exact test is – as the name says – an exact test. The p-value you g
 ## Referenties
 
 <ol>
-<li id="ref-freeman1951">Freeman GH, Halton TR. Note on exact treatment of contingency, goodness-of-fit and other problems of significance. Biometrika. 1951; 38: 141-149. <a href="http://www.ncbi.nlm.nih.gov/pubmed/14848119">Pubmed</a></li>
-<li id="ref-fay2010">Fay MP. Confidence intervals that match Fisher's exact or Blaker's exact tests. Biostatistics. 2010 Apr;11(2):373-4. <a href="http://dx.doi.org/10.1093/biostatistics/kxp050">DOI 10.1093/biostatistics/kxp050</a></li>
+<li><a id="ref-freeman1951"></a>Freeman GH, Halton TR. Note on exact treatment of contingency, goodness-of-fit and other problems of significance. Biometrika. 1951; 38: 141-149. <a href="http://www.ncbi.nlm.nih.gov/pubmed/14848119">Pubmed</a></li>
+<li><a id="ref-fay2010"></a>Fay MP. Confidence intervals that match Fisher's exact or Blaker's exact tests. Biostatistics. 2010 Apr;11(2):373-4. <a href="http://dx.doi.org/10.1093/biostatistics/kxp050">DOI 10.1093/biostatistics/kxp050</a></li>
 </ol>
 
 - Agresti A (1990) Categorical Data Analysis. John Wiley & sons, New York.

@@ -99,7 +99,7 @@ It is usually not advisable to use the Friedman test if part of the data is miss
 ## References
 
 <ol>
-<li id="ref-Chatfield2009">Chatfield M, Mander A. <a href="http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2761045/">The Skillings–Mack test (Friedman test when there are missing data)</a>. <em>Stata J</em>. 2009 April 1; 9(2): 299–305.</li>
+<li><a id="ref-Chatfield2009"></a>Chatfield M, Mander A. <a href="http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2761045/">The Skillings–Mack test (Friedman test when there are missing data)</a>. <em>Stata J</em>. 2009 April 1; 9(2): 299–305.</li>
 </ol>
 
 Back to [OVERZICHT](Overzicht-EN) for an overview of all statistical topics on this wiki.

@@ -46,7 +46,7 @@ Verder hebben pakketten als [Stata](Statistische-software#stata), [S-Plus](Stati
 ## Referenties
 
 <ol>
-<li id="ref-White2010">White IR, Royston P, Wood AM. Multiple imputation using chained equations: Issues and guidance for practice. Statist. Med., 30: 377–399. <a href="http://dx.doi.org/10.1002/sim.4067">DOI:10.1002/sim.4067</a></li>
+<li><a id="ref-White2010"></a>White IR, Royston P, Wood AM. Multiple imputation using chained equations: Issues and guidance for practice. Statist. Med., 30: 377–399. <a href="http://dx.doi.org/10.1002/sim.4067">DOI:10.1002/sim.4067</a></li>
 </ol>
 
 ## Aanvullende bronnen

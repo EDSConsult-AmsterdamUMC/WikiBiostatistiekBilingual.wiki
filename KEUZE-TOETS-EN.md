@@ -254,8 +254,8 @@ To create a new variable that contains the rank numbers of the values of a skewe
 # References
 
 <ol>
-<li id="ref-cessie2020">le Cessie S, Goeman JJ, Dekkers OM. Who is afraid of non-normal data? Choosing between parametric and non-parametric tests. European Journal of Endocrinology (2020) 182, E1–E3. <a href="https://eje.bioscientifica.com/view/journals/eje/182/2/EJE-19-0922.xml">https://eje.bioscientifica.com/view/journals/eje/182/2/EJE-19-0922.xml</a></li>
-<li id="ref-statnotes">Statistics Notes: The use of transformation when comparing two means. MJ Bland, DG Altman. BMJ 1996;312:1153. <a href="http://www.bmj.com/content/312/7039/1153">http://www.bmj.com/content/312/7039/1153</a></li>
+<li><a id="ref-cessie2020"></a>le Cessie S, Goeman JJ, Dekkers OM. Who is afraid of non-normal data? Choosing between parametric and non-parametric tests. European Journal of Endocrinology (2020) 182, E1–E3. <a href="https://eje.bioscientifica.com/view/journals/eje/182/2/EJE-19-0922.xml">https://eje.bioscientifica.com/view/journals/eje/182/2/EJE-19-0922.xml</a></li>
+<li><a id="ref-statnotes"></a>Statistics Notes: The use of transformation when comparing two means. MJ Bland, DG Altman. BMJ 1996;312:1153. <a href="http://www.bmj.com/content/312/7039/1153">http://www.bmj.com/content/312/7039/1153</a></li>
 </ol>
 
 Done reading? You can go to the [OVERZICHT](Overzicht-EN) of all statistical topics on this wiki. Or go back to the [homepage](Home-EN). Want to learn more about biostatistics? Then take the [AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Do you find something on these pages that isn't right, a link that doesn't work, or would you like to contribute to the wiki? Then get in [touch](Meeschrijven-EN) with us.

@@ -99,7 +99,7 @@ Het is meestal niet aan te raden om de Friedman-toets te gebruiken als een deel 
 ## Referenties
 
 <ol>
-<li id="ref-Chatfield2009">Chatfield M, Mander A. <a href="http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2761045/">The Skillings–Mack test (Friedman test when there are missing data)</a>. <em>Stata J</em>. 2009 April 1; 9(2): 299–305.</li>
+<li><a id="ref-Chatfield2009"></a>Chatfield M, Mander A. <a href="http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2761045/">The Skillings–Mack test (Friedman test when there are missing data)</a>. <em>Stata J</em>. 2009 April 1; 9(2): 299–305.</li>
 </ol>
 
 Terug naar [OVERZICHT](Overzicht) voor een overzicht van alle statistische onderwerpen op deze wiki.
