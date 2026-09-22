@@ -4,7 +4,7 @@ Deze pagina lezen in het [Nederlands](Poweranalyse).
 
 > **Author:** dr. J.M. Binnekade  
 > **Co-author:** dr. ir. N. van Geloven  
-> [Auteurschap](Auteurschap-EN)
+> [Authorship](Auteurschap-EN)
 
 ## Contents
 

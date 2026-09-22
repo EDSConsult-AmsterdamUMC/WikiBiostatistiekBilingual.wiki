@@ -4,7 +4,7 @@ Deze pagina lezen in het [Nederlands](Fisher's-exact-toets).
 
 > **Author:** dr. ir. N. van Geloven  
 > **Co-author:** dr. R. Holman  
-> [Auteurschap](Auteurschap-EN)
+> [Authorship](Auteurschap-EN)
 
 ## Contents
 

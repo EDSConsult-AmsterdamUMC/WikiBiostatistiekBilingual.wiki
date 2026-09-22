@@ -16,7 +16,7 @@ This [biostatistics wiki](About-EN) is based on [Mediawiki](http://www.mediawiki
 
 Everyone is welcome to improve this website. A user account is required for this. Do you have comments about, or would you like to contribute to, the biostatistics wiki? Then email edsconsult@amsterdamumc.nl.
 
-If you are logged in with an account, click on **'edit**' to be able to write. You will land on an editing screen for the page you are currently on. Read this [guide](http://nl.wikipedia.org/wiki/Help:Uitleg) and the codes below to learn how to improve the readability of your changes. All changes are immediately visible to everyone after you click 'save page'. Changes are moderated by a statistician. Read about [auteurschap](Auteurschap-EN) on our site.
+If you are logged in with an account, click on **'edit**' to be able to write. You will land on an editing screen for the page you are currently on. Read this [guide](http://nl.wikipedia.org/wiki/Help:Uitleg) and the codes below to learn how to improve the readability of your changes. All changes are immediately visible to everyone after you click 'save page'. Changes are moderated by a statistician. Read about [authorship](Auteurschap-EN) on our site.
 
 ## Want to try it out?
 

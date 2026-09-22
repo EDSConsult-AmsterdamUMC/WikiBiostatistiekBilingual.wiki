@@ -4,7 +4,7 @@ Deze pagina lezen in het [Nederlands](Survival-analyse).
 
 > **Author:** dr. ir. N van Geloven  
 > **Co-author:** dr. R.B. Geskus  
-> [Auteurschap](Auteurschap-EN)
+> [Authorship](Auteurschap-EN)
 
 ## Contents
 

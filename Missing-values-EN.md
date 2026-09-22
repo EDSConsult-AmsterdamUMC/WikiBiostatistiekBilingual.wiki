@@ -3,7 +3,7 @@
 Deze pagina lezen in het [Nederlands](Missing-values).
 
 > **Author:** dr. ir. N van Geloven  
-> [Auteurschap](Auteurschap-EN)
+> [Authorship](Auteurschap-EN)
 
 ## Contents
 

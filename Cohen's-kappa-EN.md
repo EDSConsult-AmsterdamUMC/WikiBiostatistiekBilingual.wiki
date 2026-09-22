@@ -4,7 +4,7 @@ Deze pagina lezen in het [Nederlands](Cohen's-kappa).
 
 > **Author:** prof.dr. R.J. de Haan  
 > **Co-author:** dr. ir. N van Geloven  
-> [Auteurschap](Auteurschap-EN)
+> [Authorship](Auteurschap-EN)
 
 ## Contents
 

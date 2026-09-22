@@ -20,7 +20,7 @@ The biostatistics wiki tries to give medical researchers accessible guidance in 
 
 ## How are the texts on the wiki created?
 
-The biostatistics wiki, like Wikipedia, works with an open writing structure. Anyone who wants to can [meeschrijven](Meeschrijven-EN) to the texts. For security reasons, a login account is required for this (available via statistiek@amsterdamumc.nl). For major contributions, we list the authors' names with the article, so that external readers can assess the reliability of the information. See the page on [auteurschap](Auteurschap-EN) for how this works.
+The biostatistics wiki, like Wikipedia, works with an open writing structure. Anyone who wants to can [meeschrijven](Meeschrijven-EN) to the texts. For security reasons, a login account is required for this (available via statistiek@amsterdamumc.nl). For major contributions, we list the authors' names with the article, so that external readers can assess the reliability of the information. See the page on [authorship](Auteurschap-EN) for how this works.
 
 ## I see an error or an omission, what now?
 

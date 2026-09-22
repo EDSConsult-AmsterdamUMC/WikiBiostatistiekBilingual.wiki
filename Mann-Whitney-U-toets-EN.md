@@ -3,7 +3,7 @@
 Deze pagina lezen in het [Nederlands](Mann-Whitney-U-toets).
 
 > **Author:** dr. ir. N. van Geloven  
-> [Auteurschap](Auteurschap-EN)
+> [Authorship](Auteurschap-EN)
 
 ## Contents
 

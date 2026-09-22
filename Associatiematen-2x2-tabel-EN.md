@@ -4,7 +4,7 @@ Deze pagina lezen in het [Nederlands](Associatiematen-2x2-tabel).
 
 > **Author:** prof. dr. R.J. de Haan  
 > **Co-author:** M. Soete  
-> [Auteurschap](Auteurschap-EN)
+> [Authorship](Auteurschap-EN)
 
 ## Contents
 

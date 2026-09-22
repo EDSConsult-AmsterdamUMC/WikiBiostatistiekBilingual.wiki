@@ -98,4 +98,4 @@ Go directly to the **[SELECTION GUIDE](KEUZE-TOETS-EN)** for **[tests](KEUZE-TOE
 
 This [biostatistics wiki](About-EN) is an initiative of the former statistics helpdesk of Amsterdam UMC, location AMC. Amsterdam UMC staff can request support via [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm).
 
-[More about this wiki](About-EN)  |  [Disclaimers](General-disclaimer-EN)  |  [Auteurschap](Auteurschap-EN)  |  [Meeschrijven](Meeschrijven-EN)
+[More about this wiki](About-EN)  |  [Disclaimers](General-disclaimer-EN)  |  [Authorship](Auteurschap-EN)  |  [Meeschrijven](Meeschrijven-EN)

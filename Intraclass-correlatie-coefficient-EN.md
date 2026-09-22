@@ -4,7 +4,7 @@ Deze pagina lezen in het [Nederlands](Intraclass-correlatie-coefficient).
 
 > **Author:** dr. ir. N. van Geloven  
 > **Co-author:** Prof.dr. P.M.M. Bossuyt  
-> [Auteurschap](Auteurschap-EN)
+> [Authorship](Auteurschap-EN)
 
 ## Contents
 

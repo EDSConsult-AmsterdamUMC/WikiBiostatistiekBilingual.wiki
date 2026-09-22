@@ -4,7 +4,7 @@ Deze pagina lezen in het [Nederlands](Logistische-regressie).
 
 > **Author:** prof dr R.J. de Haan  
 > **Co-author:** prof dr J.W.R. Twisk  
-> [Auteurschap](Auteurschap-EN)
+> [Authorship](Auteurschap-EN)
 
 ## Contents
 
