@@ -24,6 +24,7 @@ Deze pagina lezen in het [Nederlands](Logistische-regressie).
 - [Does univariable logistic regression correspond to a [Chi-kwadraat toets](Chi-kwadraat-toets-EN)?](#does-univariable-logistic-regression-correspond-to-a-chi-kwadraat-toetschi-kwadraat-toets-en)
 - [Where do I find logistic regression in SPSS?](#where-do-i-find-logistic-regression-in-spss)
 - [How many variables am I allowed to include in my model?](#how-many-variables-am-i-allowed-to-include-in-my-model)
+- [References](#references)
 - [Additional resources](#additional-resources)
 
 ## When do I use a logistic regression model?
@@ -497,7 +498,13 @@ You will find this technique in SPSS under Analyze -> Regression -> Binary Logis
 
 *I would like to perform a multivariable logistic analysis for the risk factors for obesity within a patient group. How many variables (risk factors) am I allowed to test on 893 patients?*
 
-A rule of thumb is that, in logistic regression, the number of parameters in a [multivariable model](Multivariabele-regressie-EN) should be at most 5% to 10% of the minimum of the number of people with and without obesity (the event) in your sample. So if you have 300 patients with and 593 without obesity, this rule of thumb allows you to include a maximum of 15 to 30 parameters in your model. I am talking about parameters here, not variables, because, for example, a categorical variable with 3 categories adds 2 extra parameters to your model. In logistic regression you therefore need at least 10, but preferably at least 20 or 30, 'events' per parameter. With fewer 'events', the parameter estimates can be misleading. Here you count the outcome that occurs least often as the event. Suppose you have a study in which 285 of the 300 patients die and 15 do not. Then there are 15 'events'. [Peduzzi1996] See also the page on power on this wiki: [power analysis for a prediction model](Poweranalyse-EN#hoeveel-patiënten-heb-ik-nodig-om-een-predictie-model-te-bouwen)
+A rule of thumb is that, in logistic regression, the number of parameters in a [multivariable model](Multivariabele-regressie-EN) should be at most 5% to 10% of the minimum of the number of people with and without obesity (the event) in your sample. So if you have 300 patients with and 593 without obesity, this rule of thumb allows you to include a maximum of 15 to 30 parameters in your model. I am talking about parameters here, not variables, because, for example, a categorical variable with 3 categories adds 2 extra parameters to your model. In logistic regression you therefore need at least 10, but preferably at least 20 or 30, 'events' per parameter. With fewer 'events', the parameter estimates can be misleading. Here you count the outcome that occurs least often as the event. Suppose you have a study in which 285 of the 300 patients die and 15 do not. Then there are 15 'events'. [<a href="#ref-Peduzzi1996">1</a>] See also the page on power on this wiki: [power analysis for a prediction model](Poweranalyse-EN#hoeveel-patiënten-heb-ik-nodig-om-een-predictie-model-te-bouwen)
+
+## References
+
+<ol>
+<li><a id="ref-Peduzzi1996"></a><a href="http://dx.doi.org/10.1016/S0895-4356(96)00236-3">Peduzzi P, Concato J, Kemper E, Holford TR, Feinstein AR. A simulation study of the number of events per variable in logistic regression analysis. <em>J Clin Epidemiol</em>. 1996 Dec;49(12):1373-9.</a></li>
+</ol>
 
 ## Additional resources
 
