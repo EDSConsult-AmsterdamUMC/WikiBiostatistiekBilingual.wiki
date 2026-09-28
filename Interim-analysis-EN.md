@@ -17,7 +17,7 @@ An interim analysis is an intermediate analysis of the study data.
 Are my considerations correct?*
 
 Your considerations are correct:
-The problem of losing power with an interim analysis lies in the fact that you then accept a "false positive" probability of 0.05 at two points in time (during the interim and during the final analysis). Together this adds up to a greater probability of incorrectly rejecting the null hypothesis. A responsible way to still be able to do an interim analysis, in the case of a positive outcome, would be to move towards making the p-value smaller. In the case of a negative outcome, the trade-off is more complicated. You are still left with the problem that your study is not [powered](Power-analysis-EN) for this number of people.
+The problem of losing power with an interim analysis lies in the fact that you then accept a "false positive" probability of 0.05 at two points in time (during the interim and during the final analysis). Together this adds up to a greater probability of incorrectly rejecting the null hypothesis. A responsible way to still be able to do an interim analysis, in the case of a positive outcome, would be to use a stricter significance threshold. In the case of a negative outcome, the trade-off is more complicated. You are still left with the problem that your study is not [powered](Power-analysis-EN) for this number of people.
 Your bias consideration is also correct. Suppose it is now made public that one treatment works better than the other; via all kinds of bias mechanisms, that could influence the subsequent inclusions (self-fulfilling prophecy, less than full commitment), etc.
 
 ## References

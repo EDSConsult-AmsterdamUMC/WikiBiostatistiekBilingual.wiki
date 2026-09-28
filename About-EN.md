@@ -22,7 +22,7 @@ The biostatistics wiki tries to give medical researchers accessible guidance in 
 
 ## How are the texts on the wiki created?
 
-The biostatistics wiki, like Wikipedia, works with an open writing structure. Anyone who wants to can [contribute](Contributing-EN) to the texts. For security reasons, a login account is required for this (available via statistiek@amsterdamumc.nl). For major contributions, we list the authors' names with the article, so that external readers can assess the reliability of the information. See the page on [authorship](Authorship-EN) for how this works.
+The biostatistics wiki, like Wikipedia, is written collaboratively. Anyone who wants to can [contribute](Contributing-EN) to the texts. For security reasons, a login account is required for this (available via statistiek@amsterdamumc.nl). For major contributions, we list the authors' names with the article, so that external readers can assess the reliability of the information. See the page on [authorship](Authorship-EN) for how this works.
 
 ## I see an error or an omission, what now?
 
@@ -32,4 +32,4 @@ Go to [OVERVIEW](Overview-EN) for an overview of all statistical topics on this 
 
 Go to [SELECTION GUIDE](Choosing-the-right-test-EN) for help finding a suitable test or analysis.
 
-Or go back to [START](Home-EN).
+Or go back to [HOME](Home-EN).

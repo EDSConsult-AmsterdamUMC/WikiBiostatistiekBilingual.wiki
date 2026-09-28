@@ -25,7 +25,7 @@ Deze pagina lezen in het [Nederlands](Lineaire-regressie).
 ## When should I use a linear regression model?
 
 When you apply a [correlation technique](Correlation-EN), you are interested in the degree of association between two variables $X$ and $Y$, for example in a study of the association between age and scores on a cognitive test. Linear regression takes this a step further. With this technique you try to predict the values of the outcome $Y$ from those of $X$ via a linear relationship. The outcome variable $Y$ is called the dependent variable, and the predictor $X$ the independent variable.
-We speak of simple (also called *simple* or *univariable*) regression when we want to predict the outcome with a single predictor. In practice this will often not be sufficient, and it is desirable to analyze the effects of two or more predictors. We then speak of [multiple (also called *multiple* or *multivariable*)](Multivariable-regression-EN) linear regression.
+We speak of simple (or univariable) regression when we want to predict the outcome with a single predictor. In practice this will often not be sufficient, and it is desirable to analyze the effects of two or more predictors. We then speak of [multiple (or multivariable)](Multivariable-regression-EN) linear regression.
 
 In order to use linear regression, the research data must meet a number of statistical assumptions:
 1. Across the entire range of observed values there must be a linear relationship between the independent variable $X$ and the dependent variable $Y$ (tip: first make a scatterplot to explore the nature of the relationship between $X$ and $Y$);
@@ -42,13 +42,13 @@ In linear regression we determine the linear regression line that best describes
 
 $Y = a+b \times X + \epsilon$
 
-$Y$ is the dependent, outcome variable; $X$ the independent predictor; and 'a' and 'b' are the regression coefficients; $\epsilon$ represents the distance between the regression line and the data points (the residuals). Regression coefficient 'a' is also called the intercept, and indicates the value of $Y$ when $X=0$ (the intercept thus determines the height of the regression line). The regression coefficient 'b' reflects the slope (*slope*) of the regression line, and indicates the average increase in $Y$ when the $X$ variable increases by 1 unit.
+$Y$ is the dependent, outcome variable; $X$ the independent predictor; and 'a' and 'b' are the regression coefficients; $\epsilon$ represents the distance between the regression line and the data points (the residuals). Regression coefficient 'a' is also called the intercept, and indicates the value of $Y$ when $X=0$ (the intercept thus determines the height of the regression line). The regression coefficient 'b' reflects the slope of the regression line, and indicates the average increase in $Y$ when the $X$ variable increases by 1 unit.
 
 ![](LineaireRegressie.png)
 
 ## How do I interpret my SPSS output when using a simple linear model?
 
-Suppose that in a sample of n=25 the [Pearson's correlation](Correlation-EN) between the age of the subjects and their body fat percentage is 0.81. However, we do not want to merely describe this association, but also want to make a prediction of a person's body fat percentage based on their age. If, in [SPSS](Statistical-software-EN#spss), in the screens of the Linear Regression module we enter the variable 'fat percentage' as the dependent (*dependent*) variable, and the variable age as the independent (*independent*) variable, the following tables will be generated: Model Summary, ANOVA, and Coefficients. NB: in the examples below, some SPSS tables are shown in abbreviated form.
+Suppose that in a sample of n=25 the [Pearson's correlation](Correlation-EN) between the age of the subjects and their body fat percentage is 0.81. However, we do not want to merely describe this association, but also want to make a prediction of a person's body fat percentage based on their age. If, in [SPSS](Statistical-software-EN#spss), in the screens of the Linear Regression module we enter the variable 'fat percentage' as the dependent variable, and the variable age as the independent variable, the following tables will be generated: Model Summary, ANOVA, and Coefficients. NB: in the examples below, some SPSS tables are shown in abbreviated form.
 
 <table>
 <tr>
@@ -94,23 +94,23 @@ The Model Summary table shows the [Pearson's correlation](Correlation-EN) betwee
 </tr>
 <tr>
   <td align="left" width="100">Regression</td>
-  <td align="right" width="100">1818,362</td>
+  <td align="right" width="100">1818.362</td>
   <td align="right" width="100">1</td>
-  <td align="right" width="100">1818,362</td>
-  <td align="right" style="background:#faecc8" width="100">44,535</td>
-  <td align="right" style="background:#faecc8" width="100">,000</td>
+  <td align="right" width="100">1818.362</td>
+  <td align="right" style="background:#faecc8" width="100">44.535</td>
+  <td align="right" style="background:#faecc8" width="100">.000</td>
 </tr>
 <tr>
   <td align="left" width="100">Residuals</td>
-  <td align="right" width="100">939,078</td>
+  <td align="right" width="100">939.078</td>
   <td align="right" width="100">23</td>
-  <td align="right" width="100">40,829</td>
+  <td align="right" width="100">40.829</td>
   <td style="background:#faecc8" width="100">&nbsp;</td>
   <td style="background:#faecc8" width="100">&nbsp;</td>
 </tr>
 <tr>
   <td align="left" width="100">Total</td>
-  <td align="right" width="100">2757,440</td>
+  <td align="right" width="100">2757.440</td>
   <td align="right" width="100">24</td>
   <td width="100">&nbsp;</td>
   <td style="background:#faecc8" width="100">&nbsp;</td>
@@ -142,26 +142,26 @@ coefficients</td>
 <tr>
   <td rowspan="2">1</td>
   <td align="left" style="background:#faecc8">(Constant)</td>
-  <td align="right" style="background:#faecc8">2,507</td>
-  <td align="right">3,932</td>
-  <td align="right">,638</td>
-  <td align="right">,530</td>
+  <td align="right" style="background:#faecc8">2.507</td>
+  <td align="right">3.932</td>
+  <td align="right">.638</td>
+  <td align="right">.530</td>
 </tr>
 <tr>
   <td align="left" style="background:#faecc8">Age</td>
-  <td align="right" style="background:#faecc8">,549</td>
-  <td align="right">,082</td>
-  <td align="right">6,673</td>
-  <td align="right">,000</td>
+  <td align="right" style="background:#faecc8">.549</td>
+  <td align="right">.082</td>
+  <td align="right">6.673</td>
+  <td align="right">.000</td>
 </tr>
 </table>
 a. dependent variable: fat percentage
 
-The t-test in the third table – Coefficients – does not provide more information than what we already knew from the F-test in the ANOVA table, namely that age is a significant predictor of the measured fat percentage. This table shows the linear equation $Y = a + b\times X$. We see the regression coefficient a (somewhat confusingly in SPSS) listed under the column B, to the right of the cell 'Constant', with a value of 2,507. Regression coefficient b is also listed under column B, to the right of the variable 'age', with a value of 0,55. We can now fill in the linear equation as follows: fat percentage  = 2,51 + (0,55 $\times$ age). The expected fat percentage of a 60-year-old subject is therefore: 2,507+ (0,549 $\times$ 60) = 35,45%.
+The t-test in the third table – Coefficients – does not provide more information than what we already knew from the F-test in the ANOVA table, namely that age is a significant predictor of the measured fat percentage. This table shows the linear equation $Y = a + b\times X$. We see the regression coefficient a (somewhat confusingly in SPSS) listed under the column B, to the right of the cell 'Constant', with a value of 2.507. Regression coefficient b is also listed under column B, to the right of the variable 'age', with a value of 0.55. We can now fill in the linear equation as follows: fat percentage  = 2.51 + (0.55 $\times$ age). The expected fat percentage of a 60-year-old subject is therefore: 2.507+ (0.549 $\times$ 60) = 35.45%.
 
 ## How does multiple linear regression work?
 
-In [multiple ('multiple' or 'multivariable')](Multivariable-regression-EN) linear regression we are interested in modeling two or more independent variables simultaneously. You can imagine that not only age, but also the sex of the subject contributes to the prediction of their fat percentage. Another example: because there is an association between a child's height and weight, in a study of the relationship between weight and systolic blood pressure we also want to include the child's height in the statistical analysis. In short, we use multiple linear regression to:
+In [multiple (or multivariable)](Multivariable-regression-EN) linear regression we are interested in modeling two or more independent variables simultaneously. You can imagine that not only age, but also the sex of the subject contributes to the prediction of their fat percentage. Another example: because there is an association between a child's height and weight, in a study of the relationship between weight and systolic blood pressure we also want to include the child's height in the statistical analysis. In short, we use multiple linear regression to:
 1. predict the value of a dependent variable using a set of independent variables, and/or
 1. determine to what extent an independent $X$ variable is linearly related to the dependent $Y$ variable, taking into account (adjusting for) the influence of other $X$ variables.
 
@@ -169,7 +169,7 @@ In the multiple linear regression equation
 
 $Y = a + b_1\times X_1+b_2\times X_2+\ldots+b_k\times X_k + \epsilon$
 
-$X_i, (i = 1,2,\ldots,k),$ are the predictor variables or covariates, $Y$ is the dependent variable, and $b_1, b_2, \ldots, b_k$ form the (partial) regression coefficients; $\epsilon$ again represents the residual error (the distance of the data points to the regression line). The coefficient $b_1$ indicates how much $Y$ increases when $X_1$ increases by one unit, taking into account (adjusting for) the influence of the other $X$ variables by holding them constant. In this way we can analyze the impact of $X_1$ on $Y$ independently of the influence of the other $X$ variables.
+$X_i, (i = 1.2,\ldots,k),$ are the predictor variables or covariates, $Y$ is the dependent variable, and $b_1, b_2, \ldots, b_k$ form the (partial) regression coefficients; $\epsilon$ again represents the residual error (the distance of the data points to the regression line). The coefficient $b_1$ indicates how much $Y$ increases when $X_1$ increases by one unit, taking into account (adjusting for) the influence of the other $X$ variables by holding them constant. In this way we can analyze the impact of $X_1$ on $Y$ independently of the influence of the other $X$ variables.
 
 ## How do I interpret my SPSS output when using a multiple linear model?
 
@@ -194,7 +194,7 @@ Suppose we conduct a study in 100 children on the relationship between weight an
 </table>
 a. Adjusted R square means that the number of explanatory variables in the model was taken into account when calculating the explained variance.
 
-The Model Summary shows that the adjusted R square = 0,297. In other words, approximately 30% of the variation in systolic blood pressure can be explained by differences in weight, height, and sex among the children.
+The Model Summary shows that the adjusted R square = 0.297. In other words, approximately 30% of the variation in systolic blood pressure can be explained by differences in weight, height, and sex among the children.
 
 <table>
 <tr>
@@ -218,23 +218,23 @@ The Model Summary shows that the adjusted R square = 0,297. In other words, appr
 </tr>
 <tr>
   <td width="100" align="left">Regression</td>
-  <td align="right" width="100">2804,045</td>
+  <td align="right" width="100">2804.045</td>
   <td align="right" width="100">3</td>
-  <td align="right" width="100">934,682</td>
-  <td align="right" style="background:#faecc8" width="100">14,952</td>
-  <td align="right" style="background:#faecc8" width="100">,0001</td>
+  <td align="right" width="100">934.682</td>
+  <td align="right" style="background:#faecc8" width="100">14.952</td>
+  <td align="right" style="background:#faecc8" width="100">.0001</td>
 </tr>
 <tr>
   <td width="100" align="left">Residuals</td>
-  <td align="right" width="100">6001,261</td>
+  <td align="right" width="100">6001.261</td>
   <td align="right" width="100">96</td>
-  <td align="right" width="100">62,513</td>
+  <td align="right" width="100">62.513</td>
   <td style="background:#faecc8" width="100">&nbsp;</td>
   <td style="background:#faecc8" width="100">&nbsp;</td>
 </tr>
 <tr>
   <td width="100" align="left">Total</td>
-  <td align="right" width="100">8805,306</td>
+  <td align="right" width="100">8805.306</td>
   <td align="right" width="100">99</td>
   <td width="100">&nbsp;</td>
   <td style="background:#faecc8" width="100">&nbsp;</td>
@@ -266,36 +266,36 @@ coefficients</td>
 <tr>
   <td rowspan="4" align="top" align="left">1</td>
   <td style="background:#faecc8" align="left">(Constant)</td>
-  <td align="right" style="background:#faecc8">75,211</td>
-  <td align="right">17,118</td>
-  <td align="right">4,641</td>
-  <td align="right">,0001</td>
+  <td align="right" style="background:#faecc8">75.211</td>
+  <td align="right">17.118</td>
+  <td align="right">4.641</td>
+  <td align="right">.0001</td>
 </tr>
 <tr>
   <td style="background:#faecc8" align="left">Weight</td>
-  <td align="right" style="background:#faecc8">1,180</td>
-  <td align="right">,261</td>
-  <td align="right">4,512</td>
-  <td align="right">,0001</td>
+  <td align="right" style="background:#faecc8">1.180</td>
+  <td align="right">.261</td>
+  <td align="right">4.512</td>
+  <td align="right">.0001</td>
 </tr>
 <tr>
   <td style="background:#faecc8" align="left">Height</td>
   <td align="right" style="background:#faecc8">-,031</td>
-  <td align="right">,172</td>
+  <td align="right">.172</td>
   <td align="right">-,181</td>
-  <td align="right">,857</td>
+  <td align="right">.857</td>
 </tr>
 <tr>
   <td style="background:#faecc8" align="left">Sex</td>
-  <td align="right" style="background:#faecc8">4,230</td>
-  <td align="right">1,611</td>
-  <td align="right">2,626</td>
-  <td align="right">,010</td>
+  <td align="right" style="background:#faecc8">4.230</td>
+  <td align="right">1.611</td>
+  <td align="right">2.626</td>
+  <td align="right">.010</td>
 </tr>
 </table>
 
-The t-test shows that the relationship between weight and systolic blood pressure is significant (p < 0,001). Adjusted for the effects of height and sex, a 1 kilogram increase in weight predicts an average systolic blood pressure increase of 1,18 mmHg. Adjusted for the influences of weight and sex, however, the relationship between height and systolic blood pressure is not significant (p = 0,86). There is also a significant relationship (p = 0,01) between sex and blood pressure: girls have - on average – a 4,23 mmHg higher systolic blood pressure than boys, taking into account differences in weight and height between children. In short, weight and sex appear to be independent predictors of systolic blood pressure.
-Using the regression coefficients given in the table, we can further fill in the linear equation. For example, the expected systolic blood pressure of a 37 kg girl with a height of 115 cm is: 75,21 + (1,18 $\times$ 37) – (0,03 $\times$ 115) + (4,23 $\times$ 1) =  119,65 mmHg.
+The t-test shows that the relationship between weight and systolic blood pressure is significant (p < 0.001). Adjusted for the effects of height and sex, a 1 kilogram increase in weight predicts an average systolic blood pressure increase of 1.18 mmHg. Adjusted for the influences of weight and sex, however, the relationship between height and systolic blood pressure is not significant (p = 0.86). There is also a significant relationship (p = 0.01) between sex and blood pressure: girls have - on average – a 4.23 mmHg higher systolic blood pressure than boys, taking into account differences in weight and height between children. In short, weight and sex appear to be independent predictors of systolic blood pressure.
+Using the regression coefficients given in the table, we can further fill in the linear equation. For example, the expected systolic blood pressure of a 37 kg girl with a height of 115 cm is: 75.21 + (1.18 $\times$ 37) – (0.03 $\times$ 115) + (4.23 $\times$ 1) =  119.65 mmHg.
 
 ## How do I interpret the results of my linear model when the outcome measure has been log-transformed?
 

@@ -27,7 +27,7 @@ The intraclass correlation coefficient (ICC) is used to quantify the degree of a
 
 ## Why is an 'ordinary' correlation coefficient not sufficient for assessing agreement?
 
-When analyzing the agreement between two continuous assessments, it is good to start by making a scatterplot. The series of observations from the first assessment is then plotted against the second series of observations. Based on the scatterplot, an initial statement can be made about the degree of association between the two assessments. A [correlation coefficient](Correlation-EN) can also be calculated. However, a good correlation coefficient is no guarantee of good agreement. Suppose the first assessment of a series of 10 patients yields the following values: 11, 13, 10, 15, 18, 13, 14, 15, 20, 12 and the second assessment yields the numbers: 21, 23, 20, 25, 28, 23, 24, 25, 30, 22. The two series are perfectly correlated (with a correlation coefficient of 1). But there is no strict agreement here. The second series is structurally 10 points higher than the first. It is therefore wise, after looking at the scatterplot and the 'ordinary' correlation coefficient, to also calculate an ICC. When quantifying agreement between more than two raters, an ordinary correlation coefficient is immediately unsuitable.
+When analyzing the agreement between two continuous assessments, it is good to start by making a scatterplot. The series of observations from the first assessment is then plotted against the second series of observations. Based on the scatterplot, an initial statement can be made about the degree of association between the two assessments. A [correlation coefficient](Correlation-EN) can also be calculated. However, a good correlation coefficient is no guarantee of good agreement. Suppose the first assessment of a series of 10 patients yields the following values: 11, 13, 10, 15, 18, 13, 14, 15, 20, 12 and the second assessment yields the numbers: 21, 23, 20, 25, 28, 23, 24, 25, 30, 22. The two series are perfectly correlated (with a correlation coefficient of 1). But there is no strict agreement here. The second series is systematically 10 points higher than the first. It is therefore wise, after looking at the scatterplot and the 'ordinary' correlation coefficient, to also calculate an ICC. When quantifying agreement between more than two raters, an ordinary correlation coefficient is not suitable at all.
 
 See also the article by [Bland and Altman](http://www-users.york.ac.uk/~mb55/meas/ba.pdf) for more examples of 'inappropriate' use of a correlation coefficient when analyzing agreement.
 
@@ -87,7 +87,7 @@ The 8 measurements can be seen as a sample of all (40) measurements. With a one 
 
 ## Which type should I use to calculate my ICC?
 
-In SPSS there are two types that can be used when calculating an ICC: Consistency and Absolute Agreement. With 'consistency' you are interested in a strong association between the assessments, in which structural differences between raters are of less importance. If the interest lies in exact agreement, the 'absolute agreement' option is chosen.
+In SPSS there are two types that can be used when calculating an ICC: Consistency and Absolute Agreement. With 'consistency' you are interested in a strong association between the assessments, in which systematic differences between raters are of less importance. If the interest lies in exact agreement, the 'absolute agreement' option is chosen.
 
 ## Should I use the 'single measures' or 'average measures' ICC from my output?
 

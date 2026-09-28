@@ -74,7 +74,7 @@ The OR is calculated as:
 
 So you divide the ratio of probabilities. The ratios a/b and c/d are called 'odds'. In this example, a/b is the ratio between the probability of having and not having a cardiovascular condition among smokers, and c/d is the ratio between the probability of having and not having a cardiovascular condition among non-smokers. The OR is thus a measure of the risk ratio for disease in the presence or absence of the determinant. OR < 1 means, in this example, a protective effect of the determinant on the outcome, and OR > 1 a harmful effect. In other words: the odds of having a cardiovascular condition for smokers are 3.9 times as high as the odds of having this condition for non-smokers. This association also turns out to be significant: p < 0.001 ([Chi-square test](Chi-square-test-EN)).
 
-Because the interpretation of an odds is rather difficult, the OR is often treated as if it were an [RR](Association-measures-2x2-table-EN#relative-risk), but they are not the same. The OR is in fact always an overestimate of the RR. This overestimation becomes larger as the prevalence of the outcome variable increases.
+Because odds are rather difficult to interpret, the OR is often treated as if it were an [RR](Association-measures-2x2-table-EN#relative-risk), but they are not the same. The OR is in fact always an overestimate of the RR. This overestimation becomes larger as the prevalence of the outcome variable increases.
 
 The odds ratio is widely used in [logistic regression](Logistic-regression-EN).
 
@@ -118,7 +118,7 @@ The odds ratio, abbreviated as OR, is a measure of association for variables wit
 <tr><td>total</td><td>a+c</td><td>b+d</td><td>a+b+c+d</td></tr>
 </table>
 
-a is then the number of 'true positives', and this frequency is, unless there is no association, relatively always higher among those with a positive test result than among the 'negatives': a/(a+b) > c/(c+d), and higher than the prevalence (a+c)/(a+b+c+d). 'True positives' are people who are (correctly) positive because they are indeed also diseased. b is then the frequency of the 'false positives' — these test positive but are not diseased; c is the number of 'false negatives'; d is the number of 'true negatives'. The diagnostic OR here is the product of the 'trues' (a*d) divided by the product of the 'falses' (b*c):
+a is then the number of 'true positives', and this frequency is, unless there is no association, always relatively higher among those with a positive test result than among the 'negatives': a/(a+b) > c/(c+d), and higher than the prevalence (a+c)/(a+b+c+d). 'True positives' are people who are (correctly) positive because they are indeed also diseased. b is then the frequency of the 'false positives' — these test positive but are not diseased; c is the number of 'false negatives'; d is the number of 'true negatives'. The diagnostic OR here is the product of the 'trues' (a*d) divided by the product of the 'falses' (b*c):
 
 > $OR = \frac{a/b}{c/d}=\frac{a*d}{b*c}.$
 

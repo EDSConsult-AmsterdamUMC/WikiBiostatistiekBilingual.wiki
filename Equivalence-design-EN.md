@@ -14,7 +14,7 @@ Deze pagina lezen in het [Nederlands](Equivalentie-design).
 
 ## What is the difference between a regular test and a test for equivalence?
 
-The difference briefly comes down to the following. In a regular (superiority) test, the null hypothesis is 'no difference' and the alternative hypothesis is 'a difference exists'. A small p-value points towards the alternative hypothesis and thus indicates a difference (e.g. between groups). In an equivalence test, the null hypothesis is that there is in fact a difference (what counts as a difference is determined by the limit of equivalence). The alternative hypothesis is that there is no difference. A small p-value points towards the alternative hypothesis, thus indicating equivalence (no difference between groups).
+The difference briefly comes down to the following. In a regular (superiority) test, the null hypothesis is 'no difference' and the alternative hypothesis is 'a difference exists'. A small p-value points towards the alternative hypothesis and thus indicates a difference (e.g. between groups). In an equivalence test, the null hypothesis is that there is in fact a difference (what counts as a difference is determined by the equivalence margin). The alternative hypothesis is that there is no difference. A small p-value points towards the alternative hypothesis, thus indicating equivalence (no difference between groups).
 
 ## I have tested a one-sided hypothesis, how should I report my confidence interval around the effect measure?
 

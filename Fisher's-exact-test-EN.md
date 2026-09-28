@@ -26,7 +26,7 @@ Fisher's exact test assesses whether the difference between proportions truly ex
 
 ## When do I use Fisher's exact test?
 
-Fisher's exact test can be used to test whether the difference between two proportions in a classic 2x2 table is significant. Such tables are usually analyzed with a [chi-square test](Chi-square-test-EN). Traditionally, Fisher's exact test is chosen over a chi-square test when there are low counts (observed count ~<10 or expected count <5) in the 2x2 table. In that case, the chi-square test is no longer accurate. Because Fisher's exact test can nowadays be calculated just as quickly as a chi-square test in current statistical packages, there is no longer any objection to always using this exact test (chi-square uses an approximation) when analyzing a 2x2 table. There is also a generalization of Fisher's exact test (the Fisher-Freeman-Halton test) to a (larger) m x n table. In general, the chi-square test will be less conservative (reach significance sooner) than Fisher's exact test.
+Fisher's exact test can be used to test whether the difference between two proportions in a classic 2x2 table is significant. Such tables are usually analyzed with a [chi-square test](Chi-square-test-EN). Traditionally, Fisher's exact test is chosen over a chi-square test when there are low counts (observed count ~<10 or expected count <5) in the 2x2 table. In that case, the chi-square test is no longer accurate. Because Fisher's exact test can nowadays be calculated just as quickly as a chi-square test in current statistical packages, there is no longer any objection to always using this exact test (chi-square uses an approximation) when analyzing a 2x2 table. There is also a generalization of Fisher's exact test (the Fisher-Freeman-Halton test) to a (larger) m x n table. In general, the chi-square test will be less conservative (more likely to reach significance) than Fisher's exact test.
 
 Example of a classic 2x2 table:
 
@@ -78,7 +78,7 @@ p. 54.
 
 ## Where do I find Fisher's exact test in SPSS?
 
-You will find the test in SPSS 28 under Analyse->Descriptive Statistics->Crosstabs. Under the "Statistics..." button, check Chi-square. When both variables specified have only 2 categories (i.e., it concerns a 2x2 table), you automatically get Fisher's exact test in the output alongside the chi-square test. For a (larger) m x n table, an additional Monte Carlo or Exact calculation must be requested under the heading Exact...
+You will find the test in SPSS 28 under Analyze->Descriptive Statistics->Crosstabs. Under the "Statistics..." button, check Chi-square. When both variables specified have only 2 categories (i.e., it concerns a 2x2 table), you automatically get Fisher's exact test in the output alongside the chi-square test. For a (larger) m x n table, an additional Monte Carlo or Exact calculation must be requested under the heading Exact...
 
 ## I have more than two categories. Can I still use Fisher's exact test?
 

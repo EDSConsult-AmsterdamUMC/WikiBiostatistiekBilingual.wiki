@@ -7,8 +7,8 @@ Deze pagina lezen in het [Nederlands](KEUZE-TOETS).
 
 ## Contents
 
-- [Schema which test for which comparison](#schema-which-test-for-which-comparison)
-- [Schema which analysis for which association](#schema-which-analysis-for-which-association)
+- [Overview: which test for which comparison](#overview-which-test-for-which-comparison)
+- [Overview: which analysis for which association](#overview-which-analysis-for-which-association)
 - [What type is my data?](#what-type-is-my-data)
   - [Continuous variables](#continuous-variables)
   - [Discrete variables](#discrete-variables)
@@ -28,7 +28,7 @@ Deze pagina lezen in het [Nederlands](KEUZE-TOETS).
   - [How do I create a rank order of my skewed data in SPSS?](#how-do-i-create-a-rank-order-of-my-skewed-data-in-spss)
 - [References](#references)
 
-# Schema which test for which comparison
+# Overview: which test for which comparison
 
 <table>
 <tr>
@@ -89,7 +89,7 @@ ordinal</th>
 </tr>
 </table>
 
-# Schema which analysis for which association
+# Overview: which analysis for which association
 
 <table>
 <tr>
@@ -190,7 +190,7 @@ The patients who appear in both sources can be compared using a paired [McNemar'
 
 # How do I assess the normality of my data?
 
-You can assess whether the study sample could originate from a [normally distributed population](http://nl.wikipedia.org/wiki/Normale_verdeling) by looking at the histogram and the normality plot. A formal test can also be performed, for example the Kolmogorov-Smirnov test or the Shapiro-Wilk test (in SPSS 16: Analyze- Descriptive Statistics->Explore, under the "Plots" heading check 'Histogram' and 'Normality plots with tests', and if applicable specify the grouping variable under "Factor List"). Note, however, that with large sample sizes these tests can already flag a small (and for the intended analysis possibly irrelevant) deviation from normality as significant, while with small sample sizes gross deviations from normality may not turn out to be statistically significant. So never base your assessment on these tests alone; also make a graphical assessment and take the sample size into account.
+You can assess whether the study sample could originate from a [normally distributed population](https://en.wikipedia.org/wiki/Normal_distribution) by looking at the histogram and the normality plot. A formal test can also be performed, for example the Kolmogorov-Smirnov test or the Shapiro-Wilk test (in SPSS 16: Analyze->Descriptive Statistics->Explore, under the "Plots" heading check 'Histogram' and 'Normality plots with tests', and if applicable specify the grouping variable under "Factor List"). Note, however, that with large sample sizes these tests can already flag a small (and for the intended analysis possibly irrelevant) deviation from normality as significant, while with small sample sizes gross deviations from normality may not turn out to be statistically significant. So never base your assessment on these tests alone; also make a graphical assessment and take the sample size into account.
 
 For datasets with >25 observations, parametric tests such as the [t-test](T-test-EN) can still be used even with a somewhat skewed distribution; see a clear explanation in this article [<a href="#ref-cessie2020">1</a>].
 
@@ -205,7 +205,7 @@ However, when you have enough data, you can find even an irrelevant but statisti
 
 *The Kolmogorov-Smirnov test appears to be available in two ways via SPSS, namely via Explore -> Normality plots with tests or via Nonparametric tests ->1 sample K-S. These two methods appear to give 'opposite' results for my data.*
 
-Sharp observation that the two K-S tests do not lead to the same conclusion. I quote from the SPSS help accompanying the non-parametric command:
+Well spotted that the two K-S tests do not lead to the same conclusion. I quote from the SPSS help accompanying the non-parametric command:
 
 "The power of the test to detect departures from the hypothesized distribution may be seriously diminished. For testing against a normal distribution with estimated parameters, consider the adjusted K-S Lilliefors test (available in the Explore procedure)."
 

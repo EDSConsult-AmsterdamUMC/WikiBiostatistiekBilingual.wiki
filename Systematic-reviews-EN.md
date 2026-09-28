@@ -66,7 +66,7 @@ It is possible that, when extracting the research data, not all desired paramete
 
 ## Presenting and interpreting results
 
-The results of the systematic review are presented in the form of tables and figures, such as a PRISMA flowchart to show the results of the search strategy. A 'Summary of Findings' table gives a short and powerful overview of the amount of 'evidence', the quality of that evidence, and the size of the effects. GRADE is the designated method for assessing the strength of evidence.
+The results of the systematic review are presented in the form of tables and figures, such as a PRISMA flowchart to show the results of the search strategy. A 'Summary of Findings' table gives a concise overview of the amount of 'evidence', the quality of that evidence, and the size of the effects. GRADE is the designated method for assessing the strength of evidence.
 
 A [meta-analysis](Meta-analysis-EN) is a statistical technique in which the results of different studies are combined into an 'overall' result [<a href="#ref-field2010">2</a>]. An important condition for performing a meta-analysis is that the studies are sufficiently similar to one another. In general, it is not recommended to perform a meta-analysis on results from a combination of randomized trials, observational cohorts, and case series. It is also not recommended to include very small studies or studies of "poor" methodological quality. Furthermore, it is advisable to check whether it is plausible that each individual is included only once in the meta-analysis. This is especially important when there are multiple articles describing a single randomized trial, cohort, or registry.
 

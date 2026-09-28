@@ -45,9 +45,9 @@ R is a freely available statistical package that can be downloaded at [http://ww
 
 It is preferable for the randomization of an RCT to be computer-driven and/or performed by an independent person. Two computer-driven options for this are ALEA and Castor.
 
-[ALEA](https://www.aleaclinical.eu/) is an application designed by the Netherlands Cancer Institute. ALEA is validated for use in GCP trials. With ALEA, you can carry out the randomization procedure online. When a new patient is included, the web can be queried to determine which study arm that patient has been randomized to. Patients are randomized via the ALEA website within their own protected study implementation. ALEA can support all types of randomized studies.
+[ALEA](https://www.aleaclinical.eu/) is an application designed by the Netherlands Cancer Institute. ALEA is validated for use in GCP trials. With ALEA, you can carry out the randomization procedure online. When a new patient is included, the website can be queried to determine which study arm that patient has been randomized to. Patients are randomized via the ALEA website within their own protected study environment. ALEA can support all types of randomized studies.
 
-Castor is an online platform for building Electronic Case Report Forms (eCRFs). This platform can also perform a form of randomization: stratified block randomization with alternating block sizes.
+Castor is an online platform for building Electronic Case Report Forms (eCRFs). This platform can also perform a form of randomization: stratified block randomization with varying block sizes.
 
 ## Sample size calculations and power analyses
 

@@ -6,7 +6,7 @@ Deze pagina lezen in het [Nederlands](Grafieken).
 
 ## Can I change the whiskers of my boxplots?
 
-*I would like to discuss drawing a chart: with the box-plot option in SPSS, I get whiskers that do not show the 10th and 90th percentiles, and I would like them to. Is this possible in another program, for example Prism?*
+*I have a question about drawing a chart: with the box-plot option in SPSS, I get whiskers that do not show the 10th and 90th percentiles, and I would like them to. Is this possible in another program, for example Prism?*
 
 In [SPSS](Statistical-software-EN#spss) and many other statistical programs, you indeed cannot change the boxplots. This is because the whiskers of boxplots in principle have a fixed length, so that everyone knows how to interpret them. It is therefore not very common to use the 10th and 90th percentile for this.
 

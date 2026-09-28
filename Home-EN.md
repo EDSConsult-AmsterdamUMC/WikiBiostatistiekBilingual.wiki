@@ -6,7 +6,7 @@ Deze pagina lezen in het [Nederlands](Home).
 
 This wiki provides answers to frequently asked questions about statistics in medical research.
 
-Go directly to the **[SELECTION GUIDE](Choosing-the-right-test-EN)** for **[tests](Choosing-the-right-test-EN#schema-which-test-for-which-comparison)** or **[associations](Choosing-the-right-test-EN#schema-which-analysis-for-which-association)**</big> or start your search via the overview below.
+Go directly to the **[SELECTION GUIDE](Choosing-the-right-test-EN)** for **[tests](Choosing-the-right-test-EN#overview-which-test-for-which-comparison)** or **[associations](Choosing-the-right-test-EN#overview-which-analysis-for-which-association)**</big> or start your search via the overview below.
 
 <big> **Overview of topics** </big>
 
@@ -14,7 +14,7 @@ Go directly to the **[SELECTION GUIDE](Choosing-the-right-test-EN)** for **[test
 <tr>
   <th></th>
   <th>Design</th>
-  <th>Analyse</th>
+  <th>Analysis</th>
   <th>Other</th>
 </tr>
 <tr>
@@ -44,8 +44,8 @@ Go directly to the **[SELECTION GUIDE](Choosing-the-right-test-EN)** for **[test
 </tr>
 <tr>
   <th>Statistical measures</th>
-  <th><a href="Choosing-the-right-test-EN#schema-which-analysis-for-which-association">Association measures</a></th>
-  <th><a href="Choosing-the-right-test-EN#schema-which-test-for-which-comparison">Standard tests</a></th>
+  <th><a href="Choosing-the-right-test-EN#overview-which-analysis-for-which-association">Association measures</a></th>
+  <th><a href="Choosing-the-right-test-EN#overview-which-test-for-which-comparison">Standard tests</a></th>
   <th>Regression analysis</th>
 </tr>
 <tr>

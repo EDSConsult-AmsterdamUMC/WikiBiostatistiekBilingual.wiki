@@ -35,7 +35,7 @@ Deze pagina lezen in het [Nederlands](Cochran's-Q-toets).
 </tr>
 </table>
 
-For this comparison you can use Cochran's Q test. This tests, in 1 test, whether there is a difference across the three paired areas. If a difference is found, you can optionally zoom in on a pairwise comparison between 2 areas using the [McNemar's test](McNemar's-test-EN).
+For this comparison you can use Cochran's Q test. This tests, in a single test, whether there is a difference across the three paired areas. If a difference is found, you can optionally zoom in on a pairwise comparison between 2 areas using [McNemar's test](McNemar's-test-EN).
 
 ## Where do I find Cochran's Q test in SPSS?
 

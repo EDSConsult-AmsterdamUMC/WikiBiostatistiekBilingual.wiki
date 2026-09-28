@@ -62,7 +62,7 @@ No. Diagnostic efficiency (the sum of true positives and true negatives divided 
 
 The diagnostic capacity of a test can be represented graphically by constructing a ROC curve corresponding to a particular odds ratio. This can, of course, also be represented graphically by the area under this curve. This approach assumes that the odds ratios for each test result on a test with continuous results do not differ significantly from one another, and that tests with dichotomous results are conceived as producing continuous test results. This latter assumption allows tests with continuous or dichotomous test results to be compared with each other in terms of their overall degree of diagnostic accuracy (provided it can be assumed and/or postulated that the odds ratio theoretically remains constant at every cut-off point).
 
-More often, empirical ROC curves are constructed for continuous test results. These are characterized by a jagged, anything-but-smooth course tending toward a curve-like shape, because they represent the sensitivity and specificity at different cut-off points. The area under the curve is also calculated differently than for curves constructed to correspond with the odds ratio.
+More often, empirical ROC curves are constructed for continuous test results. These have a jagged, step-like shape that only roughly approximates a smooth curve, because they represent the sensitivity and specificity at different cut-off points. The area under the curve is also calculated differently than for curves constructed to correspond with the odds ratio.
 
 ## How do I analyze the reliability of my measurement method?
 

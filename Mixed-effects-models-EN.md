@@ -71,7 +71,7 @@ A [GEE](https://en.wikipedia.org/wiki/Generalized_estimating_equation), also cal
 
 *3. How do you present the results of this mixed analysis?*
 
-1. Whether AR(1) is the best cannot really be said in general; that depends on the correlation between the time points in your data. You could, for example, run all possible structures and then choose the one with the smallest AIC (smaller is better, as it also says underneath).
+1. Whether AR(1) is the best cannot really be said in general; that depends on the correlation between the time points in your data. You could, for example, run all possible structures and then choose the one with the smallest AIC (smaller is better, as the output also notes).
 
 2. Time is indeed a fixed variable here, because you want to test the hypothesis of whether there is a change over time.
 
@@ -101,7 +101,7 @@ If you want to be able to say something about the size of the random effects (ho
 
 You will find the linear mixed models under Analyze -> Mixed models -> Linear. Procedures for other types of outcomes, such as dichotomous variables, can be found under Analyze -> Mixed Models -> Generalized.
 
-Note: in order to run a mixed model in SPSS, the data must be structured underneath each other, with each measurement on its own row and multiple rows belonging to the same patient (long format). This [SPSS manual](https://www.ibm.com/docs/en/spss-statistics/28.0.0?topic=models-using-linear-mixed-analyze-repeated-measurements) describes step by step how to restructure data into the format required for mixed models. If there are three repeated measurements from three patients, the result looks like this, for example:
+Note: in order to run a mixed model in SPSS, the data must be structured with each measurement on its own row and multiple rows belonging to the same patient (long format). This [SPSS manual](https://www.ibm.com/docs/en/spss-statistics/28.0.0?topic=models-using-linear-mixed-analyze-repeated-measurements) describes step by step how to restructure data into the format required for mixed models. If there are three repeated measurements from three patients, the result looks like this, for example:
 
 <table>
 <tr>

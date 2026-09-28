@@ -45,7 +45,7 @@ A power analysis calculates the number of participants (sample size) needed for 
 
 ## Why do I need a power analysis or sample size calculation?
 
-One of the most frequently asked questions before a study starts is: how many patients, participants or laboratory animals do I need for this study? This is an important question; an incorrect sample size can raise ethical objections. Underestimating the sample size can mean that a true effect is not detected by the study, so that participants were tested for nothing. The study will then lead to a false-negative conclusion. A sample size that is too large can also raise objections. If the intervention turns out to be effective, unnecessarily many participants are treated in the control group. If the intervention turns out not to work, too many participants are exposed to an ineffective intervention [<a href="#ref-jones2003">1</a>,<a href="#ref-florey1993">2</a>].
+One of the most frequently asked questions before a study starts is: how many patients, participants or laboratory animals do I need for this study? This is an important question; an incorrect sample size can raise ethical objections. Underestimating the sample size can mean that a true effect is not detected by the study, so that participants were tested needlessly. The study will then lead to a false-negative conclusion. A sample size that is too large can also raise objections. If the intervention turns out to be effective, unnecessarily many participants are treated in the control group. If the intervention turns out not to work, too many participants are exposed to an ineffective intervention [<a href="#ref-jones2003">1</a>,<a href="#ref-florey1993">2</a>].
 
 ## When do I need a power analysis?
 
@@ -162,7 +162,7 @@ However, the calculated sample size may be insufficient for the secondary endpoi
 
 ## Does a correct sample size calculation correct for measurement errors?
 
-A sample size calculation takes into account the influence of non-systematic errors, i.e. random variation in the sample. A sample size calculation does not provide a solution for other types of errors. Then you should think of systematic errors (for example, poor calibration of measuring equipment). This also applies to the (unwanted) influence of other variables on the study outcomes (for example, confounders). Systematic bias must be corrected for in the study design and/or in the analysis phase.
+A sample size calculation takes into account the influence of non-systematic errors, i.e. random variation in the sample. A sample size calculation does not provide a solution for other types of errors. Examples are systematic errors (for example, poor calibration of measuring equipment). This also applies to the (unwanted) influence of other variables on the study outcomes (for example, confounders). Systematic bias must be corrected for in the study design and/or in the analysis phase.
 
 ## When is a post hoc power analysis useful?
 
@@ -184,7 +184,7 @@ A more direct way is to look at how much power you had to pick up a (minimally) 
 
 ### How do I perform a power analysis for an equivalence study?
 
-In an equivalence study you try to demonstrate that groups are the same. Variation in the observations will still be present in these groups too. Therefore it must be specified which (small) difference between the groups is negligible, i.e. at which difference you still consider the groups equal (equivalence limit difference). It must also be specified which difference is expected (expected difference). The expected difference will usually be smaller than the equivalence limit difference used. A power of 90% is often chosen, so that you have a lower chance of incorrectly rejecting the null hypothesis, which in an equivalence study means incorrectly rejecting the existence of a difference between the groups.
+In an equivalence study you try to demonstrate that groups are the same. Variation in the observations will still be present in these groups too. Therefore it must be specified which (small) difference between the groups is negligible, i.e. at which difference you still consider the groups equal (the equivalence margin). It must also be specified which difference is expected (expected difference). The expected difference will usually be smaller than the equivalence margin used. A power of 90% is often chosen, so that you have a lower chance of incorrectly rejecting the null hypothesis, which in an equivalence study means incorrectly rejecting the existence of a difference between the groups.
 
 ### How do I calculate a sample size for a kappa coefficient?
 
@@ -217,7 +217,7 @@ There is a relationship between the number of participants in a cluster and the 
 
 > After intervention (placebo/experimental), the goal is to demonstrate an average reduction of 0.1 mmol/L cholesterol in patients with a power of 90% and a significance of 5%. The intervention is randomized across general practices. With 10 patients per practice, 558 practices are needed (4% more patients than in a trial randomized at the individual patient level). With 50 patients per practice, 126 practices are needed (17% more patients than a regular trial). With 500 patients per practice, only 32 clusters are needed, but almost 3 times as many patients are required as in a regular randomized trial. The extra patients resulting from the cluster effect are called the design effect or the inflation factor.
 
-For the sample size calculation of a cluster-randomized trial you need the following information: significance level; power; standard deviation; clinically relevant difference; the number of patients per cluster (k); the correlation between patients in the same cluster $\rho$ (usually $\rho > 0,05$). When calculating the sample size for cluster-randomized trials, it is often recommended to use a so-called inflation factor of $1+(n-1)\rho$, where n = the average cluster size and $\rho$ is the [intraclass correlation coefficient](Intraclass-correlation-coefficient-EN). A step-by-step explanation of this has been published [<a href="#ref-mccarthy2007">15</a>].
+For the sample size calculation of a cluster-randomized trial you need the following information: significance level; power; standard deviation; clinically relevant difference; the number of patients per cluster (k); the correlation between patients in the same cluster $\rho$ (usually $\rho > 0.05$). When calculating the sample size for cluster-randomized trials, it is often recommended to use a so-called inflation factor of $1+(n-1)\rho$, where n = the average cluster size and $\rho$ is the [intraclass correlation coefficient](Intraclass-correlation-coefficient-EN). A step-by-step explanation of this has been published [<a href="#ref-mccarthy2007">15</a>].
 
 ### How can I perform a sample size calculation for a hierarchical design?
 
@@ -286,17 +286,17 @@ I looked at the references cited by nQuery [<a href="#ref-hsieh1989">21</a>] and
 
 The standard power analysis for GWAS is similar to that for a study looking at 1 SNP, except that the significance level is lowered. Usually we use a [Bonferroni correction](Multiple-testing-EN), so the significance level then becomes 0.05 divided by the number of SNPs. So if you use a 250K chip and 200K SNPs meet all quality criteria, then the significance level becomes 0.05/200,000 = 0.00000025. If you use a larger platform with, say, 1,000,000 SNPs, or if you impute SNPs to GONL or 1000genomes, then we use the so-called "genomewide significance" of 8.5x10^9. If you limit the analysis to nonsynonymous SNPs with MAF>5%, this greatly limits the number. I think most general platforms contain very few such SNPs, and even dedicated platforms (such as the cardiochip, metabochip or cancer chips) have very few such SNPs with MAF>5%. Here too, the significance level equals 0.05/number of remaining SNPs.
 
-The comparison you are going to make concerns the genotyping of a SNP in the groups of patients with good or less good kidney function. Suppose you are going to look at the percentage of patients with genotypes AA or Aa versus genotype aa, then you can call these percentages $p_1$ and $p_2$. You need to make statements about those $p_1$ and $p_2$, and then you can use the standard sample size formula:
+The comparison you are going to make concerns the genotyping of a SNP in the groups of patients with good or poorer kidney function. Suppose you are going to look at the percentage of patients with genotypes AA or Aa versus genotype aa, then you can call these percentages $p_1$ and $p_2$. You need to make statements about those $p_1$ and $p_2$, and then you can use the standard sample size formula:
 
 $N_{\rm{per\,
-groep}} = \frac{(z_{\alpha} + z_{\beta})^2 * (p_1*(1-p_1)+p_2*(1-p_2))}{(p_1-p_2)^2}$.
+group}} = \frac{(z_{\alpha} + z_{\beta})^2 * (p_1*(1-p_1)+p_2*(1-p_2))}{(p_1-p_2)^2}$.
 
 $\beta$ = 1-power and if power is 80%, then $z_{\beta}$=0.84 (if power is 90%, then $z_{\beta}$=1.28).
 $\alpha$ = significance level and if $\alpha$=0.05, then $z_{\alpha}$=1.96. If $\alpha=\frac{0.05}{200000}$, then $z_{\alpha}$=5.16, and if $\alpha=$0.000000085 then $z_{\alpha}$=5.36.
 
-Suppose you assume that in the "healthy" population the AA+Aa genotype occurs in 10% of people, then $p_1$=0.10. Suppose further that the [odds ratio](Association-measures-2x2-table-EN#odds-ratio) of this SNP for having less good kidney function equals 2.5. Then you expect that $p_2$ is approximately equal to 0.10*2.5 = 0.25 (you can calculate this a bit more precisely). To have 80% power to find such a SNP significant when testing 200,000 SNPs, you need
+Suppose you assume that in the "healthy" population the AA+Aa genotype occurs in 10% of people, then $p_1$=0.10. Suppose further that the [odds ratio](Association-measures-2x2-table-EN#odds-ratio) of this SNP for having poorer kidney function equals 2.5. Then you expect that $p_2$ is approximately equal to 0.10*2.5 = 0.25 (you can calculate this a bit more precisely). To have 80% power to find such a SNP significant when testing 200,000 SNPs, you need
 
-$N_{\rm{per\, groep}} = \frac{(5.16+0.84)^2 * (0.10*(1-0.10)+0.25*(1-0.25))} {(0.10-0.25)^2} = 444$
+$N_{\rm{per\, group}} = \frac{(5.16+0.84)^2 * (0.10*(1-0.10)+0.25*(1-0.25))} {(0.10-0.25)^2} = 444$
 
 patients with poor and 444 patients with good kidney function.
 

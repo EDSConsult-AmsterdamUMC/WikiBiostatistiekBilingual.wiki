@@ -25,7 +25,7 @@ Criteria for whether or not to correct can include:
 
 - The phase of the research. It is sometimes argued that more hypothesis-generating research does not need to correct, whereas, for example, phase 3 research certainly must. When the research is still exploratory, incorrectly identifying an effect will lead to further research into it. This is a less serious consequence than bringing to market a drug that has incorrectly been labeled effective.
 - The number of tests you perform. When comparing, for example, 3 groups, correction will not be necessary. In genetics, where thousands of possible mutations are tested, it will be.
-- To what extent was the observed effect expected in advance? If a clearly hypothesized question is tested, the false positive risk will be raised less quickly than when everything available is tested haphazardly.
+- To what extent was the observed effect expected in advance? If a clearly hypothesized question is tested, the risk of false positives increases less than when everything available is tested haphazardly.
 
 ## How can I correct using the Bonferroni method?
 
@@ -41,9 +41,9 @@ The Bonferroni correction is not specific to a parametric test. You can therefor
 
 ## How can I correct using less strict methods than the Bonferroni adjustment?
 
-*I have a question about correcting for multiple testing. For this I used the Bonferroni method in an article, dividing the significance level by the number of tests. The reviewer of this article finds that a bit too drastic and suggests the Holm's or Hochberg's method (unknown to me). How can I apply these correction methods?*
+*I have a question about correcting for multiple testing. For this I used the Bonferroni method in an article, dividing the significance level by the number of tests. The reviewer of this article finds that a bit too drastic and suggests Holm's or Hochberg's method (unknown to me). How can I apply these correction methods?*
 
-The Holm's method is simple to do by hand (or in Excel or similar). It comes down to multiplying the lowest p-value by the number of tests, the second-lowest by the number of tests minus one, the third-lowest p-value by the number of tests minus two, etc. Equivalently, you can also say that you divide the significance level alpha used for the lowest p-value by the number of tests, for the second-lowest p-value by the number of tests minus one, etc. You can also see it explained [here](http://en.wikipedia.org/wiki/Holm%E2%80%93Bonferroni_method).
+Holm's method is simple to do by hand (or in Excel or similar). It comes down to multiplying the lowest p-value by the number of tests, the second-lowest by the number of tests minus one, the third-lowest p-value by the number of tests minus two, etc. Equivalently, you can also say that you divide the significance level alpha used for the lowest p-value by the number of tests, for the second-lowest p-value by the number of tests minus one, etc. You can also see it explained [here](http://en.wikipedia.org/wiki/Holm%E2%80%93Bonferroni_method).
 
 An example of a more advanced method is the method of Benjamini and Hochberg. This method tries to keep the proportion of false positives under control. These (and many other) adjusted p-values are fairly easy to obtain via the mt.rawp2adjp function in the [R](Statistical-software-EN#r) package multtest. You give this function the raw p-values and get the corrected ones back. See also the [multtest manual](http://www.bioconductor.org/packages/release/bioc/manuals/multtest/man/multtest.pdf).
 

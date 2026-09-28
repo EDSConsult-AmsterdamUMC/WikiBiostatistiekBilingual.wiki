@@ -17,7 +17,7 @@ This [biostatistics wiki](About-EN) is based on [Mediawiki](http://www.mediawiki
 
 Everyone is welcome to improve this website. A user account is required for this. Do you have comments about, or would you like to contribute to, the biostatistics wiki? Then email edsconsult@amsterdamumc.nl.
 
-If you are logged in with an account, click on **'edit**' to be able to write. You will land on an editing screen for the page you are currently on. Read this [guide](http://nl.wikipedia.org/wiki/Help:Uitleg) and the codes below to learn how to improve the readability of your changes. All changes are immediately visible to everyone after you click 'save page'. Changes are moderated by a statistician. Read about [authorship](Authorship-EN) on our site.
+If you are logged in with an account, click on **'edit**' to be able to write. You will land on an editing screen for the page you are currently on. Read this [guide](https://en.wikipedia.org/wiki/Help:Introduction) and the codes below to learn how to improve the readability of your changes. All changes are immediately visible to everyone after you click 'save page'. Changes are moderated by a statistician. Read about [authorship](Authorship-EN) on our site.
 
 ## Layout codes
 
@@ -63,7 +63,7 @@ Below is a "cheatsheet" containing commonly used layout tricks. Adapted from [EC
 </tr>
 <tr>
   <td>|<a href="https://en.wikipedia.org/wiki/How_to_edit_a_page#Links_and_URLs">Internal link</a><br />
-(within Wikipedia)</td>
+(within this wiki)</td>
   <td><tt><code><a href="Name-of-page-EN">Name of page</a></code></tt><br />
 <tt><code><a href="Name-of-page-EN">display text</a></code></tt><br /></td>
   <td><a href="Name-of-page-EN">Name of page</a><br />
@@ -97,9 +97,9 @@ http://www.example.org</td>
   <td>Sign your posts <br />
 on talk pages</td>
   <td><tt><code>~~~~</code></tt></td>
-  <td>Your username *(tijdstip)*, <br />
+  <td>Your username *(time)*, <br />
 <ul>
-<li>(dag)* *(maand)* *(jaar)* (UTC)</li>
+<li>(day)* *(month)* *(year)* (UTC)</li>
 </ul></td>
 </tr>
 <tr>
@@ -173,4 +173,4 @@ Go to [OVERVIEW](Overview-EN) for an overview of all statistical topics on this 
 
 Go to [SELECTION GUIDE](Choosing-the-right-test-EN) for help in finding a suitable test or analysis.
 
-Or go back to [START](Home-EN).
+Or go back to [HOME](Home-EN).

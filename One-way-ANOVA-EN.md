@@ -23,7 +23,7 @@ If you want to test whether the means of 2 or more groups are equal to each othe
 The One-way ANOVA assumes that the groups come from a multivariate normal distribution (within each group, the variable is normally distributed). It then tests whether the means of these distributions are equal or not. The One-way ANOVA also assumes that the groups come from a distribution with the same variance (spread). With, for example, Levene's Test for equality of variance, you can test whether the variance in the groups can be assumed to be equal. If these conditions are not met, a non-parametric [Kruskal Wallis](Kruskal-Wallis-EN) analysis can be considered.
 
 Example of the use of the One-way ANOVA:
-Suppose you want to test whether the (10 log) CD4 count is equal for three arms in a study.
+Suppose you want to test whether the log10 CD4 count is equal for three arms in a study.
 
 <table>
 <tr>
@@ -55,7 +55,7 @@ Suppose you want to test whether the (10 log) CD4 count is equal for three arms 
 Now, the explanation provided with the program says that you should look critically at whether to reject the ANOVA if Bartlett's test does not come out far below 0.05, since with small numbers the Kruskal-Wallis is not such a powerful test. Can I indeed do this, because when I look at the graphs, the post-hoc analysis of the ANOVA (the Newman-Keuls test) gives a result that fits the visual data much better?*
 
 Your reasoning is correct. Tests for equal variances are sometimes strict (particularly with small numbers). A p-value of 0.04 is close to the threshold at which you may accept it. I would indeed look at the raw (log) values and consider what you see there. With small numbers, outliers in particular can lead to different results. So that is something you could look into further. If you do indeed have a large outlier, you should check whether, once it is removed, the ANOVA of the ln value is still significant.
-Non-parametric tests are indeed often stricter (and thus less quickly significant) than parametric tests, but are also much less influenced by outliers.
+Non-parametric tests are indeed often stricter (and thus less likely to reach significance) than parametric tests, but are also much less influenced by outliers.
 
 ## Where do I find the One-way ANOVA in SPSS?
 

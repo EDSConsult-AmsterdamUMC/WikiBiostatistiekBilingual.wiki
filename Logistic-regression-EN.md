@@ -38,7 +38,7 @@ Unlike [linear regression](Linear-regression-EN), logistic regression does not r
 
 ## How does logistic regression work?
 
-In a logistic regression model it is not the dichotomous outcome itself that is modeled, but the probability of that outcome. Because a probability ranges from a minimum of 0 to a maximum of 1, and in linear regression the outcome variable must be continuous, we cannot use the probability directly as the outcome variable. We can, however, make use of the relative probability: the [odds](https://nl.wikipedia.org/wiki/Odds). After all, the odds can be regarded as a continuous variable ranging from 0 to infinity. Statistically, one further step is still needed. The odds range from 0 to infinity; values below 0 are not possible. The outcome variable used is therefore not the odds itself, but the natural logarithm of the odds. This ln(odds), also called the logit, can take on any value between minus infinity and infinity. In the logistic regression equation
+In a logistic regression model it is not the dichotomous outcome itself that is modeled, but the probability of that outcome. Because a probability ranges from a minimum of 0 to a maximum of 1, and in linear regression the outcome variable must be continuous, we cannot use the probability directly as the outcome variable. We can, however, make use of the relative probability: the [odds](https://en.wikipedia.org/wiki/Odds). After all, the odds can be regarded as a continuous variable ranging from 0 to infinity. Statistically, one further step is still needed. The odds range from 0 to infinity; values below 0 are not possible. The outcome variable used is therefore not the odds itself, but the natural logarithm of the odds. This ln(odds), also called the logit, can take on any value between minus infinity and infinity. In the logistic regression equation
 
 > $\ln(odds)=a+b_1X_1+b_2X_2+\cdots+b_kX_k$
 
@@ -83,7 +83,7 @@ The odds ratio (OR) for smoking compared to not smoking with respect to having a
 
 The 95% [confidence interval](Confidence-interval-EN) ranges from 1.70 to 7.86. There is a significant association, because the value corresponding to the null hypothesis (no association: OR = 1) lies outside the confidence interval.
 
-We will now repeat this analysis, but this time using logistic regression. If, in the screens of the Binary Logistic module in [SPSS](Statistical-software-EN#spss), we enter the variable 'type of subject' as the dependent variable (0 = control, 1 = patient) and the variable 'smoking' (0 = no, 1 = yes) as the independent variable, then SPSS will, among other output, generate the concluding table "Variables in the Equation".
+We will now repeat this analysis, but this time using logistic regression. If, in the screens of the Binary Logistic module in [SPSS](Statistical-software-EN#spss), we enter the variable 'type of subject' as the dependent variable (0 = control, 1 = patient) and the variable 'smoking' (0 = no, 1 = yes) as the independent variable, then SPSS will, among other output, generate the final table "Variables in the Equation".
 
 <table>
 <tr>
@@ -132,9 +132,9 @@ The logistic regression coefficient for smoking has the value 1.368. The Wald te
 
 ## How do I interpret my SPSS output when using a multiple logistic model?
 
-In this example, we will use multiple (['multiple' or 'multivariable'](Multivariable-regression-EN)) logistic regression to include several independent variables (covariates) in the model at the same time. Suppose that in a prospective cohort study of 115 elderly patients admitted to hospital, we want to predict the probability of delirium occurring (0 = no, 1 = yes) during their admission. We do this using the following patient characteristics: cognitive functioning prior to admission (0 = no impairment, 1 = impairment), ADL level prior to admission (0 = not limited, 1 = limited), and age (continuous variable). Note that the estimated OR for a continuous variable, in this case age, must be interpreted as the OR for developing delirium associated with a one-unit difference in age (here expressed in years). Suppose, for example, that the variable 'age' has an OR of 1.028 (as in the example); this means that the odds of developing delirium for a person who is one year older are 1.028 times as high as the odds for a person who is one year younger.
+In this example, we will use multiple (or [multivariable](Multivariable-regression-EN)) logistic regression to include several independent variables (covariates) in the model at the same time. Suppose that in a prospective cohort study of 115 elderly patients admitted to hospital, we want to predict the probability of delirium occurring (0 = no, 1 = yes) during their admission. We do this using the following patient characteristics: cognitive functioning prior to admission (0 = no impairment, 1 = impairment), ADL level prior to admission (0 = not limited, 1 = limited), and age (continuous variable). Note that the estimated OR for a continuous variable, in this case age, must be interpreted as the OR for developing delirium associated with a one-unit difference in age (here expressed in years). Suppose, for example, that the variable 'age' has an OR of 1.028 (as in the example); this means that the odds of developing delirium for a person who is one year older are 1.028 times as high as the odds for a person who is one year younger.
 
-SPSS shows the following results in the concluding table "Variables in the Equation":
+SPSS shows the following results in the final table "Variables in the Equation":
 
 <table>
 <tr>
@@ -278,11 +278,11 @@ Your per-minute interpretation is correct. To get a more meaningful OR, you coul
 </tr>
 </table>
 
-To interpret the odds ratio for categorical variables, it is important to know which coding SPSS uses. SPSS chooses a reference category for the categorical variables. It tells you which one in the table 'Categorical Variabele Codings':
+To interpret the odds ratio for categorical variables, it is important to know which coding SPSS uses. SPSS chooses a reference category for the categorical variables. It tells you which one in the table 'Categorical Variables Codings':
 
 <table>
 <tr>
-  <th colspan="5">Categorical Variabele Codings</th>
+  <th colspan="5">Categorical Variables Codings</th>
 </tr>
 <tr>
   <td rowspan="2" width="70"></td>
@@ -325,7 +325,7 @@ Incidentally, the variable HIV does not appear to contribute significantly in th
 
 *For age, I was unsure whether to leave it as a continuous value or divide it into (4) age categories. Can you help me with this?*
 
-Statistically, it is cleaner to include age as a continuous predictor and assume a linear relationship, because then you only have to estimate 1 parameter, leaving more room in the model for estimating other effects. That single parameter represents the extra risk per year, and you then assume that the effect of one extra year does not depend on the starting age. For example, age 21 compared to age 20 then gives the same amount of 'extra risk' as age 76 compared to age 75. To check whether that assumption is reasonable for your data, you could first analyze the data divided into (4, or possibly more — you do need a reasonable number of people per category) categories. You can then see whether the risk estimate indeed increases nicely 'linearly'. For example:
+Statistically, it is cleaner to include age as a continuous predictor and assume a linear relationship, because then you only have to estimate 1 parameter, leaving more room in the model for estimating other effects. That single parameter represents the extra risk per year, and you then assume that the effect of one extra year does not depend on the starting age. For example, age 21 compared to age 20 then gives the same amount of 'extra risk' as age 76 compared to age 75. To check whether that assumption is reasonable for your data, you could first analyze the data divided into (4, or possibly more — you do need a reasonable number of people per category) categories. You can then see whether the risk estimate indeed indeed increases 'linearly'. For example:
 
 > <table>
 <tr>
@@ -350,7 +350,7 @@ Statistically, it is cleaner to include age as a continuous predictor and assume
 </tr>
 </table>
 
-increases beautifully in a linear fashion (every additional 10 years the OR is multiplied by 1.1), whereas a result such as
+increases in a clearly linear fashion (every additional 10 years the OR is multiplied by 1.1), whereas a result such as
 
 > <table>
 <tr>
@@ -375,13 +375,13 @@ increases beautifully in a linear fashion (every additional 10 years the OR is m
 </tr>
 </table>
 
-does not increase nicely at all: 30-40 gives more risk than 20-30, and 40-50 gives less risk than 20-30. In this second example, including age as a continuous predictor does not fit well.
+does not increase linearly at all: 30-40 gives more risk than 20-30, and 40-50 gives less risk than 20-30. In this second example, including age as a continuous predictor does not fit well.
 
 ## Should I include my ordinal predictor as a categorical variable in the logistic model?
 
 *I am currently running a logistic regression analysis. My predictors are ordinal variables (score 0, 1, 3 or 5). Should I enter these into the logistic regression model as categorical variables or not?*
 
-If you do not enter the variable as a categorical variable, a linear increasing or decreasing effect is assumed. That means that 1 odds ratio is estimated, indicating how much extra probability of the outcome a 1-point increase in the score gives. A predictor score of 3 versus a score of 1 then gives the same extra probability of the outcome as a predictor score of 5 versus 3. A score of 1 versus 0 gives half of that extra probability (all measured on the log-odds scale). If you do enter the predictor as categorical, then 3 odds ratios are estimated. The model can then freely estimate all kinds of effects. For example, it could turn out that categories 0 and 5 give a high probability of the outcome and categories 1 and 3 a low one. The direction of the effect therefore does not need to be nicely increasing or decreasing. Entering it as categorical imposes fewer restrictions and is therefore advisable. However, estimating all those separate effects requires more parameters (3 instead of 1), which could lead to less efficient estimates (less power). One piece of advice could be to first look at the results using a categorical predictor. If the odds ratios found increase or decrease nicely, you could consider entering the predictor as numeric after all, provided this is also consistent with your hypothesis.
+If you do not enter the variable as a categorical variable, a linear increasing or decreasing effect is assumed. That means that 1 odds ratio is estimated, indicating how much extra probability of the outcome a 1-point increase in the score gives. A predictor score of 3 versus a score of 1 then gives the same extra probability of the outcome as a predictor score of 5 versus 3. A score of 1 versus 0 gives half of that extra probability (all measured on the log-odds scale). If you do enter the predictor as categorical, then 3 odds ratios are estimated. The model can then freely estimate all kinds of effects. For example, it could turn out that categories 0 and 5 give a high probability of the outcome and categories 1 and 3 a low one. The direction of the effect therefore does not need to be consistently increasing or decreasing. Entering it as categorical imposes fewer restrictions and is therefore advisable. However, estimating all those separate effects requires more parameters (3 instead of 1), which could lead to less efficient estimates (less power). One piece of advice could be to first look at the results using a categorical predictor. If the odds ratios found increase or decrease consistently, you could consider entering the predictor as numeric after all, provided this is also consistent with your hypothesis.
 
 ## What do the regression coefficients in a logistic model mean?
 
@@ -471,7 +471,7 @@ There are also more statistically advanced solutions for this. These are particu
 
 *I performed a simple (univariable) logistic regression analysis with prognosis as the outcome measure (not severe n=26 or severe n=14), and the variable is a continuous measure. Result: B 9.970, SE 5.722, Wald 3.035, df1, Sign 0.081, Exp(B) 21371.871, 95%CI 0.288 to 1587561235. However, I don't understand how the OR can be so extremely high, and online I read that this is often related to bias. Could you explain to me what kind of bias this concerns and how I can interpret these results? Am I allowed to use this analysis?*
 
-The first thing I would check in such a case is the order of magnitude of the continuous predictor. What values can this predictor take? If it is something expressed in small units (for example, 0.0012 or similar), this can lead to such large odds ratios. For interpreting the OR, it is helpful to express the continuous predictor in numbers within a normal range, for example between 0 and 100. To achieve this, you can express the measurements in, for example, 'per mille' (= thousandths). You can do this by multiplying all the values of the predictor by 1000. The example value of 0.0012 then becomes 1.2. The interpretation of the OR then becomes 'how much does the odds of the event increase when the predictor increases by 1 thousandth'. Something similar can of course also be done with other scaling factors, such as 10^4 (0.0012 then becomes 12) or 10^5 (0.0012 then becomes 120), etc.
+The first thing I would check in such a case is the order of magnitude of the continuous predictor. What values can this predictor take? If it is something expressed in small units (for example, 0.0012 or similar), this can lead to such large odds ratios. For interpreting the OR, it is helpful to express the continuous predictor in numbers within a normal range, for example between 0 and 100. To achieve this, you can express the measurements in, for example, 'per mille' (= thousandths). You can do this by multiplying all the values of the predictor by 1000. The example value of 0.0012 then becomes 1.2. The interpretation of the OR then becomes 'how much do the odds of the event increase when the predictor increases by 1 thousandth'. Something similar can of course also be done with other scaling factors, such as 10^4 (0.0012 then becomes 12) or 10^5 (0.0012 then becomes 120), etc.
 
 I would also advise you to look at the distribution of the predictor. Strictly speaking, the predictor does not need to be normally distributed. However, the logistic model does make the assumption that a 1-unit increase in the predictor corresponds to a fixed increase in the (log) odds of the event (a linear relationship between the predictor and the log odds). If the predictor is very skewed, this linearity assumption is probably not plausible. A transformation of the predictor can produce a more symmetrically distributed predictor that may better fit the assumption.
 

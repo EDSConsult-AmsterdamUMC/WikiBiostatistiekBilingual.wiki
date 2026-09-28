@@ -35,7 +35,7 @@ The following SPSS syntax shows all the possibilities of the PROPOR function, in
 
 With the [binom](https://cran.r-project.org/web/packages/binom/binom.pdf)-package in R, you can determine many different types of confidence intervals.
 
-If you don't yet have much experience with R, this R code will probably get you sufficiently on your way:
+If you don't yet have much experience with R, this R code should be enough to get you started:
 
   install.packages(“binom”)
   require(binom)

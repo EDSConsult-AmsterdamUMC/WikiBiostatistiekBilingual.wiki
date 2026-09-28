@@ -25,7 +25,7 @@ Pearson's correlation coefficient *r*, sometimes also called the product-moment 
 
 You use this coefficient when you are interested in the linear relationship (= correlation) between two continuous variables X and Y, for example a study into the relationship between age and scores on a cognitive test. The values of the coefficient can range from -1 to +1. If there is a positive correlation, then as the value of X increases, the value of Y also increases. With a negative (opposite) correlation, as the value of X increases, the value of Y decreases. With a correlation of +1 or -1, there is a perfect relationship. In that case, the value of Y can be fully derived from the value of X (and vice versa). At a value of 0, there is no linear relationship at all.
 
-The correlation value is so-called dimensionless; this means that the correlation value is insensitive to the units in which X and Y are measured. Stated somewhat more statistically: r is insensitive to linear transformations of the variables X and Y. So if you had calculated a correlation between a patient's weight in kilograms and his body fat percentage, that correlation would be identical to what you would find if you had measured the patient's weight in pounds.
+The correlation value is dimensionless; this means that the correlation value is insensitive to the units in which X and Y are measured. Stated somewhat more statistically: r is insensitive to linear transformations of the variables X and Y. So if you had calculated a correlation between a patient's weight in kilograms and his body fat percentage, that correlation would be identical to what you would find if you had measured the patient's weight in pounds.
 
 ### How do I interpret Pearson's *r*?
 
@@ -39,7 +39,7 @@ You can find this correlation technique in SPSS under Analyze -> Correlate -> Bi
 
 ### When do I use Spearman's rank correlation?
 
-The variables X and Y are not always continuous in nature. If both, or one, of the variables is not continuous (but [discrete ordinal](Choosing-the-right-test-EN#what-type-is-my-data)) in nature, a Pearson correlation cannot be calculated. In that case, you can best express the association between X and Y as a Spearman rank correlation. The Spearman rank correlation coefficient is essentially equal to the Pearson correlation coefficient, calculated on the ranks of the data. The Spearman correlation is also a good alternative to the Pearson correlation when your dataset contains outliers. By replacing the data with ranks, outliers are given much less weight than when calculating the Pearson correlation.
+The variables X and Y are not always continuous in nature. If both, or one, of the variables is not continuous (but [discrete ordinal](Choosing-the-right-test-EN#what-type-is-my-data)) in nature, a Pearson correlation cannot be calculated. In that case, it is best to express the association between X and Y as a Spearman rank correlation. The Spearman rank correlation coefficient is essentially equal to the Pearson correlation coefficient, calculated on the ranks of the data. The Spearman correlation is also a good alternative to the Pearson correlation when your dataset contains outliers. By replacing the data with ranks, outliers are given much less weight than when calculating the Pearson correlation.
 
 ### Where do I find Spearman's rank correlation in SPSS?
 
