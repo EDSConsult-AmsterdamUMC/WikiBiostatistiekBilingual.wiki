@@ -9,6 +9,7 @@ Op de volgende pagina's vind je betrouwbaar materiaal om zelf meer te leren over
 - [Kennisbasis statistiek](https://web.archive.org/web/20211210235327/http://kennisbasisstatistiek.net/) - leeromgeving, uitgebreide glossary en forum over voornamelijk basisstatistiek - gemaakt door Herman Wijnne vanuit de Universiteit Utrecht
 - [Statnotes](http://www.statisticalassociates.com/booklist.htm) - diverse e-books over zowel basis als gevorderde statistische onderwerpen + hoe deze te specificeren in SPSS
 - [lezingenserie 'Help! Statistiek!'](http://www.rug.nl/umcg/faculteit/disciplinegroepen/epidemiologie/downloadarea/index) - presentaties van toegankelijke lezingen over verscheidene statistiek onderwerpen - afdeling Epidemiologie van het UMC Groningen
+- Talkstats. Gemodereerd forum over statistiek (Engels). *(De oorspronkelijke link, `http://talkstats.com/`, werkt niet meer.)*
 - [BMJ - Statistics at Square One](http://www.bmj.com/collections/statsbk/) Basisboek over biostatistiek, eerste uitgave in 1976, nu online beschikbaar via BMJ, auteur M J Campbell. Alle basis testen, correlatie en regressie en survival analyse in detail uitgelegd, incl. formules waarmee de testen uitgerekend kunnen worden. 
 - [SPSS Tools](https://www.spsstools.net/en/) Website van Raynald Levesque met veel handige syntax van bewerkingen in spss.
 - [YouTube kanaal 'how2stats'](http://www.youtube.com/playlist?list=UUr3OHuCSrwAO2KYP2CJB6zg&page=1) met >200 filmpjes over toetsen in SPSS.

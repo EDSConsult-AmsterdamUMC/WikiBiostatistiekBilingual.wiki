@@ -61,6 +61,7 @@ Je vindt de One-way ANOVA in SPSS onder Analyze->Compare Means.
 
 ## Referenties
 
+- A short guide to running ANOVA:s in SPSS. Door Jörgen Ripa - legt uit hoe one-way anova's, maar ook meer geavanceerde ANOVAs, in SPSS gespecificeerd kunnen. Zeer handig om de ANOVA SPSS syntax beter te begrijpen. *(De oorspronkelijke link, `http://www.teorekol.lu.se/statistics_for_biologists/SPSS_ANOVA_guide.pdf`, werkt niet meer.)*
 
 ---
 

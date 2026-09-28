@@ -49,7 +49,7 @@ Mixed effects-modellen en GEE-modellen zijn flexibeler dan de [repeated measures
 
 *Ik wil graag van een bepaalde meting in de tijd, op verschillende tijdstippen gemeten, de 'area under the curve' bepalen. Ik kom er met SPSS niet uit. Ik moet er namelijk een stuk of 300 bepalen... heeft u nog een advies?*
 
-Binnen SPSS kun je 'loops' gebruiken om bewerkingen of hercoderingen efficiënt uit te voeren. Je kunt de volgende [syntax](https://wikistatistiek.amc.nl/images/8/89/Syntax_for_calculating_AUC.doc) gebruiken, deze rekent per patiënt een area under the curve uit. Bovenaan het document staat beschreven hoe je de variabelen in SPSS moet hebben staan.
+Binnen SPSS kun je 'loops' gebruiken om bewerkingen of hercoderingen efficiënt uit te voeren. Je kunt de volgende [syntax](https://wikistatistiek.amc.nl/images/Syntax_for_calculating_AUC.doc) gebruiken, deze rekent per patiënt een area under the curve uit. Bovenaan het document staat beschreven hoe je de variabelen in SPSS moet hebben staan.
 
 ## Hoe kan ik data van 4 experimenten combineren?
 
