@@ -20,7 +20,7 @@ Deze pagina lezen in het [Nederlands](Multivariabele-regressie).
 - [How do I choose which variables to include in my model?](#how-do-i-choose-which-variables-to-include-in-my-model)
 - [There is overlap between two of our predictors — are they allowed to be included together in a multivariable model?](#there-is-overlap-between-two-of-our-predictors--are-they-allowed-to-be-included-together-in-a-multivariable-model)
 - [How should I adjust for baseline values?](#how-should-i-adjust-for-baseline-values)
-- [Referenties](#referenties)
+- [References](#references)
 - [Additional resources](#additional-resources)
 
 In a multivariable regression, multiple predictors are related to the outcome simultaneously. A multivariable regression model is often used to adjust for possible confounders.
@@ -117,9 +117,9 @@ The degree of overlap between the two predictors indeed should not be too high, 
 
 *As you can see, there is a difference in significance depending on the adjustment for baseline. Which outcome should I use?*
 
-A likely explanation for your results is that the correlation between age and the HOOS score at baseline is causing the apparent significance in model 3. In general it is advisable to include the baseline score as a covariate in the model; see also the [EMA Guideline on adjustment for baseline covariates (draft April 2013)](Multivariabele-regressie-EN#referenties), paragraph 4.2.6, which also mentions the expected agreement between model 1 and 2.
+A likely explanation for your results is that the correlation between age and the HOOS score at baseline is causing the apparent significance in model 3. In general it is advisable to include the baseline score as a covariate in the model; see also the [EMA Guideline on adjustment for baseline covariates (draft April 2013)](Multivariabele-regressie-EN#references), paragraph 4.2.6, which also mentions the expected agreement between model 1 and 2.
 
-## Referenties
+## References
 
 <ol>
 <li><a id="ref-Sullivan2004"></a>Sullivan LM et al.. Presentation of multivariate data for clinical use: The Framingham Study risk score functions. Stat Med. 2004;23(10):1631-60 <a href="https://pubmed.ncbi.nlm.nih.gov/15122742/">PMID: 15122742</a></li>

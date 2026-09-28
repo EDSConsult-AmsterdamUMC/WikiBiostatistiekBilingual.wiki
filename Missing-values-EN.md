@@ -14,7 +14,7 @@ Deze pagina lezen in het [Nederlands](Missing-values).
 - [How do a mixed model and a GEE analysis account for missing values?](#how-do-a-mixed-model-and-a-gee-analysis-account-for-missing-values)
 - [For what percentage of my patients does the data need to be complete to justify imputation?](#for-what-percentage-of-my-patients-does-the-data-need-to-be-complete-to-justify-imputation)
 - [Which program is best to use for imputing my missing data?](#which-program-is-best-to-use-for-imputing-my-missing-data)
-- [Referenties](#referenties)
+- [References](#references)
 - [Additional resources](#additional-resources)
 
 ## What types of missing values are there?
@@ -46,7 +46,7 @@ In [SPSS](Statistische-software-EN#spss) there is the option of using *multiple 
 
 Furthermore, packages such as [Stata](Statistische-software-EN#stata), S-Plus, [SAS](Statistische-software-EN#sas) and [R](Statistische-software-EN#r) (for example **mice** or **Hmisc**) all have routines for multiple imputation.
 
-## Referenties
+## References
 
 <ol>
 <li><a id="ref-White2010"></a>White IR, Royston P, Wood AM. Multiple imputation using chained equations: Issues and guidance for practice. Statist. Med., 30: 377–399. <a href="http://dx.doi.org/10.1002/sim.4067">DOI:10.1002/sim.4067</a></li>

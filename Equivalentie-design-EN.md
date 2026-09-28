@@ -10,7 +10,7 @@ Deze pagina lezen in het [Nederlands](Equivalentie-design).
   - [What is the difference between a regular test and a test for equivalence?](#what-is-the-difference-between-a-regular-test-and-a-test-for-equivalence)
   - [I have tested a one-sided hypothesis, how should I report my confidence interval around the effect measure?](#i-have-tested-a-one-sided-hypothesis-how-should-i-report-my-confidence-interval-around-the-effect-measure)
   - [We are conducting a randomized trial with a non-inferiority hypothesis. How do I choose the population for this analysis?](#we-are-conducting-a-randomized-trial-with-a-non-inferiority-hypothesis-how-do-i-choose-the-population-for-this-analysis)
-- [Referenties](#referenties)
+- [References](#references)
 
 ## What is the difference between a regular test and a test for equivalence?
 
@@ -24,7 +24,7 @@ See this [GraphPad Prism help file](http://www.graphpad.com/faq/viewfaq.cfm?faq=
 
 In the case of a non-inferiority hypothesis - in contrast to superiority studies - the intention-to-treat set is not the 'conservative' approach. In the case of non-adherence, the contrast between the two groups is diluted. This (incorrectly) increases the probability of confirming non-inferiority. This problem and possible solutions are clearly explained in [this paper (Mo et al. 2020)](https://www.bmj.com/content/370/bmj.m2215). 
 
-# Referenties
+# References
 
 - [Lesaffre E, Superiority, Equivalence, and Non-Inferiority Trials. Bulletin of the NYU Hospital for Joint Diseases 2008;66(2):150-4](https://pubmed.ncbi.nlm.nih.gov/18537788/)
 

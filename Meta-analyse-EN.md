@@ -17,7 +17,7 @@ Deze pagina lezen in het [Nederlands](Meta-analyse).
 - [How can I carry out a meta-analysis on quality of life?](#how-can-i-carry-out-a-meta-analysis-on-quality-of-life)
 - [How can I summarize the results of different studies in my thesis?](#how-can-i-summarize-the-results-of-different-studies-in-my-thesis)
 - [How can I carry out an individual patient data meta-analysis?](#how-can-i-carry-out-an-individual-patient-data-meta-analysis)
-- [Referenties](#referenties)
+- [References](#references)
 - [Information on other websites](#information-on-other-websites)
 
 In a meta-analysis, results or data from different studies are combined to arrive at a more reliable conclusion [<a href="#ref-field2010">1</a>]. If you are considering carrying out a meta-analysis, it is important to realize that you need advanced statistical techniques. It is advisable to take at least an [introductory statistics course](Cursusmateriaal-EN) for this, and preferably also an advanced course or a course specifically focused on meta-analysis.
@@ -190,7 +190,7 @@ Many students need to write one or more systematic reviews during the course of 
 
 The guidance in this article may be useful [<a href="#ref-riley2015">9</a>].
 
-## Referenties
+## References
 
 <ol>
 <li><a id="ref-field2010"></a>Field AP, Gillett R. How to do a meta-analysis. Br J Math Stat Psychol. 2010 Nov;63(Pt 3):665-94. <a href="http://dx.doi.org/10.1348/000711010X502733">DOI 10.1348/000711010X502733</a></li>

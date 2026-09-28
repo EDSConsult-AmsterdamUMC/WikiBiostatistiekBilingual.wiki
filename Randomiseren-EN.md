@@ -25,7 +25,7 @@ Deze pagina lezen in het [Nederlands](Randomiseren).
   - [Can I randomize by order of registration?](#can-i-randomize-by-order-of-registration)
   - [With stratified randomization, can it happen that certain patients can no longer be included?](#with-stratified-randomization-can-it-happen-that-certain-patients-can-no-longer-be-included)
   - [One of our trial patients has dropped out; is it wise to free up the randomization slot and assign it to a new patient?](#one-of-our-trial-patients-has-dropped-out-is-it-wise-to-free-up-the-randomization-slot-and-assign-it-to-a-new-patient)
-- [Referenties](#referenties)
+- [References](#references)
 
 Randomization is a technique whereby patients, subjects or laboratory animals are assigned to one of the groups of an experimental study on the basis of chance (a draw).
 
@@ -208,7 +208,7 @@ When there is a small sample size, and possibly also stratification in the rando
 
 In summary, it is generally inadvisable to 'free up and refill' randomization positions. Exceptions to this are early-phase experimental studies with a strong desire for balanced allocations. Another exception is when randomization was done incorrectly due to, for example, a technical error such as 'pressing the randomization button twice'.
 
-## Referenties
+## References
 
 <ol>
 <li><a id="ref-pocock1979"></a>Pocock SJ. Allocation of patients to treatment in clinical trials. Biometrics 1979; 35: 183-197 <a href="http://dx.doi.org/10.2307/2529944">DOI 10.2307/2529944</a></li>

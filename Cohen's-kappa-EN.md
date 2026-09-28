@@ -17,7 +17,7 @@ Deze pagina lezen in het [Nederlands](Cohen's-kappa).
   - [My kappa comes out much lower than I expected, what could be causing this (2)?](#my-kappa-comes-out-much-lower-than-i-expected-what-could-be-causing-this-2)
   - [Where do I find kappa in SPSS?](#where-do-i-find-kappa-in-spss)
   - [How can I specify the weights myself for a weighted kappa?](#how-can-i-specify-the-weights-myself-for-a-weighted-kappa)
-- [Referenties](#referenties)
+- [References](#references)
 
 Kappa (also known as Cohen's kappa) is a measure of [intra- and inter-observer agreement](Diagnostisch-onderzoek-EN#how-do-i-analyze-the-reliability-of-my-measurement-method). The kappa coefficient is a chance-corrected measure of agreement between ratings. A kappa of 0 means that the agreement between ratings is entirely due to chance, while a kappa of 1 is complete agreement.
 
@@ -113,7 +113,7 @@ Kappa (% chance-corrected observed agreement / % chance-corrected potential agre
 
 ## How do I interpret Cohen's Kappa?
 
-Kappa values are interpreted (using arbitrary(!) cutoffs) as follows: k < 0 reflects 'poor', 0 to 0.20 'slight', 0.21 to 0.4 'fair', 0.41 to 0.60 'moderate', 0.61 to 0.8 'substantial', and above 0.81 'almost perfect' [(see reference Landis and Koch)](Cohen's-kappa-EN#referenties).
+Kappa values are interpreted (using arbitrary(!) cutoffs) as follows: k < 0 reflects 'poor', 0 to 0.20 'slight', 0.21 to 0.4 'fair', 0.41 to 0.60 'moderate', 0.61 to 0.8 'substantial', and above 0.81 'almost perfect' [(see reference Landis and Koch)](Cohen's-kappa-EN#references).
 
 ## My kappa comes out much lower than I expected, what could be causing this (1)?
 
@@ -121,7 +121,7 @@ Kappa values are interpreted (using arbitrary(!) cutoffs) as follows: k < 0 refl
 
 It's not possible to say for certain without seeing the data, but a plausible explanation for obtaining such a low kappa in this case is the following. Kappa does not calculate the agreement between the raters as such, but calculates the extent to which the raters agree more than would be expected purely by chance. When the majority of the emboli are scored as 1 by the raters, and the choice of which emboli get a 2 were made purely by chance, there is still a high probability that the raters will both have scored 1 in many cases. It is therefore difficult to add much on top of this chance-based agreement. Apparently the actual agreement did not turn out to be much better.
 
-See also the [references](Cohen's-kappa-EN#referenties) to Feinstein, Cicchetti and Lantz at the bottom of this page.
+See also the [references](Cohen's-kappa-EN#references) to Feinstein, Cicchetti and Lantz at the bottom of this page.
 
 ## My kappa comes out much lower than I expected, what could be causing this (2)?
 
@@ -129,7 +129,7 @@ See also the [references](Cohen's-kappa-EN#referenties) to Feinstein, Cicchetti 
 
 This can indeed be due to the correction for chance agreement. Because in the analysis of 332 patients the same category occurred very often (for both raters), the probability of having agreement based on chance alone is also very high. It is difficult to add much on top of that. See also the question [above](Cohen's-kappa-EN#my-kappa-comes-out-much-lower-than-i-expected-what-could-be-causing-this-1). In the 2nd analysis there is overall more variation in the categories that occur, so it is less likely, based on chance, to find that much agreement.
 
-See also the [references](Cohen's-kappa-EN#referenties) to Feinstein, Cicchetti and Lantz at the bottom of this page.
+See also the [references](Cohen's-kappa-EN#references) to Feinstein, Cicchetti and Lantz at the bottom of this page.
 
 ## Where do I find kappa in SPSS?
 
@@ -151,7 +151,7 @@ For both the Fleiss kappa and the weighted kappa, extension bundles are availabl
 
 In [SPSS](Statistische-software-EN#spss), instead of using the extension, you can use a piece of syntax and specify the desired weights within it. See the reference to Valiquette on [this SPSS website](https://www-304.ibm.com/support/docview.wss?uid=swg21477357). In [Stata](Statistische-software-EN#stata) you can specify it directly when using the function [kapwgt](http://www.stata.com/manuals13/rkappa.pdf). In [R](Statistische-software-EN#r) you can also specify the weight matrix directly in the 'kappa2' function of the [irr package](http://cran.r-project.org/web/packages/irr/irr.pdf). Here you do seem to need to provide a symmetric weight matrix. In the cohen.kappa function in [package psych](https://personality-project.org/r/psych/help/kappa.html) you seem to be able to specify the entire matrix.
 
-# Referenties
+# References
 
 - Douglas G, Altman, Practical Statistics for Medical Research, p. 404
 - [Feinstein AR, Cicchetti DV. High agreement but low kappa: I. The problems of two paradoxes. J Clin Epidemiol. 1990;43(6):543-9.](http://www.ncbi.nlm.nih.gov/pubmed/2348207)

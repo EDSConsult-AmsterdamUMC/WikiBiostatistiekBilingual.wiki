@@ -20,7 +20,7 @@ Deze pagina lezen in het [Nederlands](Fisher's-exact-toets).
 - [My calculator gives a different two-sided p-value for the Fisher exact test than SPSS; how can that be?](#my-calculator-gives-a-different-two-sided-p-value-for-the-fisher-exact-test-than-spss-how-can-that-be)
 - [Should I report a two-sided p-value or twice the one-sided p-value?](#should-i-report-a-two-sided-p-value-or-twice-the-one-sided-p-value)
 - [Can I also use Fisher's exact test with larger samples?](#can-i-also-use-fishers-exact-test-with-larger-samples)
-- [Referenties](#referenties)
+- [References](#references)
 
 Fisher's exact test assesses whether the difference between proportions truly exists or is merely due to "chance".
 
@@ -106,7 +106,7 @@ It seems the reviewer is referring to the "central" Fisher's exact test [<a href
 
 Fisher's exact test is – as the name says – an exact test. The p-value you get from it is calculated exactly. At the time this test was developed (1922 was the first publication on it), computers did not exist, and these calculations took a great deal of time because they had to be done by hand (literally with pencil and paper). That is why results based on approximations of it (such as the chi-square test) were important. The chi-square test is easier to calculate. However, the chi-squared test is only a good approximation of the exact test under certain conditions. And even when the approximation is good, it remains an approximation. Until about 10 to 15 years ago, calculating Fisher's exact test still demanded a great deal from the computers of the time. But with today's computers, it is no problem to calculate exact p-values, even for fairly large samples. There is therefore now less objection to simply calculating these values, unless you have more than a few thousand rows in your dataset.
 
-## Referenties
+## References
 
 <ol>
 <li><a id="ref-freeman1951"></a>Freeman GH, Halton TR. Note on exact treatment of contingency, goodness-of-fit and other problems of significance. Biometrika. 1951; 38: 141-149. <a href="http://www.ncbi.nlm.nih.gov/pubmed/14848119">Pubmed</a></li>

@@ -35,7 +35,7 @@ $SE_s = \frac {s}{\sqrt{2*(n-1)}}$ **≈** $0.71 *  SE_{mean}$,
 
 where s is the sample standard deviation and n the number of observations. See also this [tutorial](http://www.minerazzi.com/tutorials/a-tutorial-on-standard-errors.pdf) and the paper by [Harding et al. 2014](https://www.tqmp.org/RegularArticles/vol10-2/p107/p107.pdf).
 
-## Referenties
+## References
 
 - [Douglas G. Altman, J Martin Bland, Statistical Notes, Standard deviations and standard errors, BMJ 2005;331:903](http://www.bmj.com/cgi/reprint/331/7521/903)
 - [Standard error versus standard deviation on TheStatsGeek.com](http://thestatsgeek.com/2013/06/30/standard-deviation-versus-standard-error/) A very clear English-language explanation of these two quantities.

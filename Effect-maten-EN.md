@@ -10,7 +10,7 @@ Deze pagina lezen in het [Nederlands](Effect-maten).
 - [Standardized effect measures](#standardized-effect-measures)
   - [Why don't our effect sizes match our p-values?](#why-dont-our-effect-sizes-match-our-p-values)
   - [How do I interpret my small but statistically significant effect size?](#how-do-i-interpret-my-small-but-statistically-significant-effect-size)
-  - [Referenties](#referenties)
+  - [References](#references)
   - [Additional sources](#additional-sources)
 
 An effect size (English: [effect size](https://en.wikipedia.org/wiki/Effect_size)) is a value that expresses the magnitude or strength of an effect or association. That effect can be a correlation, but also an (estimated) difference between two groups or time points. An effect size therefore has no fixed unit, and this sometimes makes interpretation or comparison difficult. There are various ways to standardize effect sizes. Cohen's d is an example of a standardized effect measure.
@@ -35,7 +35,7 @@ There are always two sides of the story:
 
 Especially in a large dataset (like yours), it is quite possible for a small, and therefore not very relevant, trend to be found significant. It is then proven that it exists, but on its own it doesn't amount to much. Statistical significance says nothing about whether something is also relevant. Incidentally, I would advise you, when assessing relevance, to also look at the satisfaction scores themselves and not only at standardized effect sizes (such as Cohen's d), because on the original scale it is often easier to judge whether something represents a relevant increase or not.
 
-## Referenties
+## References
 
 ## Additional sources
 

@@ -39,7 +39,7 @@ Deze pagina lezen in het [Nederlands](Poweranalyse).
   - [How many patients do I need for a genome-wide association study?](#how-many-patients-do-i-need-for-a-genome-wide-association-study)
   - [How many patients do I need to build a prediction model?](#how-many-patients-do-i-need-to-build-a-prediction-model)
   - [How do I calculate the sample size for a study with one group, where the outcome is a proportion?](#how-do-i-calculate-the-sample-size-for-a-study-with-one-group-where-the-outcome-is-a-proportion)
-- [Referenties](#referenties)
+- [References](#references)
 
 A power analysis calculates the number of participants (sample size) needed for a study to detect a predefined minimal clinically relevant difference with a certain probability (power).
 
@@ -323,7 +323,7 @@ In nQuery you can select the option New under the File menu. Then click "proport
 
 If you are working with other proportions, it may be necessary to use the option "Exact test for single proportion".
 
-## Referenties
+## References
 
 <ol>
 <li><a id="ref-jones2003"></a>Jones SR, Carley S, Harrison M.  An introduction to power and sample size estimation, Emergency Medicine Journal, 2003 20(5):453-458 <a href="http://dx.doi.org/10.1136/emj.20.5.453">DOI</a></li>
