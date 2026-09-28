@@ -99,6 +99,6 @@ Deze pagina lezen in het [Nederlands](Overzicht).
 </tr>
 </table>
 
-Finished reading? You can go to the page [KEUZE TOETS](KEUZE-TOETS-EN) for help in finding a suitable test or analysis. Or go back to the [homepage](Home-EN). Want to learn more about biostatistics? Then follow the [AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Did you find something on these pages that isn't correct, does a link not work, or would you like to contribute to the wiki? Then [contact](Meeschrijven-EN) us.
+Finished reading? You can go to the page [SELECTION GUIDE](KEUZE-TOETS-EN) for help in finding a suitable test or analysis. Or go back to the [homepage](Home-EN). Want to learn more about biostatistics? Then follow the [AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Did you find something on these pages that isn't correct, does a link not work, or would you like to contribute to the wiki? Then [contact](Meeschrijven-EN) us.
 
 The [biostatistics wiki](About-EN) is an initiative of the former statistics helpdesk of Amsterdam UMC, location AMC. Staff of Amsterdam UMC can request statistical support via [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm).

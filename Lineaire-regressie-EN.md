@@ -30,7 +30,7 @@ We speak of simple (also called *simple* or *univariable*) regression when we wa
 In order to use linear regression, the research data must meet a number of statistical assumptions:
 1. Across the entire range of observed values there must be a linear relationship between the independent variable $X$ and the dependent variable $Y$ (tip: first make a scatterplot to explore the nature of the relationship between $X$ and $Y$);
 1. As for the type of data, the $X$ variables may be either [discrete or continuous](KEUZE-TOETS-EN#what-type-is-my-data). The dependent variable $Y$ may only be continuous;
-1. For each value of $X$, the observations of $Y$ must be independent of each other; that is, the $Y$ variable was measured only once per person. Linear regression is therefore not suitable for analyzing research data in which patients were measured repeatedly over time (other techniques exist for [herhaalde metingen](Herhaalde-metingen-EN)).
+1. For each value of $X$, the observations of $Y$ must be independent of each other; that is, the $Y$ variable was measured only once per person. Linear regression is therefore not suitable for analyzing research data in which patients were measured repeatedly over time (other techniques exist for [repeated measures](Herhaalde-metingen-EN)).
 1. The variable $Y$ has a normal distribution for each value of $X$.
 1. The distributions of the $Y$ variable have equal variance (or standard deviation) for each value of $X$.
 

@@ -103,6 +103,6 @@ It is usually not advisable to use the Friedman test if part of the data is miss
 <li><a id="ref-Chatfield2009"></a>Chatfield M, Mander A. <a href="http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2761045/">The Skillings–Mack test (Friedman test when there are missing data)</a>. <em>Stata J</em>. 2009 April 1; 9(2): 299–305.</li>
 </ol>
 
-Back to [OVERZICHT](Overzicht-EN) for an overview of all statistical topics on this wiki.
+Back to [OVERVIEW](Overzicht-EN) for an overview of all statistical topics on this wiki.
 
-Back to [KEUZE TOETS](KEUZE-TOETS-EN) for help in finding a suitable test or analysis.
+Back to [SELECTION GUIDE](KEUZE-TOETS-EN) for help in finding a suitable test or analysis.

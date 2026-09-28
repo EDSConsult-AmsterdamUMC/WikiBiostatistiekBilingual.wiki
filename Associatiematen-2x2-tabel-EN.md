@@ -38,7 +38,7 @@ The RR is calculated as:
 
 (a/(a+b)) / (c/(c+d)) = (182/2221) / (256/2223) = 0.71
 
-So you divide the probability of death occurring in the treatment group by the probability of death occurring in the placebo group. In other words, the RR expresses the ratio between the mortality incidence among patients who were treated and those who were not. RR < 1 means, in this example, a beneficial treatment effect, and RR > 1 an unfavorable effect. In other words: statin reduces the probability of death by a factor of 0.71. The association between treatment and outcome also turns out to be significant: p < 0.001 ([Chi-kwadraat toets](Chi-kwadraat-toets-EN)).
+So you divide the probability of death occurring in the treatment group by the probability of death occurring in the placebo group. In other words, the RR expresses the ratio between the mortality incidence among patients who were treated and those who were not. RR < 1 means, in this example, a beneficial treatment effect, and RR > 1 an unfavorable effect. In other words: statin reduces the probability of death by a factor of 0.71. The association between treatment and outcome also turns out to be significant: p < 0.001 ([Chi-square test](Chi-kwadraat-toets-EN)).
 
 ## Relative risk reduction
 
@@ -72,11 +72,11 @@ The OR is calculated as:
 
 (a/b) / (c/d)  = (86/14) / (61/39) = 3.9
 
-So you divide the ratio of probabilities. The ratios a/b and c/d are called 'odds'. In this example, a/b is the ratio between the probability of having and not having a cardiovascular condition among smokers, and c/d is the ratio between the probability of having and not having a cardiovascular condition among non-smokers. The OR is thus a measure of the risk ratio for disease in the presence or absence of the determinant. OR < 1 means, in this example, a protective effect of the determinant on the outcome, and OR > 1 a harmful effect. In other words: the odds of having a cardiovascular condition for smokers are 3.9 times as high as the odds of having this condition for non-smokers. This association also turns out to be significant: p < 0.001 ([Chi-kwadraat toets](Chi-kwadraat-toets-EN)).
+So you divide the ratio of probabilities. The ratios a/b and c/d are called 'odds'. In this example, a/b is the ratio between the probability of having and not having a cardiovascular condition among smokers, and c/d is the ratio between the probability of having and not having a cardiovascular condition among non-smokers. The OR is thus a measure of the risk ratio for disease in the presence or absence of the determinant. OR < 1 means, in this example, a protective effect of the determinant on the outcome, and OR > 1 a harmful effect. In other words: the odds of having a cardiovascular condition for smokers are 3.9 times as high as the odds of having this condition for non-smokers. This association also turns out to be significant: p < 0.001 ([Chi-square test](Chi-kwadraat-toets-EN)).
 
 Because the interpretation of an odds is rather difficult, the OR is often treated as if it were an [RR](Associatiematen-2x2-tabel-EN#relative-risk), but they are not the same. The OR is in fact always an overestimate of the RR. This overestimation becomes larger as the prevalence of the outcome variable increases.
 
-The odds ratio is widely used in [logistische regressie](Logistische-regressie-EN).
+The odds ratio is widely used in [logistic regression](Logistische-regressie-EN).
 
 ## How can I obtain the confidence interval of an odds ratio in SPSS if I only have a cross-tabulation?
 

@@ -17,7 +17,7 @@ Deze pagina lezen in het [Nederlands](McNemar-toets).
 
 McNemar's test is a test for comparing [paired](KEUZE-TOETS-EN#do-i-have-paired-or-unpaired-data) proportions. For example, when comparing a before and an after measurement. The test is also known as McNemar's test of symmetry or the McNemar symmetry chi-square test, because it examines whether the cells of the 2x2 table are symmetrically distributed.
 
-If the two measurements are not paired (but determined in different groups of patients), the [Chi-kwadraat toets](Chi-kwadraat-toets-EN) or [Fisher's exact toets](Fisher's-exact-toets-EN) is used to compare proportions.
+If the two measurements are not paired (but determined in different groups of patients), the [Chi-square test](Chi-kwadraat-toets-EN) or [Fisher's exact test](Fisher's-exact-toets-EN) is used to compare proportions.
 
 ## When do I use McNemar's test?
 

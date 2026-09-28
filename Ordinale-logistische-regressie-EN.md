@@ -18,6 +18,6 @@ In [R](Statistische-software-EN#r) you can, for example, use the function 'lrm' 
 
 - [UCLA explanation of ordinal logistic regression in R](https://stats.oarc.ucla.edu/r/dae/ordinal-logistic-regression/).
 
-Back to [OVERZICHT](Overzicht-EN) for an overview of all statistical topics on this wiki.
+Back to [OVERVIEW](Overzicht-EN) for an overview of all statistical topics on this wiki.
 
-Back to [KEUZE TOETS](KEUZE-TOETS-EN) for help finding a suitable test or analysis.
+Back to [SELECTION GUIDE](KEUZE-TOETS-EN) for help finding a suitable test or analysis.

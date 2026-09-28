@@ -140,7 +140,7 @@ The estimate of the spread is based on earlier findings (literature or a pilot s
 If an observation is accompanied by a lot of variation, it becomes harder to demonstrate a difference between groups. You therefore need more participants to find a difference. This is sometimes compared to the noise you hear on the radio - the more noise (variation), the harder it becomes to hear the real signal (effect).
 
 - Which statistical test
-A sample size calculation is always based on a type of statistical analysis. You therefore need to already have an idea of how your data will ultimately be analyzed. Help with choosing a suitable test can be found on the page [KEUZE TOETS](KEUZE-TOETS-EN) of this wiki.
+A sample size calculation is always based on a type of statistical analysis. You therefore need to already have an idea of how your data will ultimately be analyzed. Help with choosing a suitable test can be found on the page [SELECTION GUIDE](KEUZE-TOETS-EN) of this wiki.
 
 - What should I do if I have insufficient information?
 If no information at all can be found in the literature for the required estimates, a pilot study can be considered. In this, a small number of participants are tested. The information from the pilot study can then be used to make a better estimate of the total number of people needed to answer the research question. The size of the pilot study is often influenced by factors such as invasiveness, but cost also plays a role.
@@ -230,7 +230,7 @@ In [nQuery](Statistische-software-EN#nquery-advisor) you can, for example, do th
 
 ### What information do I need for a power analysis if I use a non-parametric test?
 
-For a sample size calculation based on a non-parametric test, for example the [Mann-Whitney U toets](Mann-Whitney-U-toets-EN), you can, via a workaround, still make use of the mean and standard deviation of both groups to determine the power or sample size. During a calculation in [nQuery](Statistische-software-EN#nquery-advisor), you are asked for the probability that an observation in group 1 is smaller than in group 2 (P1 = P(X<Y)) if the alternative hypothesis is true. You can estimate this using the 'assistants' tab and then choosing the option 'calculate effect size'. This asks for the mean and standard deviation of both groups. You then enter the effect size calculated by the assistant into the previous screen. The rest of the calculation follows automatically.
+For a sample size calculation based on a non-parametric test, for example the [Mann-Whitney U test](Mann-Whitney-U-toets-EN), you can, via a workaround, still make use of the mean and standard deviation of both groups to determine the power or sample size. During a calculation in [nQuery](Statistische-software-EN#nquery-advisor), you are asked for the probability that an observation in group 1 is smaller than in group 2 (P1 = P(X<Y)) if the alternative hypothesis is true. You can estimate this using the 'assistants' tab and then choosing the option 'calculate effect size'. This asks for the mean and standard deviation of both groups. You then enter the effect size calculated by the assistant into the previous screen. The rest of the calculation follows automatically.
 
 If pilot data is available, an even more precise estimate can be made of the requested probability (P1 = P(X<Y)), since you can then simply count, among the observation pairs (measurement 1 group 1 vs measurement 1 group 2, measurement 1 group 1 vs measurement 2 group 2, etc.), in how many cases the measurement in group 1 was smaller than that in group 2. This number divided by the total number of pairs then gives the requested probability.
 
@@ -276,7 +276,7 @@ Here, r is the [correlation](Correlatie-EN) between measurements within the same
 
 ### nQuery and PASS each calculate a different group size for my planned logistic regression, which one should I use?
 
-*In my study I want to look at the relationship between a continuous result of a diagnostic test and a dichotomous outcome (gold standard). I want to use [logistische regressie](Logistische-regressie-EN) for this and am now thinking about the required sample size. I entered various assumptions into both [nQuery](Statistische-software-EN) and [PASS](Statistische-software-EN), but the two programs return different required group sizes. Which one should I go with?*
+*In my study I want to look at the relationship between a continuous result of a diagnostic test and a dichotomous outcome (gold standard). I want to use [logistic regression](Logistische-regressie-EN) for this and am now thinking about the required sample size. I entered various assumptions into both [nQuery](Statistische-software-EN) and [PASS](Statistische-software-EN), but the two programs return different required group sizes. Which one should I go with?*
 
 I looked at the references cited by nQuery [<a href="#ref-hsieh1989">21</a>] and PASS [<a href="#ref-hsieh1998">22</a>]. This shows that the nQuery calculation uses an 'upper bound' approximation, so it will generally calculate higher group sizes than needed. I would therefore advise you not to use nQuery for your calculation, but PASS, or to apply the correct formulas [<a href="#ref-hsieh1998">22</a>] yourself.
 

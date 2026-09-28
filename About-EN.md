@@ -22,14 +22,14 @@ The biostatistics wiki tries to give medical researchers accessible guidance in 
 
 ## How are the texts on the wiki created?
 
-The biostatistics wiki, like Wikipedia, works with an open writing structure. Anyone who wants to can [meeschrijven](Meeschrijven-EN) to the texts. For security reasons, a login account is required for this (available via statistiek@amsterdamumc.nl). For major contributions, we list the authors' names with the article, so that external readers can assess the reliability of the information. See the page on [authorship](Auteurschap-EN) for how this works.
+The biostatistics wiki, like Wikipedia, works with an open writing structure. Anyone who wants to can [contribute](Meeschrijven-EN) to the texts. For security reasons, a login account is required for this (available via statistiek@amsterdamumc.nl). For major contributions, we list the authors' names with the article, so that external readers can assess the reliability of the information. See the page on [authorship](Auteurschap-EN) for how this works.
 
 ## I see an error or an omission, what now?
 
-If you have questions or suggestions, or would like to [meeschrijven](Meeschrijven-EN) to the wiki, please email statistiek@amsterdamumc.nl.
+If you have questions or suggestions, or would like to [contribute](Meeschrijven-EN) to the wiki, please email statistiek@amsterdamumc.nl.
 
-Go to [OVERZICHT](Overzicht-EN) for an overview of all statistical topics on this wiki.
+Go to [OVERVIEW](Overzicht-EN) for an overview of all statistical topics on this wiki.
 
-Go to [KEUZE TOETS](KEUZE-TOETS-EN) for help finding a suitable test or analysis.
+Go to [SELECTION GUIDE](KEUZE-TOETS-EN) for help finding a suitable test or analysis.
 
 Or go back to [START](Home-EN).

@@ -61,31 +61,31 @@ distributed</th>
 <tr>
   <th style= height="100">not normally
 distributed</th>
-  <td style=""><a href="Tekentoets-EN">tekentoets</a></td>
-  <td style=""><a href="Wilcoxon-signed-rank-toets-EN">Wilcoxon signed rank toets</a></td>
-  <td style=""><a href="Mann-Whitney-U-toets-EN">Mann-Whitney U toets</a></td>
-  <td style=""><a href="Friedman-toets-EN">Friedman toets</a></td>
+  <td style=""><a href="Tekentoets-EN">sign test</a></td>
+  <td style=""><a href="Wilcoxon-signed-rank-toets-EN">Wilcoxon signed-rank test</a></td>
+  <td style=""><a href="Mann-Whitney-U-toets-EN">Mann-Whitney U test</a></td>
+  <td style=""><a href="Friedman-toets-EN">Friedman test</a></td>
   <td style=""><a href="Kruskal-Wallis-EN">Kruskal Wallis</a></td>
 </tr>
 <tr>
   <th style="background:#efefef;" rowspan="2">categorical (discrete)</th>
   <th style= height="100">binary</th>
   <td style=""><a href="Proporties-EN">test for a single proportion</a></td>
-  <td style=""><a href="McNemar-toets-EN">McNemar toets</a></td>
-  <td style=""><a href="Chi-kwadraat-toets-EN">Chi-kwadraat toets</a>/
-<a href="Fisher's-exact-toets-EN">Fisher's exact toets</a></td>
-  <td style=""><a href="Cochran's-Q-toets-EN">Cochran's Q toets</a></td>
-  <td style=""><a href="Chi-kwadraat-toets-EN">Chi-kwadraat toets</a>/<a href="Fisher's-exact-toets-EN#i-have-more-than-two-categories-can-i-still-use-fishers-exact-test">Fisher-Freeman-Halton exact test</a></td>
+  <td style=""><a href="McNemar-toets-EN">McNemar's test</a></td>
+  <td style=""><a href="Chi-kwadraat-toets-EN">Chi-square test</a>/
+<a href="Fisher's-exact-toets-EN">Fisher's exact test</a></td>
+  <td style=""><a href="Cochran's-Q-toets-EN">Cochran's Q test</a></td>
+  <td style=""><a href="Chi-kwadraat-toets-EN">Chi-square test</a>/<a href="Fisher's-exact-toets-EN#i-have-more-than-two-categories-can-i-still-use-fishers-exact-test">Fisher-Freeman-Halton exact test</a></td>
 </tr>
 <tr>
   <th style= height="100">nominal / 
 ordinal</th>
   <td style="">x</td>
-  <td style=""><a href="McNemar-toets-EN">McNemar toets</a> /
-<a href="Wilcoxon-signed-rank-toets-EN">Wilcoxon signed rank toets</a></td>
-  <td style=""><a href="Chi-kwadraat-toets-EN">Chi-kwadraat toets</a> (trend)</td>
+  <td style=""><a href="McNemar-toets-EN">McNemar's test</a> /
+<a href="Wilcoxon-signed-rank-toets-EN">Wilcoxon signed-rank test</a></td>
+  <td style=""><a href="Chi-kwadraat-toets-EN">Chi-square test</a> (trend)</td>
   <td style=""><a href="Herhaalde-metingen-EN">GLMM / GEE</a></td>
-  <td style=""><a href="Chi-kwadraat-toets-EN">Chi-kwadraat toets</a> (trend)</td>
+  <td style=""><a href="Chi-kwadraat-toets-EN">Chi-square test</a> (trend)</td>
 </tr>
 </table>
 
@@ -113,7 +113,7 @@ ordinal</th>
 distributed</th>
   <td><a href="Correlatie-EN#pearsons-r">Pearson's rho</a>/<a href="Lineaire-regressie-EN">simple linear regression</a></td>
   <td><a href="Lineaire-regressie-EN">multiple linear regression</a></td>
-  <td colspan="2" rowspan="2"><a href="Herhaalde-metingen-EN">herhaalde metingen</a></td>
+  <td colspan="2" rowspan="2"><a href="Herhaalde-metingen-EN">repeated measures</a></td>
 </tr>
 <tr>
   <th height="100">not normally
@@ -133,7 +133,7 @@ distributed</th>
   <th style="background:#efefef;" rowspan="2">categorical (discrete)</th>
   <th height="100">binary</th>
   <td><a href="Associatiematen-2x2-tabel-EN#odds-ratio">OR</a>/ <a href="Associatiematen-2x2-tabel-EN#relative-risk">RR</a>/ <a href="Associatiematen-2x2-tabel-EN#relative-risk-reduction">RRR</a> / <a href="Associatiematen-2x2-tabel-EN#absolute-risk-reduction">ARR</a> / <a href="Associatiematen-2x2-tabel-EN#number-needed-to-treat">NNT</a></td>
-  <td><a href="Logistische-regressie-EN">logistische regressie</a></td>
+  <td><a href="Logistische-regressie-EN">logistic regression</a></td>
   <td colspan="2" rowspan="2"><a href="Herhaalde-metingen-EN">GLMM / GEE</a></td>
 </tr>
 <tr>
@@ -141,7 +141,7 @@ distributed</th>
 /ordinal</th>
   <td>x</td>
   <td><a href="Multinomiale-logistische-regressie-EN">multinomial</a>
-/ <a href="Ordinale-logistische-regressie-EN">ordinale logistische regressie</a></td>
+/ <a href="Ordinale-logistische-regressie-EN">ordinal logistic regression</a></td>
 </tr>
 </table>
 
@@ -183,7 +183,7 @@ Data are paired if a measurement has been taken twice (or more) in the same indi
 
 *I am comparing the outcomes of quality indicators in two different data sources. My patients have a "partial overlap": some I could match in both data sources, and some appear in only one of the two sources. So they are neither "paired" nor "unpaired". How can I compare the quality indicators (binary variables) with each other?*
 
-The patients who appear in both sources can be compared using a paired [McNemar toets](McNemar-toets-EN). The patients who appear in only one of the two sources can be compared using an unpaired [Chi-kwadraat toets](Chi-kwadraat-toets-EN). There are also methods to compare both patient groups simultaneously. See the following references for this:
+The patients who appear in both sources can be compared using a paired [McNemar's test](McNemar-toets-EN). The patients who appear in only one of the two sources can be compared using an unpaired [Chi-square test](Chi-kwadraat-toets-EN). There are also methods to compare both patient groups simultaneously. See the following references for this:
 
 - [Thomson PC. A hybrid paired and unpaired analysis for the comparison of proportions. Stat Med. 1995 Jul 15;14(13):1463-70](http://www.ncbi.nlm.nih.gov/pubmed/7481184)
 - [Comparing proportions in overlapping samples. An unpublished paper by J Martin Bland and Barbara K Butland](http://www-users.york.ac.uk/~mb55/overlap.pdf)
@@ -192,7 +192,7 @@ The patients who appear in both sources can be compared using a paired [McNemar 
 
 You can assess whether the study sample could originate from a [normally distributed population](http://nl.wikipedia.org/wiki/Normale_verdeling) by looking at the histogram and the normality plot. A formal test can also be performed, for example the Kolmogorov-Smirnov test or the Shapiro-Wilk test (in SPSS 16: Analyze- Descriptive Statistics->Explore, under the "Plots" heading check 'Histogram' and 'Normality plots with tests', and if applicable specify the grouping variable under "Factor List"). Note, however, that with large sample sizes these tests can already flag a small (and for the intended analysis possibly irrelevant) deviation from normality as significant, while with small sample sizes gross deviations from normality may not turn out to be statistically significant. So never base your assessment on these tests alone; also make a graphical assessment and take the sample size into account.
 
-For datasets with >25 observations, parametric tests such as the [t-toets](T-toets-EN) can still be used even with a somewhat skewed distribution; see a clear explanation in this article [<a href="#ref-cessie2020">1</a>].
+For datasets with >25 observations, parametric tests such as the [t-test](T-toets-EN) can still be used even with a somewhat skewed distribution; see a clear explanation in this article [<a href="#ref-cessie2020">1</a>].
 
 ### When does the Shapiro-Wilk test conclude that data is not normally distributed?
 
@@ -237,9 +237,9 @@ The log of 0 is indeed impossible to compute (minus infinity). What is usually d
 
 It is always nice when the analysis method does not influence the result, so that the same outcome is obtained either way. A difference in p-value at the 4th decimal place is completely irrelevant (paying attention to that feigns a precision that you generally do not have). The pros/cons in general are:
 
--[Mann-Whitney U toets](Mann-Whitney-U-toets-EN): result not dependent on assumptions; non-parametric tests are generally regarded as very objective/reliable
+-[Mann-Whitney U test](Mann-Whitney-U-toets-EN): result not dependent on assumptions; non-parametric tests are generally regarded as very objective/reliable
 
--[t-toets](T-toets-EN): with normally distributed data (or data that is normally distributed after transformation) there is in theory more power to detect something as significant
+-[t-test](T-toets-EN): with normally distributed data (or data that is normally distributed after transformation) there is in theory more power to detect something as significant
 
 Furthermore, I would pay attention to consistency within the manuscript. If in other analyses you do rely on the normality of the log-transformed data (for example because you are also performing [multivariable analyses](Multivariabele-regressie-EN)), it is advisable to maintain that same approach.
 
@@ -260,6 +260,6 @@ To create a new variable that contains the rank numbers of the values of a skewe
 <li><a id="ref-statnotes"></a>Statistics Notes: The use of transformation when comparing two means. MJ Bland, DG Altman. BMJ 1996;312:1153. <a href="http://www.bmj.com/content/312/7039/1153">http://www.bmj.com/content/312/7039/1153</a></li>
 </ol>
 
-Done reading? You can go to the [OVERZICHT](Overzicht-EN) of all statistical topics on this wiki. Or go back to the [homepage](Home-EN). Want to learn more about biostatistics? Then take the [AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Do you find something on these pages that isn't right, a link that doesn't work, or would you like to contribute to the wiki? Then get in [touch](Meeschrijven-EN) with us.
+Done reading? You can go to the [OVERVIEW](Overzicht-EN) of all statistical topics on this wiki. Or go back to the [homepage](Home-EN). Want to learn more about biostatistics? Then take the [AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Do you find something on these pages that isn't right, a link that doesn't work, or would you like to contribute to the wiki? Then get in [touch](Meeschrijven-EN) with us.
 
 The [biostatistics wiki](About-EN) is an initiative of the former statistics helpdesk of Amsterdam UMC, location AMC. Staff of Amsterdam UMC can request statistical support via the [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm).

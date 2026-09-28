@@ -14,7 +14,7 @@ On the following pages you will find reliable material to learn more about biost
 - [BMJ - Statistics at Square One](http://www.bmj.com/collections/statsbk/) Basic textbook on biostatistics, first published in 1976, now available online via BMJ, author M J Campbell. All basic tests, correlation and regression, and survival analysis explained in detail, including formulas for calculating the tests.
 - [SPSS Tools](https://www.spsstools.net/en/) Website by Raynald Levesque with a lot of handy syntax for operations in SPSS.
 - [YouTube channel 'how2stats'](http://www.youtube.com/playlist?list=UUr3OHuCSrwAO2KYP2CJB6zg&page=1) with >200 videos about tests in SPSS.
-- [UCLA Academic Technology Services Online Seminars and Classes](https://stats.oarc.ucla.edu/other/mult-pkg/seminars/) Videos with statistical explanations - especially a lot of useful explanation on how to work with [statistische software](Statistische-software-EN) (SPSS, SAS, Stata)
+- [UCLA Academic Technology Services Online Seminars and Classes](https://stats.oarc.ucla.edu/other/mult-pkg/seminars/) Videos with statistical explanations - especially a lot of useful explanation on how to work with [statistical software](Statistische-software-EN) (SPSS, SAS, Stata)
 
 ## Courses in biostatistics
 

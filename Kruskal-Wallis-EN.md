@@ -18,7 +18,7 @@ The Kruskal-Wallis test is a non-parametric testing procedure for testing hypoth
 
 ## When do I use the Kruskal-Wallis test?
 
-If you want to test whether the medians of two or more groups are equal to each other, you can use the Kruskal-Wallis test. In practice, the Kruskal-Wallis test is only used when comparing three or more groups. For the comparison of two groups, the [Mann-Whitney U toets](Mann-Whitney-U-toets-EN) is used. The Kruskal-Wallis test does not assume normally distributed data. It is therefore often used when the assumptions of the [One-way ANOVA](One-way-ANOVA-EN) are not met.
+If you want to test whether the medians of two or more groups are equal to each other, you can use the Kruskal-Wallis test. In practice, the Kruskal-Wallis test is only used when comparing three or more groups. For the comparison of two groups, the [Mann-Whitney U test](Mann-Whitney-U-toets-EN) is used. The Kruskal-Wallis test does not assume normally distributed data. It is therefore often used when the assumptions of the [One-way ANOVA](One-way-ANOVA-EN) are not met.
 
 Example of the use of the Kruskal-Wallis test:
 Suppose you want to test whether the number of children per family is equal in the Netherlands, Belgium, France and Germany.

@@ -67,13 +67,13 @@ Example of the use of an unpaired t-test:
 
 Several approaches are possible for the design you describe. Here is a suggestion: if you are interested in the decrease (or increase) between the two time points, you can consider these differences as the outcome measure. Each patient then has a single outcome, namely their difference in virus level.
 You have divided the patients into two groups (improved, not improved). You then want to test whether the outcome measure differs between these two groups.
-You write that the amount of virus is not normally distributed. You could re-examine this for the difference in virus amount. A log transformation might help make the data less skewed (you would then, in effect, be looking at a log-reduction factor). The two groups can then be compared using either the unpaired t-test or a non-parametric test ([Mann-Whitney U toets](Mann-Whitney-U-toets-EN)).
+You write that the amount of virus is not normally distributed. You could re-examine this for the difference in virus amount. A log transformation might help make the data less skewed (you would then, in effect, be looking at a log-reduction factor). The two groups can then be compared using either the unpaired t-test or a non-parametric test ([Mann-Whitney U test](Mann-Whitney-U-toets-EN)).
 
 ## Can I use the t-test with unequal group sizes?
 
 *Within my study population, I want to compare groups based on different variables. When I form groups, one comparison results in 14 participants in one group and 97 in the other group. This is a very large difference, and I wondered whether this might have too strong an influence on the result? My question is therefore whether I can simply use the t-test in SPSS to compare these two groups, or what the alternative would be otherwise.*
 
-The t-test takes the available numbers into account in its calculation (in the degrees of freedom), so unequal group sizes are, in principle, not a problem. What is assumed to be equal (in the standard t-test) is the spread (variance) in both groups. And of course, a normal distribution is also assumed. You could take a critical look at that. For smaller groups (n=14), the normality assumption is sometimes hard to substantiate well. In that case, it can be 'safer' to use a non-parametric test, such as the [Mann-Whitney U toets](Mann-Whitney-U-toets-EN).
+The t-test takes the available numbers into account in its calculation (in the degrees of freedom), so unequal group sizes are, in principle, not a problem. What is assumed to be equal (in the standard t-test) is the spread (variance) in both groups. And of course, a normal distribution is also assumed. You could take a critical look at that. For smaller groups (n=14), the normality assumption is sometimes hard to substantiate well. In that case, it can be 'safer' to use a non-parametric test, such as the [Mann-Whitney U test](Mann-Whitney-U-toets-EN).
 
 ## When can we assume equal variances in the t-test?
 

@@ -169,8 +169,8 @@ on talk pages</td>
 </tr>
 </table>
 
-Go to [OVERZICHT](Overzicht-EN) for an overview of all statistical topics on this wiki.
+Go to [OVERVIEW](Overzicht-EN) for an overview of all statistical topics on this wiki.
 
-Go to [KEUZE TOETS](KEUZE-TOETS-EN) for help in finding a suitable test or analysis.
+Go to [SELECTION GUIDE](KEUZE-TOETS-EN) for help in finding a suitable test or analysis.
 
 Or go back to [START](Home-EN).

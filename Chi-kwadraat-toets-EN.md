@@ -19,7 +19,7 @@ The Chi-square test assesses whether the difference between two (or more) propor
 
 ## When do I use the Chi-square test?
 
-The Chi-square test can be used to test whether the difference between two proportions in a classic 2x2 table is significant. Traditionally, [Fisher's exact toets](Fisher's-exact-toets-EN) is chosen instead of a Chi-square test when there are low numbers (observed count ~<10 or expected count <5) in the 2x2 table. The Chi-square test is then no longer accurate. Because [Fisher's exact toets](Fisher's-exact-toets-EN) can be calculated just as quickly as a Chi-square test in current statistical packages, there is no longer any objection to always using this exact test (Chi-square uses an approximation) when analyzing a 2x2 (or an m x n) table. In general, the Chi-square test will be less conservative (reaching significance more quickly) than Fisher's exact test. 
+The Chi-square test can be used to test whether the difference between two proportions in a classic 2x2 table is significant. Traditionally, [Fisher's exact test](Fisher's-exact-toets-EN) is chosen instead of a Chi-square test when there are low numbers (observed count ~<10 or expected count <5) in the 2x2 table. The Chi-square test is then no longer accurate. Because [Fisher's exact test](Fisher's-exact-toets-EN) can be calculated just as quickly as a Chi-square test in current statistical packages, there is no longer any objection to always using this exact test (Chi-square uses an approximation) when analyzing a 2x2 (or an m x n) table. In general, the Chi-square test will be less conservative (reaching significance more quickly) than Fisher's exact test. 
 
 Example of the use of the Chi-square test:
 
@@ -60,7 +60,7 @@ For the 3-point scale you could use a Chi-square test. This can be done both for
 
 *I find it difficult to assess whether the outcomes of the individual questions are normally distributed. All items have an outcome on a 5-point scale. Which test can I use to compare these items between the two groups?*
 
-An outcome that can only take values 1-5 cannot really be assumed to be nicely normally distributed. A [Mann-Whitney U toets](Mann-Whitney-U-toets-EN) could work, but due to the limited number of response options it also has little discriminating power. If there are sufficient numbers in the various cells of the 2x5 table, it is an option to do a chi-square test for trend for the per-item comparisons (between 2 groups, as I understand it).
+An outcome that can only take values 1-5 cannot really be assumed to be nicely normally distributed. A [Mann-Whitney U test](Mann-Whitney-U-toets-EN) could work, but due to the limited number of response options it also has little discriminating power. If there are sufficient numbers in the various cells of the 2x5 table, it is an option to do a chi-square test for trend for the per-item comparisons (between 2 groups, as I understand it).
 
 ## Where do I find the Chi-square test in SPSS?
 
