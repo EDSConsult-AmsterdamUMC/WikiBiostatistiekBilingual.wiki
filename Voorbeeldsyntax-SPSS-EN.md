@@ -2,6 +2,8 @@
 
 Deze pagina lezen in het [Nederlands](Voorbeeldsyntax-SPSS).
 
+> *This page was translated from the [Dutch-language original](Voorbeeldsyntax-SPSS) using AI and has not been fully reviewed. Where the two differ, the Dutch version takes precedence.*
+
 # Graphically testing the proportional hazards assumption in a Cox proportional hazards model
 
 Variables: 

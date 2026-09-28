@@ -5,6 +5,8 @@ Deze pagina lezen in het [Nederlands](Poweranalyse).
 > **Author:** dr. J.M. Binnekade  
 > **Co-author:** dr. ir. N. van Geloven  
 > [Authorship](Auteurschap-EN)
+>
+> *This page was translated from the [Dutch-language original](Poweranalyse) using AI and has not been fully reviewed. Where the two differ, the Dutch version takes precedence.*
 
 ## Contents
 
@@ -361,5 +363,3 @@ Finished reading? You can go to the [Overview](Overzicht-EN) of all topics, or t
 This biostatistics wiki is an initiative of the former statistics helpdesk of Amsterdam UMC, location AMC.
 Amsterdam UMC staff can request statistical support via
 [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm).
-
-*This is a translation of the [Dutch-language original](Poweranalyse); if anything reads oddly, the Dutch page is authoritative.*

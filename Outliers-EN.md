@@ -2,6 +2,8 @@
 
 Deze pagina lezen in het [Nederlands](Outliers).
 
+> *This page was translated from the [Dutch-language original](Outliers) using AI and has not been fully reviewed. Where the two differ, the Dutch version takes precedence.*
+
 ## Which analysis should I choose if leaving out outliers leads to a different conclusion?
 
 *I ran my parametric test twice, once with and once without the outliers. This results in a different conclusion. What does that mean? Would this mean that, when a difference is found in the sensitivity analysis, a non-parametric test should be used after all for a correct analysis of the data? Or is it more valuable to describe and report both conclusions after a parametric test? I assume that when a test (for example [ANOVA](One-way-ANOVA-EN)) becomes significant because of an outlier, that result is not valid. But conversely, when a result becomes significant without the outlier, the result tells me that there is a difference in the population, but that the outlier has concealed that difference. So, in case of a difference, should I switch to non-parametric, or describe both parametric results?*
@@ -15,5 +17,3 @@ Finished reading? You can go to the [Overview](Overzicht-EN) of all topics, or t
 This biostatistics wiki is an initiative of the former statistics helpdesk of Amsterdam UMC, location AMC.
 Amsterdam UMC staff can request statistical support via
 [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm).
-
-*This is a translation of the [Dutch-language original](Outliers); if anything reads oddly, the Dutch page is authoritative.*

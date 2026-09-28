@@ -1,5 +1,7 @@
 Deze pagina lezen in het [Nederlands](Home).
 
+> *This page was translated from the [Dutch-language original](Home) using AI and has not been fully reviewed. Where the two differ, the Dutch version takes precedence.*
+
 <big>**Welcome to the biostatistics wiki of [Amsterdam UMC](https://www.amsterdamumc.org/)**</big></font>
 
 This wiki provides answers to frequently asked questions about statistics in medical research.

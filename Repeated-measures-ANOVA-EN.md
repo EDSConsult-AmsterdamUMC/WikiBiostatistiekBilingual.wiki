@@ -2,6 +2,8 @@
 
 Deze pagina lezen in het [Nederlands](Repeated-measures-ANOVA).
 
+> *This page was translated from the [Dutch-language original](Repeated-measures-ANOVA) using AI and has not been fully reviewed. Where the two differ, the Dutch version takes precedence.*
+
 
 ## Contents
 

@@ -4,6 +4,8 @@ Deze pagina lezen in het [Nederlands](Standaardfout-standard-error).
 
 > **Author:** dr. ir. N. van Geloven  
 > [Authorship](Auteurschap-EN)
+>
+> *This page was translated from the [Dutch-language original](Standaardfout-standard-error) using AI and has not been fully reviewed. Where the two differ, the Dutch version takes precedence.*
 
 The standard error of an estimate indicates the precision of that estimate. The standard error (SE) is used to indicate how certain you are of an estimated value. Formally, the value represents the spread (standard deviation) of the estimate if there were multiple samples, with the estimate being made again for each sample.
 
@@ -45,5 +47,3 @@ Finished reading? You can go to the [Overview](Overzicht-EN) of all topics, or t
 This biostatistics wiki is an initiative of the former statistics helpdesk of Amsterdam UMC, location AMC.
 Amsterdam UMC staff can request statistical support via
 [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm).
-
-*This is a translation of the [Dutch-language original](Standaardfout-standard-error); if anything reads oddly, the Dutch page is authoritative.*

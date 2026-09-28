@@ -2,6 +2,8 @@
 
 Deze pagina lezen in het [Nederlands](Overzicht).
 
+> *This page was translated from the [Dutch-language original](Overzicht) using AI and has not been fully reviewed. Where the two differ, the Dutch version takes precedence.*
+
 <table>
 <tr>
   <th><a href="Poweranalyse-EN">Power analysis</a></th>

@@ -2,6 +2,8 @@
 
 Deze pagina lezen in het [Nederlands](Model-fit-maten).
 
+> *This page was translated from the [Dutch-language original](Model-fit-maten) using AI and has not been fully reviewed. Where the two differ, the Dutch version takes precedence.*
+
 ## Can I calculate Harrel's c statistic in SPSS?
 
 There is no procedure for this in SPSS, but this [page on the IBM website](http://www-01.ibm.com/support/docview.wss?uid=swg21478383) does offer a separate macro for it.
@@ -13,5 +15,3 @@ Finished reading? You can go to the [Overview](Overzicht-EN) of all topics, or t
 This biostatistics wiki is an initiative of the former statistics helpdesk of Amsterdam UMC, location AMC.
 Amsterdam UMC staff can request statistical support via
 [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm).
-
-*This is a translation of the [Dutch-language original](Model-fit-maten); if anything reads oddly, the Dutch page is authoritative.*

@@ -2,6 +2,8 @@
 
 Deze pagina lezen in het [Nederlands](Cochran's-Q-toets).
 
+> *This page was translated from the [Dutch-language original](Cochran's-Q-toets) using AI and has not been fully reviewed. Where the two differ, the Dutch version takes precedence.*
+
 ## How do I compare proportions across three paired levels?
 
 *In our study we looked at the presence of a particular type of cell in biopsies taken from different areas of the esophagus. For each patient we took three biopsies (1 from each area). The outcome of the biopsies is dichotomous (presence or absence of the cell type). The outcome was as shown in the table. How do I test whether there is a difference across the three areas?*
@@ -50,5 +52,3 @@ Finished reading? You can go to the [Overview](Overzicht-EN) of all topics, or t
 This biostatistics wiki is an initiative of the former statistics helpdesk of Amsterdam UMC, location AMC.
 Amsterdam UMC staff can request statistical support via
 [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm).
-
-*This is a translation of the [Dutch-language original](Cochran's-Q-toets); if anything reads oddly, the Dutch page is authoritative.*

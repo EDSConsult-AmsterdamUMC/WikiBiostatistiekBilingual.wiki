@@ -2,6 +2,8 @@
 
 Deze pagina lezen in het [Nederlands](Multinomiale-logistische-regressie).
 
+> *This page was translated from the [Dutch-language original](Multinomiale-logistische-regressie) using AI and has not been fully reviewed. Where the two differ, the Dutch version takes precedence.*
+
 A multinomial logistic regression model is used to analyze the effect of predictors on a nominal outcome measure. The outcome measure thus consists of (more than two) categories that have no logical ordering, for example in a study on predictors of the chosen treatment in cardiac patients, where there are three options: 'PTCA', 'Bypass surgery' or 'Medication only'.
 
 ## Do we need a multinomial logistic regression model?
@@ -27,5 +29,3 @@ Finished reading? You can go to the [Overview](Overzicht-EN) of all topics, or t
 This biostatistics wiki is an initiative of the former statistics helpdesk of Amsterdam UMC, location AMC.
 Amsterdam UMC staff can request statistical support via
 [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm).
-
-*This is a translation of the [Dutch-language original](Multinomiale-logistische-regressie); if anything reads oddly, the Dutch page is authoritative.*

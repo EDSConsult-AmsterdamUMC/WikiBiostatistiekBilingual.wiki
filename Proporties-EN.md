@@ -2,6 +2,8 @@
 
 Deze pagina lezen in het [Nederlands](Proporties).
 
+> *This page was translated from the [Dutch-language original](Proporties) using AI and has not been fully reviewed. Where the two differ, the Dutch version takes precedence.*
+
 
 ## Contents
 

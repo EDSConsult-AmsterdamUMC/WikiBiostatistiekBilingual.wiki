@@ -2,6 +2,8 @@
 
 Deze pagina lezen in het [Nederlands](Mixed-effects-modellen).
 
+> *This page was translated from the [Dutch-language original](Mixed-effects-modellen) using AI and has not been fully reviewed. Where the two differ, the Dutch version takes precedence.*
+
 
 ## Contents
 

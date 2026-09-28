@@ -2,6 +2,8 @@
 
 Deze pagina lezen in het [Nederlands](About).
 
+> *This page was translated from the [Dutch-language original](About) using AI and has not been fully reviewed. Where the two differ, the Dutch version takes precedence.*
+
 
 ## Contents
 

@@ -2,6 +2,8 @@
 
 Deze pagina lezen in het [Nederlands](Ordinale-logistische-regressie).
 
+> *This page was translated from the [Dutch-language original](Ordinale-logistische-regressie) using AI and has not been fully reviewed. Where the two differ, the Dutch version takes precedence.*
+
 An ordinal logistic regression model is used to analyze the effect of predictors on an ordinal categorical outcome measure. The outcome measure therefore consists of (more than two) categories that have a logical ordering. For example, if the result of a test is scored as 'normal', 'mildly abnormal' or 'abnormal'.
 
 ## Where do I find ordinal logistic regression in SPSS?

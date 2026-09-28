@@ -2,6 +2,8 @@
 
 Deze pagina lezen in het [Nederlands](Detectielimiet).
 
+> *This page was translated from the [Dutch-language original](Detectielimiet) using AI and has not been fully reviewed. Where the two differ, the Dutch version takes precedence.*
+
 # How do I deal with values below or above a detection limit?
 
 *I have measured the D-dimer value of people a number of times, and the lower limit of what is measurable is 0.17. Because of this, I have <0.17 recorded a number of times in my database. Should I now enter 0, 0.17, or a value in between for the analysis? In addition, we are doing another test: the clot-lysis test. For 3 participants, it turns out that they do not lyse, so the value is effectively infinite (it is a value expressed as the time to lysis). It currently says: 'no lysis'. Can I exclude these participants from the analysis, or should I, for example, enter the upper limit of what is still measurable?*

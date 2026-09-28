@@ -5,6 +5,8 @@ Deze pagina lezen in het [Nederlands](Intraclass-correlatie-coefficient).
 > **Author:** dr. ir. N. van Geloven  
 > **Co-author:** Prof.dr. P.M.M. Bossuyt  
 > [Authorship](Auteurschap-EN)
+>
+> *This page was translated from the [Dutch-language original](Intraclass-correlatie-coefficient) using AI and has not been fully reviewed. Where the two differ, the Dutch version takes precedence.*
 
 ## Contents
 
@@ -119,5 +121,3 @@ Finished reading? You can go to the [Overview](Overzicht-EN) of all topics, or t
 This biostatistics wiki is an initiative of the former statistics helpdesk of Amsterdam UMC, location AMC.
 Amsterdam UMC staff can request statistical support via
 [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm).
-
-*This is a translation of the [Dutch-language original](Intraclass-correlatie-coefficient); if anything reads oddly, the Dutch page is authoritative.*

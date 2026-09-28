@@ -4,6 +4,8 @@ Deze pagina lezen in het [Nederlands](Friedman-toets).
 
 > **Author:** ir. N. van Geloven  
 > [Authorship](Auteurschap-EN)
+>
+> *This page was translated from the [Dutch-language original](Friedman-toets) using AI and has not been fully reviewed. Where the two differ, the Dutch version takes precedence.*
 
 ## Contents
 

@@ -2,6 +2,8 @@
 
 Deze pagina lezen in het [Nederlands](General-disclaimer).
 
+> *This page was translated from the [Dutch-language original](General-disclaimer) using AI and has not been fully reviewed. Where the two differ, the Dutch version takes precedence.*
+
 # Disclaimer
 
 - **The information on the biostatistics wiki may be incorrect or incomplete.**
