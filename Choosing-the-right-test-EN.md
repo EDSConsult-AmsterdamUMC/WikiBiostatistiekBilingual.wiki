@@ -256,7 +256,7 @@ To create a new variable that contains the rank numbers of the values of a skewe
 # References
 
 <ol>
-<li><a id="ref-cessie2020"></a>le Cessie S, Goeman JJ, Dekkers OM. Who is afraid of non-normal data? Choosing between parametric and non-parametric tests. European Journal of Endocrinology (2020) 182, E1–E3. <a href="https://eje.bioscientifica.com/view/journals/eje/182/2/EJE-19-0922.xml">https://eje.bioscientifica.com/view/journals/eje/182/2/EJE-19-0922.xml</a></li>
+<li><a id="ref-cessie2020"></a>le Cessie S, Goeman JJ, Dekkers OM. Who is afraid of non-normal data? Choosing between parametric and non-parametric tests. European Journal of Endocrinology (2020) 182, E1–E3. <a href="https://doi.org/10.1530/EJE-19-0922">https://doi.org/10.1530/EJE-19-0922</a></li>
 <li><a id="ref-statnotes"></a>Statistics Notes: The use of transformation when comparing two means. MJ Bland, DG Altman. BMJ 1996;312:1153. <a href="http://www.bmj.com/content/312/7039/1153">http://www.bmj.com/content/312/7039/1153</a></li>
 </ol>
 
