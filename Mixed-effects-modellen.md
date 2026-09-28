@@ -61,7 +61,7 @@ Een [GEE](https://en.wikipedia.org/wiki/Generalized_estimating_equation), ook we
 
 ## Hoe analyseer ik met een mixed model een effect in de tijd?
 
-*Ik onderzoek een groep patiënten die een operatie hebben ondergaan. We zijn geïnteresseerd in de pijnscore (VAS) op verschillende tijdsmomenten na de operatie. De verwachting is (uiteraard) dat de pijn direct na de operatie heviger is dan bijv. 3 maanden daarna (dit klopt ook als je de data in een staafdiagram zet). In eerste instantie heb ik de [repeated measures ANOVA](Repeated-measures-ANOVA) gebruikt om te analyseren of de pijn significant verandert in de tijd. Maar, omdat ik een aantal missing data heb, heb ik ook geprobeerd een mixed models analyse (hier mijn [syntax](https://wikistatistiek.amc.nl/index.php/File:voorbeeld_mixed_model_spss.doc)) te doen. Mijn vragen hierover:*  
+*Ik onderzoek een groep patiënten die een operatie hebben ondergaan. We zijn geïnteresseerd in de pijnscore (VAS) op verschillende tijdsmomenten na de operatie. De verwachting is (uiteraard) dat de pijn direct na de operatie heviger is dan bijv. 3 maanden daarna (dit klopt ook als je de data in een staafdiagram zet). In eerste instantie heb ik de [repeated measures ANOVA](Repeated-measures-ANOVA) gebruikt om te analyseren of de pijn significant verandert in de tijd. Maar, omdat ik een aantal missing data heb, heb ik ook geprobeerd een mixed models analyse (hier mijn [syntax](Voorbeeld_mixed_model_spss.doc)) te doen. Mijn vragen hierover:*  
 
 *1. Heb ik de juiste covariantiestructuur gebruikt? (nl. AR1)*
 

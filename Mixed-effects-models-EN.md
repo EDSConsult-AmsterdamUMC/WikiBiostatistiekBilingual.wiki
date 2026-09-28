@@ -63,7 +63,7 @@ A [GEE](https://en.wikipedia.org/wiki/Generalized_estimating_equation), also cal
 
 ## How do I analyze an effect over time with a mixed model?
 
-*I am studying a group of patients who have undergone surgery. We are interested in the pain score (VAS) at various time points after surgery. The expectation is (of course) that pain immediately after surgery is more severe than, for example, 3 months later (this also turns out to be true when you put the data in a bar chart). Initially I used [repeated measures ANOVA](Repeated-measures-ANOVA-EN) to analyze whether pain changes significantly over time. But, because I have some missing data, I also tried a mixed models analysis (here is my [syntax](https://wikistatistiek.amc.nl/index.php/File:voorbeeld_mixed_model_spss.doc)). My questions about this:*
+*I am studying a group of patients who have undergone surgery. We are interested in the pain score (VAS) at various time points after surgery. The expectation is (of course) that pain immediately after surgery is more severe than, for example, 3 months later (this also turns out to be true when you put the data in a bar chart). Initially I used [repeated measures ANOVA](Repeated-measures-ANOVA-EN) to analyze whether pain changes significantly over time. But, because I have some missing data, I also tried a mixed models analysis (here is my [syntax](Voorbeeld_mixed_model_spss.doc)). My questions about this:*
 
 *1. Did I use the correct covariance structure? (i.e. AR1)*
 

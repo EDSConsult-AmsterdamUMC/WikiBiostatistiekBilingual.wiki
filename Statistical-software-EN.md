@@ -26,7 +26,7 @@ Deze pagina lezen in het [Nederlands](Statistische-software).
 
 SPSS (short for *Statistical Package for the Social Sciences*) is by far the most widely used package in medical research because of its user-friendliness (almost all analyses can be run via menus).
 
-- [Manual for basic analyses in SPSS](https://wikistatistiek.amc.nl/images/Handleiding_voor_SPSS_20_%28versie_1.0%29.pdf) written by Saskia le Cessie (LUMC) - This manual is limited to the statistical methods most commonly used in medical research, such as descriptive statistics, creating graphs, statistical methods for comparing two or more groups of observations, calculating correlations, and performing linear, logistic, and Cox proportional hazards regression.
+- [Manual for basic analyses in SPSS](Handleiding_voor_SPSS_20_versie_1.0.pdf) written by Saskia le Cessie (LUMC) - This manual is limited to the statistical methods most commonly used in medical research, such as descriptive statistics, creating graphs, statistical methods for comparing two or more groups of observations, calculating correlations, and performing linear, logistic, and Cox proportional hazards regression.
 
 ### R
 

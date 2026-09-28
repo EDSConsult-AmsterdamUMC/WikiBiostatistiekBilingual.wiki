@@ -51,7 +51,7 @@ Mixed effects models and GEE models are more flexible than the [repeated measure
 
 *I would like to determine the 'area under the curve' for a particular measurement over time, measured at various time points. I can't figure it out in SPSS. I need to determine about 300 of them... do you have any advice?*
 
-Within SPSS you can use 'loops' to carry out operations or recoding efficiently. You can use the following [syntax](https://wikistatistiek.amc.nl/images/Syntax_for_calculating_AUC.doc), which calculates an area under the curve per patient. At the top of the document it is described how you need to have the variables set up in SPSS.
+Within SPSS you can use 'loops' to carry out operations or recoding efficiently. You can use the following [syntax](Syntax_for_calculating_AUC.doc), which calculates an area under the curve per patient. At the top of the document it is described how you need to have the variables set up in SPSS.
 
 ## How can I combine data from 4 experiments?
 

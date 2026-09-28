@@ -24,7 +24,7 @@ Read this page in [English](Statistical-software-EN).
 
 SPSS (voluit: *Statistical Package for the Social Sciences*) is verreweg het meest gebruikte pakket in het medisch onderzoek vanwege de gebruiksvriendelijkheid (bijna alle analyses zijn via menu's te starten). 
 
-- [Handleiding basisanalyses in SPSS](https://wikistatistiek.amc.nl/images/Handleiding_voor_SPSS_20_%28versie_1.0%29.pdf)  geschreven door Saskia le Cessie (LUMC) - Deze handleiding beperkt zich tot de binnen het medisch onderzoek meest gebruikte statistische methoden zoals beschrijvende statistiek, het maken van grafieken, de statistische methoden voor het vergelijken van twee of meer groepen waarnemingen, het berekenen van correlaties en het uitvoeren van lineaire, logistische en Cox proportional hazard regressie.
+- [Handleiding basisanalyses in SPSS](Handleiding_voor_SPSS_20_versie_1.0.pdf)  geschreven door Saskia le Cessie (LUMC) - Deze handleiding beperkt zich tot de binnen het medisch onderzoek meest gebruikte statistische methoden zoals beschrijvende statistiek, het maken van grafieken, de statistische methoden voor het vergelijken van twee of meer groepen waarnemingen, het berekenen van correlaties en het uitvoeren van lineaire, logistische en Cox proportional hazard regressie.
 
 ### R
 
