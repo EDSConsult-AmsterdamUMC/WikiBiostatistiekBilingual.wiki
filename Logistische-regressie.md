@@ -1,6 +1,6 @@
 # Logistische regressie
 
-Read this page in [English](Logistische-regressie-EN).
+Read this page in [English](Logistic-regression-EN).
 
 > **Auteur:** prof dr R.J. de Haan  
 > **Co-auteur:** prof dr J.W.R. Twisk  

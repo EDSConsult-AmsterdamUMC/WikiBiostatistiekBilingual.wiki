@@ -1,6 +1,6 @@
 # Effect maten
 
-Read this page in [English](Effect-maten-EN).
+Read this page in [English](Effect-measures-EN).
 
 
 ## Inhoud

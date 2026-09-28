@@ -3,7 +3,7 @@
 Deze pagina lezen in het [Nederlands](Missing-values).
 
 > **Author:** dr. ir. N van Geloven  
-> [Authorship](Auteurschap-EN)
+> [Authorship](Authorship-EN)
 >
 > *This page was translated from the [Dutch-language original](Missing-values) using AI and has not been fully reviewed. Where the two differ, the Dutch version takes precedence.*
 
@@ -28,7 +28,7 @@ In general, three types of missing values are distinguished:
 
 *I want to use a general linear model (GLM) on a database. I have understood that if you have missing values, you cannot perform this analysis and therefore need to impute the data. Is this correct?* 
 
-You can indeed run a GLM when you have missing values, but it will then only include the patients who have no missing values. It is therefore important to know for what percentage of your patients the data are incomplete. If this is a very small proportion, and the patients with missing values are expected to be fully comparable to patients without missing values (MCAR), you can simply apply a GLM. If not, you could perhaps impute the data or switch to another model that can better handle missing values (for example a [mixed model in the case of repeated measures](Mixed-effects-modellen-EN)).
+You can indeed run a GLM when you have missing values, but it will then only include the patients who have no missing values. It is therefore important to know for what percentage of your patients the data are incomplete. If this is a very small proportion, and the patients with missing values are expected to be fully comparable to patients without missing values (MCAR), you can simply apply a GLM. If not, you could perhaps impute the data or switch to another model that can better handle missing values (for example a [mixed model in the case of repeated measures](Mixed-effects-models-EN)).
 
 ## How do a mixed model and a GEE analysis account for missing values?
 
@@ -42,9 +42,9 @@ Unfortunately there is no single percentage that can be given that still makes i
 
 ## Which program is best to use for imputing my missing data?
 
-In [SPSS](Statistische-software-EN#spss) there is the option of using *multiple imputation* methods (go to Analyze -> Multiple Imputation). The 'SPSS Missing Values add-on' also offers multiple imputation when using earlier versions. The difference between simple and multiple imputation is, in short: with "simple" imputation you impute the data once, in one way, and use the resulting dataset in your analysis. With multiple imputation methods, you impute multiple times and account for the uncertainty in the imputed values.
+In [SPSS](Statistical-software-EN#spss) there is the option of using *multiple imputation* methods (go to Analyze -> Multiple Imputation). The 'SPSS Missing Values add-on' also offers multiple imputation when using earlier versions. The difference between simple and multiple imputation is, in short: with "simple" imputation you impute the data once, in one way, and use the resulting dataset in your analysis. With multiple imputation methods, you impute multiple times and account for the uncertainty in the imputed values.
 
-Furthermore, packages such as [Stata](Statistische-software-EN#stata), S-Plus, [SAS](Statistische-software-EN#sas) and [R](Statistische-software-EN#r) (for example **mice** or **Hmisc**) all have routines for multiple imputation.
+Furthermore, packages such as [Stata](Statistical-software-EN#stata), S-Plus, [SAS](Statistical-software-EN#sas) and [R](Statistical-software-EN#r) (for example **mice** or **Hmisc**) all have routines for multiple imputation.
 
 ## References
 
@@ -78,7 +78,7 @@ Furthermore, packages such as [Stata](Statistische-software-EN#stata), S-Plus, [
 
 ---
 
-Finished reading? You can go to the [Overview](Overzicht-EN) of all topics, or to [Choosing a test](KEUZE-TOETS-EN) for help picking a suitable test or analysis. Want to learn more about biostatistics? Then follow the [AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Did you find something on these pages that isn't correct? Does a link not work? Or would you like to contribute to the wiki? Then get in [touch](Meeschrijven-EN) with us.
+Finished reading? You can go to the [Overview](Overview-EN) of all topics, or to [Choosing a test](Choosing-the-right-test-EN) for help picking a suitable test or analysis. Want to learn more about biostatistics? Then follow the [AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Did you find something on these pages that isn't correct? Does a link not work? Or would you like to contribute to the wiki? Then get in [touch](Contributing-EN) with us.
 
 This biostatistics wiki is an initiative of the former statistics helpdesk of Amsterdam UMC, location AMC.
 Amsterdam UMC staff can request statistical support via

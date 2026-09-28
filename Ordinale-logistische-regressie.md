@@ -1,6 +1,6 @@
 # Ordinale logistische regressie
 
-Read this page in [English](Ordinale-logistische-regressie-EN).
+Read this page in [English](Ordinal-logistic-regression-EN).
 
 Een ordinaal logistische regressie model wordt gebruikt om het effect van voorspellers op een ordinale categoriale uitkomstmaat te analyseren. De uitkomstmaat bestaat dus uit (meer dan twee) categorieën, die een logische ordening hebben. Bijvoorbeeld als de uitkomst van een test gescoord wordt als 'normaal', 'licht afwijkend' of 'abnormaal'.
 

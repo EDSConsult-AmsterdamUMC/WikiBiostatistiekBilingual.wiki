@@ -3,7 +3,7 @@
 Deze pagina lezen in het [Nederlands](One-way-ANOVA).
 
 > **Author:** dr. ir. N. van Geloven  
-> [Authorship](Auteurschap-EN)
+> [Authorship](Authorship-EN)
 >
 > *This page was translated from the [Dutch-language original](One-way-ANOVA) using AI and has not been fully reviewed. Where the two differ, the Dutch version takes precedence.*
 
@@ -18,7 +18,7 @@ The One-way ANOVA (short for One-way ANalysis Of VAriance) is a parametric testi
 
 ## When do I use the One-way ANOVA?
 
-If you want to test whether the means of 2 or more groups are equal to each other, you can use the unpaired One-way ANOVA. As a rule, the One-way ANOVA is only used when comparing at least 3 groups. For comparing two groups, the One-way ANOVA is equivalent to performing an [unpaired t-test](T-toets-EN#unpaired-t-test).
+If you want to test whether the means of 2 or more groups are equal to each other, you can use the unpaired One-way ANOVA. As a rule, the One-way ANOVA is only used when comparing at least 3 groups. For comparing two groups, the One-way ANOVA is equivalent to performing an [unpaired t-test](T-test-EN#unpaired-t-test).
 
 The One-way ANOVA assumes that the groups come from a multivariate normal distribution (within each group, the variable is normally distributed). It then tests whether the means of these distributions are equal or not. The One-way ANOVA also assumes that the groups come from a distribution with the same variance (spread). With, for example, Levene's Test for equality of variance, you can test whether the variance in the groups can be assumed to be equal. If these conditions are not met, a non-parametric [Kruskal Wallis](Kruskal-Wallis-EN) analysis can be considered.
 
@@ -66,7 +66,7 @@ You can find the One-way ANOVA in SPSS under Analyze->Compare Means.
 
 ---
 
-Finished reading? You can go to the [Overview](Overzicht-EN) of all topics, or to [Choosing a test](KEUZE-TOETS-EN) for help picking a suitable test or analysis. Want to learn more about biostatistics? Then follow the [AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Did you find something on these pages that isn't correct? Does a link not work? Or would you like to contribute to the wiki? Then get in [touch](Meeschrijven-EN) with us.
+Finished reading? You can go to the [Overview](Overview-EN) of all topics, or to [Choosing a test](Choosing-the-right-test-EN) for help picking a suitable test or analysis. Want to learn more about biostatistics? Then follow the [AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Did you find something on these pages that isn't correct? Does a link not work? Or would you like to contribute to the wiki? Then get in [touch](Contributing-EN) with us.
 
 This biostatistics wiki is an initiative of the former statistics helpdesk of Amsterdam UMC, location AMC.
 Amsterdam UMC staff can request statistical support via

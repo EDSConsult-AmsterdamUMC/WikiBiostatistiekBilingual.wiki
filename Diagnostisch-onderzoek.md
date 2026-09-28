@@ -1,6 +1,6 @@
 # Diagnostisch onderzoek
 
-Read this page in [English](Diagnostisch-onderzoek-EN).
+Read this page in [English](Diagnostic-research-EN).
 
 > **Auteur:** M. Soete  
 > **Co-auteur:** dr. ir. N van Geloven  

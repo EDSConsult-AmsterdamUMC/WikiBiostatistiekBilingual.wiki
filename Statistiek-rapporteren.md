@@ -1,6 +1,6 @@
 # Statistiek rapporteren
 
-Read this page in [English](Statistiek-rapporteren-EN).
+Read this page in [English](Reporting-statistics-EN).
 
 > **Auteur:** dr. ir. N. van Geloven  
 > [Auteurschap op deze site](Auteurschap)

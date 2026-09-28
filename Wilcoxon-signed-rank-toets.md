@@ -1,6 +1,6 @@
 # Wilcoxon signed rank toets
 
-Read this page in [English](Wilcoxon-signed-rank-toets-EN).
+Read this page in [English](Wilcoxon-signed-rank-test-EN).
 
 
 ## Inhoud

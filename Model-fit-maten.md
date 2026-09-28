@@ -1,6 +1,6 @@
 # Model fit maten
 
-Read this page in [English](Model-fit-maten-EN).
+Read this page in [English](Model-fit-measures-EN).
 
 ## Kan ik Harrel's c statistic berekenen in SPSS?
 

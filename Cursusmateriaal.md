@@ -1,6 +1,6 @@
 # Cursusmateriaal
 
-Read this page in [English](Cursusmateriaal-EN).
+Read this page in [English](Course-materials-EN).
 
 ## Biostatistiek op het internet
 

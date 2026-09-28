@@ -1,6 +1,6 @@
 # Meta-analyse
 
-Read this page in [English](Meta-analyse-EN).
+Read this page in [English](Meta-analysis-EN).
 
 
 ## Inhoud

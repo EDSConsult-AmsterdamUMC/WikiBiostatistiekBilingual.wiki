@@ -1,6 +1,6 @@
 # Correlatie
 
-Read this page in [English](Correlatie-EN).
+Read this page in [English](Correlation-EN).
 
 > **Auteur:** prof. dr. R.J. de Haan  
 > [Auteurschap op deze site](Auteurschap)

@@ -1,6 +1,6 @@
 # Detectielimiet
 
-Read this page in [English](Detectielimiet-EN).
+Read this page in [English](Detection-limit-EN).
 
 # Hoe ga ik om met waarden onder of boven een detectielimiet?
 

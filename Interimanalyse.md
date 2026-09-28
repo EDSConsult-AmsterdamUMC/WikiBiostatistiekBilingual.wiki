@@ -1,6 +1,6 @@
 # Interimanalyse
 
-Read this page in [English](Interimanalyse-EN).
+Read this page in [English](Interim-analysis-EN).
 
 > **Auteur:** dr. ir. N van Geloven  
 > [Auteurschap op deze site](Auteurschap)

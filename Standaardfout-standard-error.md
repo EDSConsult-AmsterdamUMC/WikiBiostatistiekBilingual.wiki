@@ -1,6 +1,6 @@
 # Standaardfout/standard error
 
-Read this page in [English](Standaardfout-standard-error-EN).
+Read this page in [English](Standard-error-EN).
 
 > **Auteur:** dr. ir. N. van Geloven  
 > [Auteurschap op deze site](Auteurschap)

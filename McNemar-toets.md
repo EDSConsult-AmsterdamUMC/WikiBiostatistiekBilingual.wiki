@@ -1,6 +1,6 @@
 # McNemar toets
 
-Read this page in [English](McNemar-toets-EN).
+Read this page in [English](McNemar's-test-EN).
 
 > **Auteur:** dr. ir. N. van Geloven  
 > [Auteurschap op deze site](Auteurschap)

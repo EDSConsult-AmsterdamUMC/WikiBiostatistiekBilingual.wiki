@@ -1,6 +1,6 @@
 # Multivariabele regressie
 
-Read this page in [English](Multivariabele-regressie-EN).
+Read this page in [English](Multivariable-regression-EN).
 
 > **Auteur:** dr. ir. N van Geloven  
 > [Auteurschap op deze site](Auteurschap)

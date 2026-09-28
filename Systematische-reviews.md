@@ -1,6 +1,6 @@
 # Systematische reviews
 
-Read this page in [English](Systematische-reviews-EN).
+Read this page in [English](Systematic-reviews-EN).
 
 
 ## Inhoud

@@ -1,6 +1,6 @@
 # Randomiseren
 
-Read this page in [English](Randomiseren-EN).
+Read this page in [English](Randomization-EN).
 
 > **Auteur:** dr. J.M. Binnekade  
 > **Co-auteur:** dr. ir. N. van Geloven  

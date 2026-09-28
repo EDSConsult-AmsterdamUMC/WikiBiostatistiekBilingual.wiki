@@ -1,6 +1,6 @@
 # Multinomiale logistische regressie
 
-Read this page in [English](Multinomiale-logistische-regressie-EN).
+Read this page in [English](Multinomial-logistic-regression-EN).
 
 Een multinomiaal logistisch regressiemodel wordt gebruikt om het effect van voorspellers op een nominale uitkomstmaat te analyseren. De uitkomstmaat bestaat dus uit (meer dan twee) categorieën die geen logische ordening hebben, bijvoorbeeld in een onderzoek naar voorspellers van de gekozen behandeling bij hartpatiënten, waarbij er drie opties zijn: 'PTCA', 'Bypass surgery' of 'Medication only'.
 

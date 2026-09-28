@@ -1,6 +1,6 @@
 # Gemiddelde en mediaan
 
-Read this page in [English](Gemiddelde-en-mediaan-EN).
+Read this page in [English](Mean-and-median-EN).
 
 
 ## Inhoud

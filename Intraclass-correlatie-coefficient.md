@@ -1,6 +1,6 @@
 # Intraclass correlatie coefficient
 
-Read this page in [English](Intraclass-correlatie-coefficient-EN).
+Read this page in [English](Intraclass-correlation-coefficient-EN).
 
 > **Auteur:** dr. ir. N. van Geloven  
 > **Co-auteur:** Prof.dr. P.M.M. Bossuyt  

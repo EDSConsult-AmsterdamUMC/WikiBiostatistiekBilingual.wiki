@@ -1,6 +1,6 @@
 # Meeschrijven
 
-Read this page in [English](Meeschrijven-EN).
+Read this page in [English](Contributing-EN).
 
 
 ## Inhoud

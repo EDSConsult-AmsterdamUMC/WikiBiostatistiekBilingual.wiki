@@ -1,6 +1,6 @@
 # Cochran's Q toets
 
-Read this page in [English](Cochran's-Q-toets-EN).
+Read this page in [English](Cochran's-Q-test-EN).
 
 ## Hoe vergelijk ik proporties over drie gepaarde niveaus?
 

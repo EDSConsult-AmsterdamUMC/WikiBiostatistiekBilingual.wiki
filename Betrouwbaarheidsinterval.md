@@ -1,6 +1,6 @@
 # Betrouwbaarheidsinterval
 
-Read this page in [English](Betrouwbaarheidsinterval-EN).
+Read this page in [English](Confidence-interval-EN).
 
 > **Auteur:** dr. ir. N. van Geloven  
 > [Auteurschap op deze site](Auteurschap)

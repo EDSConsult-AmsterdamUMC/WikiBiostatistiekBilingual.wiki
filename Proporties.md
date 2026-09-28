@@ -1,6 +1,6 @@
 # Proporties
 
-Read this page in [English](Proporties-EN).
+Read this page in [English](Proportions-EN).
 
 
 ## Inhoud

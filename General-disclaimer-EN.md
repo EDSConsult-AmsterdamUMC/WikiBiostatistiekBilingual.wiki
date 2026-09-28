@@ -7,7 +7,7 @@ Deze pagina lezen in het [Nederlands](General-disclaimer).
 # Disclaimer
 
 - **The information on the biostatistics wiki may be incorrect or incomplete.**
-The biostatistics wiki is created from contributions by volunteers who are not always known to have qualified statistical knowledge. Editing the pages is restricted to users with login credentials. In this way we try to keep the quality of the pages high. A statistician ([moderator](Auteurschap-EN)) checks all changes, but incorrect information can never be 100% avoided.
+The biostatistics wiki is created from contributions by volunteers who are not always known to have qualified statistical knowledge. Editing the pages is restricted to users with login credentials. In this way we try to keep the quality of the pages high. A statistician ([moderator](Authorship-EN)) checks all changes, but incorrect information can never be 100% avoided.
 
 - **The examples used on the biostatistics wiki are fictional and never represent actual research results.**
 Nowhere on this wiki are the examples used derived from actual research. The results presented serve a purely didactic purpose and should never be interpreted from a medical point of view
@@ -17,10 +17,10 @@ The biostatistics wiki tries to help medical researchers find their way around b
 
 - **Contribute yourself.**
 
-Within the framework outlined above, the articles can hopefully contribute to a better general understanding of biostatistics. You are therefore encouraged to [contribute](Meeschrijven-EN) to the biostatistics wiki by filling gaps and reporting and/or correcting errors.
+Within the framework outlined above, the articles can hopefully contribute to a better general understanding of biostatistics. You are therefore encouraged to [contribute](Contributing-EN) to the biostatistics wiki by filling gaps and reporting and/or correcting errors.
 
-Go to [OVERVIEW](Overzicht-EN) for an overview of all statistical topics on this wiki.
+Go to [OVERVIEW](Overview-EN) for an overview of all statistical topics on this wiki.
 
-Go to [SELECTION GUIDE](KEUZE-TOETS-EN) for help in finding a suitable test or analysis.
+Go to [SELECTION GUIDE](Choosing-the-right-test-EN) for help in finding a suitable test or analysis.
 
 Or go back to [START](Home-EN).

@@ -1,6 +1,6 @@
 # Friedman toets
 
-Read this page in [English](Friedman-toets-EN).
+Read this page in [English](Friedman-test-EN).
 
 > **Auteur:** ir. N. van Geloven  
 > [Auteurschap op deze site](Auteurschap)

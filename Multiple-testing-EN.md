@@ -3,7 +3,7 @@
 Deze pagina lezen in het [Nederlands](Multiple-testing).
 
 > **Author:** dr.ir. N van Geloven  
-> [Authorship](Auteurschap-EN)
+> [Authorship](Authorship-EN)
 >
 > *This page was translated from the [Dutch-language original](Multiple-testing) using AI and has not been fully reviewed. Where the two differ, the Dutch version takes precedence.*
 
@@ -45,7 +45,7 @@ The Bonferroni correction is not specific to a parametric test. You can therefor
 
 The Holm's method is simple to do by hand (or in Excel or similar). It comes down to multiplying the lowest p-value by the number of tests, the second-lowest by the number of tests minus one, the third-lowest p-value by the number of tests minus two, etc. Equivalently, you can also say that you divide the significance level alpha used for the lowest p-value by the number of tests, for the second-lowest p-value by the number of tests minus one, etc. You can also see it explained [here](http://en.wikipedia.org/wiki/Holm%E2%80%93Bonferroni_method).
 
-An example of a more advanced method is the method of Benjamini and Hochberg. This method tries to keep the proportion of false positives under control. These (and many other) adjusted p-values are fairly easy to obtain via the mt.rawp2adjp function in the [R](Statistische-software-EN#r) package multtest. You give this function the raw p-values and get the corrected ones back. See also the [multtest manual](http://www.bioconductor.org/packages/release/bioc/manuals/multtest/man/multtest.pdf).
+An example of a more advanced method is the method of Benjamini and Hochberg. This method tries to keep the proportion of false positives under control. These (and many other) adjusted p-values are fairly easy to obtain via the mt.rawp2adjp function in the [R](Statistical-software-EN#r) package multtest. You give this function the raw p-values and get the corrected ones back. See also the [multtest manual](http://www.bioconductor.org/packages/release/bioc/manuals/multtest/man/multtest.pdf).
 
 ## References
 
@@ -55,7 +55,7 @@ An example of a more advanced method is the method of Benjamini and Hochberg. Th
 
 ---
 
-Finished reading? You can go to the [Overview](Overzicht-EN) of all topics, or to [Choosing a test](KEUZE-TOETS-EN) for help picking a suitable test or analysis. Want to learn more about biostatistics? Then follow the [AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Did you find something on these pages that isn't correct? Does a link not work? Or would you like to contribute to the wiki? Then get in [touch](Meeschrijven-EN) with us.
+Finished reading? You can go to the [Overview](Overview-EN) of all topics, or to [Choosing a test](Choosing-the-right-test-EN) for help picking a suitable test or analysis. Want to learn more about biostatistics? Then follow the [AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Did you find something on these pages that isn't correct? Does a link not work? Or would you like to contribute to the wiki? Then get in [touch](Contributing-EN) with us.
 
 This biostatistics wiki is an initiative of the former statistics helpdesk of Amsterdam UMC, location AMC.
 Amsterdam UMC staff can request statistical support via

@@ -12,7 +12,7 @@ Deze pagina lezen in het [Nederlands](Repeated-measures-ANOVA).
 - [How can I do post hoc tests for a two-way repeated measures ANOVA?](#how-can-i-do-post-hoc-tests-for-a-two-way-repeated-measures-anova)
 - [Where do I find the repeated measurements ANOVA in SPSS?](#where-do-i-find-the-repeated-measurements-anova-in-spss)
 
-Repeated measurements ANOVA is a somewhat older term for special forms of [mixed models](Mixed-effects-modellen-EN) for analyzing repeated measurements of a quantitative dependent variable that is normally distributed. Within SPSS this technique is referred to as GLM - repeated. As noted earlier, this procedure is a specific variant of mixed models, but is only available for continuous, normally distributed dependent variables that are measured at fixed and identical time points in all patients.
+Repeated measurements ANOVA is a somewhat older term for special forms of [mixed models](Mixed-effects-models-EN) for analyzing repeated measurements of a quantitative dependent variable that is normally distributed. Within SPSS this technique is referred to as GLM - repeated. As noted earlier, this procedure is a specific variant of mixed models, but is only available for continuous, normally distributed dependent variables that are measured at fixed and identical time points in all patients.
 
 ## Assumptions of repeated measures ANOVA
 

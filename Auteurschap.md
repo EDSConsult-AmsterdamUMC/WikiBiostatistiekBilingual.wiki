@@ -1,6 +1,6 @@
 # Auteurschap
 
-Read this page in [English](Auteurschap-EN).
+Read this page in [English](Authorship-EN).
 
 Alle [tekstuele bijdragen](Meeschrijven) op deze wiki zijn te volgen via de 'Geschiedenis' pagina's. Daarop staat per aanpassing de gebruikersnaam van degene die de wijziging gemaakt heeft. Naast deze functie die standaard gegenereerd wordt door [Mediawiki](http://www.mediawiki.org), worden er per pagina ook auteurs vermeld. 
 

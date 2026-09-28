@@ -1,6 +1,6 @@
 # Matchen
 
-Read this page in [English](Matchen-EN).
+Read this page in [English](Matching-EN).
 
 
 ## Inhoud

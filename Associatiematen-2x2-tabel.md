@@ -1,6 +1,6 @@
 # Associatiematen 2x2 tabel
 
-Read this page in [English](Associatiematen-2x2-tabel-EN).
+Read this page in [English](Association-measures-2x2-table-EN).
 
 > **Auteur:** prof. dr. R.J. de Haan  
 > **Co-auteur:** M. Soete  

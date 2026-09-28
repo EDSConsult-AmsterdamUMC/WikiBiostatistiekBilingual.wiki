@@ -1,6 +1,6 @@
 # Chi-kwadraat toets
 
-Read this page in [English](Chi-kwadraat-toets-EN).
+Read this page in [English](Chi-square-test-EN).
 
 > **Auteur:** dr. ir. N. van Geloven  
 > [Auteurschap op deze site](Auteurschap)

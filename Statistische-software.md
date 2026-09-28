@@ -1,6 +1,6 @@
 # Statistische software
 
-Read this page in [English](Statistische-software-EN).
+Read this page in [English](Statistical-software-EN).
 
 > **Auteur:** dr. ir. N van Geloven  
 > [Auteurschap op deze site](Auteurschap)

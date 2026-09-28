@@ -1,6 +1,6 @@
 # KEUZE TOETS
 
-Read this page in [English](KEUZE-TOETS-EN).
+Read this page in [English](Choosing-the-right-test-EN).
 
 
 ## Inhoud

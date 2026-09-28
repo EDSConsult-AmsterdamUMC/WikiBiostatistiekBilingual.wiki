@@ -1,6 +1,6 @@
 # Multivariabele regressie voorlopig
 
-Read this page in [English](Multivariabele-regressie-voorlopig-EN).
+Read this page in [English](Multivariable-regression-provisional-EN).
 
 > **Auteur:** dr. M.D.J. Wolvers  
 > **Co-auteur:** Jeroen Hoogland en Nan van Geloven  

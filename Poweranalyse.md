@@ -1,6 +1,6 @@
 # Poweranalyse
 
-Read this page in [English](Poweranalyse-EN).
+Read this page in [English](Power-analysis-EN).
 
 > **Auteur:** dr. J.M. Binnekade  
 > **Co-auteur:** dr. ir. N. van Geloven  

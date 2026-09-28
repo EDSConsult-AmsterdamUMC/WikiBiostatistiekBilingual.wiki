@@ -1,6 +1,6 @@
 # Herhaalde metingen
 
-Read this page in [English](Herhaalde-metingen-EN).
+Read this page in [English](Repeated-measures-EN).
 
 > **Auteur:** dr. ir. N van Geloven  
 > **Co-auteur:** prof. dr. A.H. Zwinderman  

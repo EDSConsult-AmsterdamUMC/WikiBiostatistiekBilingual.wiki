@@ -4,7 +4,7 @@ Deze pagina lezen in het [Nederlands](Cohen's-kappa).
 
 > **Author:** prof.dr. R.J. de Haan  
 > **Co-author:** dr. ir. N van Geloven  
-> [Authorship](Auteurschap-EN)
+> [Authorship](Authorship-EN)
 >
 > *This page was translated from the [Dutch-language original](Cohen's-kappa) using AI and has not been fully reviewed. Where the two differ, the Dutch version takes precedence.*
 
@@ -19,7 +19,7 @@ Deze pagina lezen in het [Nederlands](Cohen's-kappa).
   - [How can I specify the weights myself for a weighted kappa?](#how-can-i-specify-the-weights-myself-for-a-weighted-kappa)
 - [References](#references)
 
-Kappa (also known as Cohen's kappa) is a measure of [intra- and inter-observer agreement](Diagnostisch-onderzoek-EN#how-do-i-analyze-the-reliability-of-my-measurement-method). The kappa coefficient is a chance-corrected measure of agreement between ratings. A kappa of 0 means that the agreement between ratings is entirely due to chance, while a kappa of 1 is complete agreement.
+Kappa (also known as Cohen's kappa) is a measure of [intra- and inter-observer agreement](Diagnostic-research-EN#how-do-i-analyze-the-reliability-of-my-measurement-method). The kappa coefficient is a chance-corrected measure of agreement between ratings. A kappa of 0 means that the agreement between ratings is entirely due to chance, while a kappa of 1 is complete agreement.
 
 ## How is kappa calculated?
 
@@ -141,7 +141,7 @@ To calculate intra-observer agreement (two ratings from 1 rater), you can follow
 
 For multiple raters/ratings (generalized kappa or Fleiss' kappa) there is not yet a standard procedure in SPSS, although an SPSS extension is available (see below). On this [website](http://www.ccitonline.org/jking/homepage/) you can find several macros (including in Excel, [SPSS](http://www.ccitonline.org/jking/homepage/interrater.txt) and SAS) that can calculate a kappa with multiple observers.
 
-For a weighted kappa, which is used for ordinal outcomes, there is also not yet a standard procedure in SPSS, although an SPSS extension is available (see below). There is also the following option: the weighted kappa (with a quadratic weighting function) is essentially equal to an [intraclass correlation coefficient](Intraclass-correlatie-coefficient-EN). A clear description of this can be found in "Biostatistics, The Bare Essentials, Norman & Streiner - pag 220-222"..
+For a weighted kappa, which is used for ordinal outcomes, there is also not yet a standard procedure in SPSS, although an SPSS extension is available (see below). There is also the following option: the weighted kappa (with a quadratic weighting function) is essentially equal to an [intraclass correlation coefficient](Intraclass-correlation-coefficient-EN). A clear description of this can be found in "Biostatistics, The Bare Essentials, Norman & Streiner - pag 220-222"..
 
 For both the Fleiss kappa and the weighted kappa, extension bundles are available for SPSS 20. After downloading these, extra menu options appear under Analyze -> Scale. The following steps are needed for this. Before these extensions can be installed, the [PythonEssentials plugin](https://www.ibm.com/developerworks/community/files/app?lang=en#/collection/0c39f1d0-c6ba-44f8-bffc-c8f0bb97e1f6) must first be downloaded and installed. The correct version for the operating system must be selected here (for most PCs at the AMC this will be Windows 32-bit (win32)). The downloaded installer can then be run. Once the Python plugin has been installed, the [extensions for calculating a weighted kappa or Fleiss kappa](https://www.ibm.com/developerworks/community/files/app?lang=en#/collection/23c2eac7-e524-4393-a4b9-0d224a2a0eda) can be downloaded. These extensions can be activated in SPSS via Utilities > Extension Bundles > Install Extension Bundle. The file location of the downloaded extension bundle can then be selected.
 
@@ -149,7 +149,7 @@ For both the Fleiss kappa and the weighted kappa, extension bundles are availabl
 
 *So far I have used a linear weighted kappa via the SPSS extension, but we would now like to manually assign weights to different categories. Manually assigning weights is not possible in the SPSS extension. Do you perhaps know of a small program I could use where this is possible?*
 
-In [SPSS](Statistische-software-EN#spss), instead of using the extension, you can use a piece of syntax and specify the desired weights within it. See the reference to Valiquette on [this SPSS website](https://www-304.ibm.com/support/docview.wss?uid=swg21477357). In [Stata](Statistische-software-EN#stata) you can specify it directly when using the function [kapwgt](http://www.stata.com/manuals13/rkappa.pdf). In [R](Statistische-software-EN#r) you can also specify the weight matrix directly in the 'kappa2' function of the [irr package](http://cran.r-project.org/web/packages/irr/irr.pdf). Here you do seem to need to provide a symmetric weight matrix. In the cohen.kappa function in [package psych](https://personality-project.org/r/psych/help/kappa.html) you seem to be able to specify the entire matrix.
+In [SPSS](Statistical-software-EN#spss), instead of using the extension, you can use a piece of syntax and specify the desired weights within it. See the reference to Valiquette on [this SPSS website](https://www-304.ibm.com/support/docview.wss?uid=swg21477357). In [Stata](Statistical-software-EN#stata) you can specify it directly when using the function [kapwgt](http://www.stata.com/manuals13/rkappa.pdf). In [R](Statistical-software-EN#r) you can also specify the weight matrix directly in the 'kappa2' function of the [irr package](http://cran.r-project.org/web/packages/irr/irr.pdf). Here you do seem to need to provide a symmetric weight matrix. In the cohen.kappa function in [package psych](https://personality-project.org/r/psych/help/kappa.html) you seem to be able to specify the entire matrix.
 
 # References
 
@@ -162,7 +162,7 @@ In [SPSS](Statistische-software-EN#spss), instead of using the extension, you ca
 
 ---
 
-Finished reading? You can go to the [Overview](Overzicht-EN) of all topics, or to [Choosing a test](KEUZE-TOETS-EN) for help picking a suitable test or analysis. Want to learn more about biostatistics? Then follow the [AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Did you find something on these pages that isn't correct? Does a link not work? Or would you like to contribute to the wiki? Then get in [touch](Meeschrijven-EN) with us.
+Finished reading? You can go to the [Overview](Overview-EN) of all topics, or to [Choosing a test](Choosing-the-right-test-EN) for help picking a suitable test or analysis. Want to learn more about biostatistics? Then follow the [AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Did you find something on these pages that isn't correct? Does a link not work? Or would you like to contribute to the wiki? Then get in [touch](Contributing-EN) with us.
 
 This biostatistics wiki is an initiative of the former statistics helpdesk of Amsterdam UMC, location AMC.
 Amsterdam UMC staff can request statistical support via

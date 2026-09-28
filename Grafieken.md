@@ -1,6 +1,6 @@
 # Grafieken
 
-Read this page in [English](Grafieken-EN).
+Read this page in [English](Charts-EN).
 
 ## Kan ik de whiskers van mijn boxplotten veranderen?
 

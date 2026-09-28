@@ -1,6 +1,6 @@
 # Mann-Whitney U toets
 
-Read this page in [English](Mann-Whitney-U-toets-EN).
+Read this page in [English](Mann-Whitney-U-test-EN).
 
 > **Auteur:** dr. ir. N. van Geloven  
 > [Auteurschap op deze site](Auteurschap)

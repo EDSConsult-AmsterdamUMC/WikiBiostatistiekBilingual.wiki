@@ -1,6 +1,6 @@
 # Lineaire regressie
 
-Read this page in [English](Lineaire-regressie-EN).
+Read this page in [English](Linear-regression-EN).
 
 > **Auteur:** prof dr R.J. de Haan  
 > [Auteurschap op deze site](Auteurschap)

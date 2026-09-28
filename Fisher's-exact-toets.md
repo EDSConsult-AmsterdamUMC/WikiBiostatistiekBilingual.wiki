@@ -1,6 +1,6 @@
 # Fisher's exact toets
 
-Read this page in [English](Fisher's-exact-toets-EN).
+Read this page in [English](Fisher's-exact-test-EN).
 
 > **Auteur:** dr. ir. N. van Geloven  
 > **Co-auteur:** dr. R. Holman  

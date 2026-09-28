@@ -1,6 +1,6 @@
 # T-toets
 
-Read this page in [English](T-toets-EN).
+Read this page in [English](T-test-EN).
 
 > **Auteur:** dr. ir. N. van Geloven  
 > [Auteurschap op deze site](Auteurschap)

@@ -1,6 +1,6 @@
 # Equivalentie design
 
-Read this page in [English](Equivalentie-design-EN).
+Read this page in [English](Equivalence-design-EN).
 
 
 ## Inhoud

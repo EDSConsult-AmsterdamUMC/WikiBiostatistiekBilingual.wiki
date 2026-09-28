@@ -1,6 +1,6 @@
 # Survival analyse
 
-Read this page in [English](Survival-analyse-EN).
+Read this page in [English](Survival-analysis-EN).
 
 > **Auteur:** dr. ir. N van Geloven  
 > **Co-auteur:** dr. R.B. Geskus  
