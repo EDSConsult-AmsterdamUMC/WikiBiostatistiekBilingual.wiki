@@ -36,11 +36,11 @@ Bovendien kan de uitkomst van de regressie-analyse zelfs volkomen fout zijn, zoa
 
 ## Welke analyses zijn er mogelijk voor herhaalde metingen?
 
-- **Simpele methodes**: Soms kunnen herhaalde metingen samengevat worden in een enkele relevante maat. Je kunt bijvoorbeeld de meting van slechts een tijdpunt of de verandering tussen twee meetpunten gebruiken, een samenvattende maat zoals het gemiddelde of de [area under the curve](Herhaalde-metingen#area-under-the-curve) uitrekenen, of de tijd tot het bereiken van een bepaalde grenswaarde van de uitkomstmaat te analyseren ([survival analyse](Survival-analyse)).
+- **Simpele methodes**: Soms kunnen herhaalde metingen samengevat worden in een enkele relevante maat. Je kunt bijvoorbeeld de meting van slechts een tijdpunt of de verandering tussen twee meetpunten gebruiken, een samenvattende maat zoals het gemiddelde of de [area under the curve](#hoe-bereken-ik-met-spss-handig-een-area-under-the-curve-bij-veel-herhaalde-metingen) uitrekenen, of de tijd tot het bereiken van een bepaalde grenswaarde van de uitkomstmaat te analyseren ([survival analyse](Survival-analyse)).
 
 De simpele methodes gebruiken maar een deel van de verzamelde informatie en dat levert vaak minder onderscheidingsvermogen (power) op. Daarentegen is de interpretatie ervan mogelijk veel intuïtiever dan bij het gebruiken van geavanceerdere methodes. 
 
-- **Geavanceerde methodes**: Er bestaan ook methodes die wel alle herhaalde metingen gebruiken en corrigeren voor de afhankelijkheid van de metingen. Voorbeelden van analyses die geschikt zijn voor herhaalde metingen zijn o.a. [mixed effects modellen](Mixed-effects-modellen) (waaronder de [repeated measures ANOVA](Repeated-measures-ANOVA)) en [generalized estimating equations](Mixed-effects-modellen#wat-zijn-gee-modellen) (GEE). 
+- **Geavanceerde methodes**: Er bestaan ook methodes die wel alle herhaalde metingen gebruiken en corrigeren voor de afhankelijkheid van de metingen. Voorbeelden van analyses die geschikt zijn voor herhaalde metingen zijn o.a. [mixed effects modellen](Mixed-effects-modellen) (waaronder de [repeated measures ANOVA](Repeated-measures-ANOVA)) en [generalized estimating equations](Mixed-effects-modellen#wat-is-een-gee-model) (GEE). 
 
 Repeated measurements ANOVA is een specifieke variant van mixed effects-modellen, specifiek voor [continue normaal verdeelde](KEUZE-TOETS#van-welk-type-is-mijn-data) afhankelijke variabelen die op vaste en dezelfde tijdstippen zijn gemeten in alle patiënten. 
 Mixed effects-modellen en GEE-modellen zijn flexibeler dan de [repeated measures ANOVA](Repeated-measures-ANOVA) en zijn beschikbaar voor zowel continue normaal verdeelde afhankelijke variabelen, als voor bijvoorbeeld [dichotome](KEUZE-TOETS#van-welk-type-is-mijn-data) afhankelijke variabelen. Bovendien kunnen de mixed effects modellen, in tegenstelling tot de [repeated measures ANOVA](Repeated-measures-ANOVA) ook omgaan met een zekere mate van [missing values](Missing-values), namelijk wanneer de data [missing at random](Missing-values#welke-soorten-missing-values-zijn-er) zijn.
@@ -55,7 +55,7 @@ Binnen SPSS kun je 'loops' gebruiken om bewerkingen of hercoderingen efficiënt 
 
 *De experimenten die ik verricht, heb ik in 4 sessies opgesplitst, aangezien het niet behapbaar was alle samples in een keer te verwerken. Nu blijkt dat de vergelijkingsgroepen (verschillende diagnoses) binnen elke serie toch wel erg klein zijn en vraag ik me af of en hoe ik de data van de 4 series zou kunnen combineren.* 
 
-Wat wel gebruikt wordt bij zulk soort settings is het toepassen van een factor-correctie. Zie ook de referentie naar de paper van Ruijter [<a href="#ref-Ruijter2006">1</a>] onderaan op deze pagina. Je kunt ook binnen een statistisch model een correctie voor de 'clustering'  binnen sessies meenemen, bijvoorbeeld door een [mixed](Herhaalde-metingen#mixed-models) model of [repeated measures ANOVA](Repeated-measures-ANOVA) te gebruiken. Je beschouwt de experimenten dan als 'herhaalde metingen' binnen een sessie.
+Wat wel gebruikt wordt bij zulk soort settings is het toepassen van een factor-correctie. Zie ook de referentie naar de paper van Ruijter [<a href="#ref-Ruijter2006">1</a>] onderaan op deze pagina. Je kunt ook binnen een statistisch model een correctie voor de 'clustering'  binnen sessies meenemen, bijvoorbeeld door een [mixed](Mixed-effects-modellen) model of [repeated measures ANOVA](Repeated-measures-ANOVA) te gebruiken. Je beschouwt de experimenten dan als 'herhaalde metingen' binnen een sessie.
 
 # Referenties
 
@@ -75,7 +75,7 @@ Wat wel gebruikt wordt bij zulk soort settings is het toepassen van een factor-c
 # Sofwaretips
 
 - [GLLAMM](http://www.gllamm.org/) Een familie functies (vrij te downloaden/attachen) in [Stata](Statistische-software#stata), waarbij er opties zijn voor het modelleren van herhaaldelijk gemeten niet continue uitkomstmaten (dichotome, ordinale etc).
-- [SuperMix](http://tigger.uic.edu/~hedeker/mix.html) Een standalone programma geschikt voor het modelleren van herhaaldelijk gemeten niet continue uitkomstmaten (dichotome, ordinale etc).
+- [SuperMix](https://ssicentral.com/index.php/product/supermix/) Een standalone programma geschikt voor het modelleren van herhaaldelijk gemeten niet continue uitkomstmaten (dichotome, ordinale etc).
 
 ---
 

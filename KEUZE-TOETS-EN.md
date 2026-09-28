@@ -52,10 +52,10 @@ Deze pagina lezen in het [Nederlands](KEUZE-TOETS).
   <th style="background:#efefef;" rowspan="2" width="50">numeric (continuous)</th>
   <th style= width="50" height="100">normally
 distributed</th>
-  <td style="" width="100"><a href="T-toets-EN#one-sample-t-toets">1-sample t-test</a></td>
-  <td style="" width="100"><a href="T-toets-EN#gepaarde-t-toets">paired t-test</a></td>
-  <td style="" width="100"><a href="T-toets-EN#ongepaarde-t-toets">unpaired t-test</a></td>
-  <td style="" width="100"><a href="Herhaalde-metingen-EN#linear-mixed-models">linear mixed models</a></td>
+  <td style="" width="100"><a href="T-toets-EN#one-sample-t-test">1-sample t-test</a></td>
+  <td style="" width="100"><a href="T-toets-EN#paired-t-test">paired t-test</a></td>
+  <td style="" width="100"><a href="T-toets-EN#unpaired-t-test">unpaired t-test</a></td>
+  <td style="" width="100"><a href="Mixed-effects-modellen-EN">linear mixed models</a></td>
   <td style="" width="100"><a href="One-way-ANOVA-EN">One-way ANOVA</a></td>
 </tr>
 <tr>
@@ -75,7 +75,7 @@ distributed</th>
   <td style=""><a href="Chi-kwadraat-toets-EN">Chi-kwadraat toets</a>/
 <a href="Fisher's-exact-toets-EN">Fisher's exact toets</a></td>
   <td style=""><a href="Cochran's-Q-toets-EN">Cochran's Q toets</a></td>
-  <td style=""><a href="Chi-kwadraat-toets-EN">Chi-kwadraat toets</a>/<a href="Fisher's-exact-toets-EN#ik-heb-meer-dan-twee-categorieën-kan-ik-dan-ook-fishers-exact-toets-gebruiken">Fisher-Freeman-Halton exact test</a></td>
+  <td style=""><a href="Chi-kwadraat-toets-EN">Chi-kwadraat toets</a>/<a href="Fisher's-exact-toets-EN#i-have-more-than-two-categories-can-i-still-use-fishers-exact-test">Fisher-Freeman-Halton exact test</a></td>
 </tr>
 <tr>
   <th style= height="100">nominal / 
@@ -111,7 +111,7 @@ ordinal</th>
   <th style="background:#efefef;" rowspan="2" width="50">numeric (continuous)</th>
   <th height="100" width="50">normally
 distributed</th>
-  <td><a href="Correlatie-EN#pearsons-rho">Pearson's rho</a>/<a href="Lineaire-regressie-EN">simple linear regression</a></td>
+  <td><a href="Correlatie-EN#pearsons-r">Pearson's rho</a>/<a href="Lineaire-regressie-EN">simple linear regression</a></td>
   <td><a href="Lineaire-regressie-EN">multiple linear regression</a></td>
   <td colspan="2" rowspan="2"><a href="Herhaalde-metingen-EN">herhaalde metingen</a></td>
 </tr>
@@ -127,12 +127,12 @@ distributed</th>
   <td></td>
   <td></td>
   <td><a href="Survival-analyse-EN">Kaplan-Meier analysis</a></td>
-  <td><a href="Survival-analyse-EN#cox-regressie">Cox regression</a></td>
+  <td><a href="Survival-analyse-EN#cox-regression">Cox regression</a></td>
 </tr>
 <tr>
   <th style="background:#efefef;" rowspan="2">categorical (discrete)</th>
   <th height="100">binary</th>
-  <td><a href="Associatiematen-2x2-tabel-EN#odds-ratio">OR</a>/ <a href="Associatiematen-2x2-tabel-EN#relatief-risico">RR</a>/ <a href="Associatiematen-2x2-tabel-EN#relatieve-risicoreductie">RRR</a> / <a href="Associatiematen-2x2-tabel-EN#absolute-risicoreductie">ARR</a> / <a href="Associatiematen-2x2-tabel-EN#number-needed-to-treat">NNT</a></td>
+  <td><a href="Associatiematen-2x2-tabel-EN#odds-ratio">OR</a>/ <a href="Associatiematen-2x2-tabel-EN#relative-risk">RR</a>/ <a href="Associatiematen-2x2-tabel-EN#relative-risk-reduction">RRR</a> / <a href="Associatiematen-2x2-tabel-EN#absolute-risk-reduction">ARR</a> / <a href="Associatiematen-2x2-tabel-EN#number-needed-to-treat">NNT</a></td>
   <td><a href="Logistische-regressie-EN">logistische regressie</a></td>
   <td colspan="2" rowspan="2"><a href="Herhaalde-metingen-EN">GLMM / GEE</a></td>
 </tr>

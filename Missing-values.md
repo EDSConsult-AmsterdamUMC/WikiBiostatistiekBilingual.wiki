@@ -10,7 +10,7 @@ Read this page in [English](Missing-values-EN).
 - [Welke soorten missing values zijn er?](#welke-soorten-missing-values-zijn-er)
 - [Kan een GLM missende waarden aan?](#kan-een-glm-missende-waarden-aan)
 - [Hoe houden een mixed model en een GEE-analyse rekening met missende waarden?](#hoe-houden-een-mixed-model-en-een-gee-analyse-rekening-met-missende-waarden)
-- [Van hoeveel % van mijn patiënten moet de data compleet zijn om imputeren te rechtvaardigen?](#van-hoeveel-van-mijn-patiënten-moet-de-data-compleet-zijn-om-imputeren-te-rechtvaardigen)
+- [Van hoeveel % van mijn patiënten moet de data compleet zijn om imputeren te rechtvaardigen?](#van-hoeveel--van-mijn-patiënten-moet-de-data-compleet-zijn-om-imputeren-te-rechtvaardigen)
 - [Welk programma kan ik het beste gebruiken om mijn missende data te imputeren?](#welk-programma-kan-ik-het-beste-gebruiken-om-mijn-missende-data-te-imputeren)
 - [Referenties](#referenties)
 - [Aanvullende bronnen](#aanvullende-bronnen)
@@ -26,7 +26,7 @@ In het algemeen worden er drie typen missing values onderscheiden:
 
 *Ik wil een general linear model (GLM) gebruiken op een database. Ik heb begrepen dat als je missing values hebt, je deze analyse niet kan uitvoeren en je daarom de data moet imputeren. Klopt dit?* 
 
-Een GLM kan je wel uitvoeren wanneer je missende waarden hebt, maar hij neemt daarbij alleen de patiënten mee die geen missende waarden hebben. Het is dus belangrijk om te weten in hoeveel % van je patiënten de data niet compleet zijn. Als dit een zeer klein deel is en de patiënten met missende waardes zijn naar verwachting volledig vergelijkbaar met patiënten zonder missende waarden (MCAR), kun je gewoon een GLM toepassen. Zo niet, dan kun je de data wellicht imputeren of uitwijken naar een ander model die beter om kan gaan met missende waardes (bijvoorbeeld een [mixed model in geval van herhaalde metingen](Herhaalde-metingen#linear-mixed-model)).
+Een GLM kan je wel uitvoeren wanneer je missende waarden hebt, maar hij neemt daarbij alleen de patiënten mee die geen missende waarden hebben. Het is dus belangrijk om te weten in hoeveel % van je patiënten de data niet compleet zijn. Als dit een zeer klein deel is en de patiënten met missende waardes zijn naar verwachting volledig vergelijkbaar met patiënten zonder missende waarden (MCAR), kun je gewoon een GLM toepassen. Zo niet, dan kun je de data wellicht imputeren of uitwijken naar een ander model die beter om kan gaan met missende waardes (bijvoorbeeld een [mixed model in geval van herhaalde metingen](Mixed-effects-modellen)).
 
 ## Hoe houden een mixed model en een GEE-analyse rekening met missende waarden?
 
@@ -42,7 +42,7 @@ Helaas is er niet direct een percentage te noemen dat imputeren nog valide maakt
 
 In [SPSS](Statistische-software#spss) is er de mogelijkheid voor het gebruiken van *multiple imputation* methodes (ga naar Analyze -> Multiple Imputation). De aanvulling 'SPSS Missing Values add-on' biedt ook multiple imputation aan bij gebruik van eerdere versies. Het verschil tussen simple en multiple imputation is kortweg: bij "simple" imputeer je de data 1 maal op 1 manier en gebruik je de verkregen dataset in je analyse. Bij multiple imputation-methodes imputeer je meerdere malen en hou je rekening met de onzekerheid in de geïmputeerde waardes.
 
-Verder hebben pakketten als [Stata](Statistische-software#stata), [S-Plus](Statistische-software#s-plus), [SAS](Statistische-software#sas) en [R](Statistische-software#r) (bijvoorbeeld **mice** of **Hmisc**) allen routines voor multiple imputatie.
+Verder hebben pakketten als [Stata](Statistische-software#stata), S-Plus, [SAS](Statistische-software#sas) en [R](Statistische-software#r) (bijvoorbeeld **mice** of **Hmisc**) allen routines voor multiple imputatie.
 
 ## Referenties
 
@@ -54,7 +54,7 @@ Verder hebben pakketten als [Stata](Statistische-software#stata), [S-Plus](Stati
 
 - [National Research Council. The Prevention and Treatment of Missing Data in Clinical Trials. The National Academies Press, 2010.](http://www.nap.edu/catalog/12955/the-prevention-and-treatment-of-missing-data-in-clinical-trials) 
 
-- [The European Medicines Agency’s (EMA’s) guideline on missing data in confirmatory clinical trials](http://www.ema.europa.eu/docs/en_GB/document_library/Scientific_guideline/2010/09/WC500096793.pdf) came into force on 1 January 2011.
+- [The European Medicines Agency’s (EMA’s) guideline on missing data in confirmatory clinical trials](https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-missing-data-confirmatory-clinical-trials_en.pdf) came into force on 1 January 2011.
 
 - [Treatment of missing data, website van David C. Howell](https://www.uvm.edu/~statdhtx/StatPages/Missing_Data/Missing.html)
 

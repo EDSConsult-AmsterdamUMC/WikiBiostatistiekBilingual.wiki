@@ -8,7 +8,7 @@ Read this page in [English](McNemar-toets-EN).
 ## Inhoud
 
 - [Wanneer gebruik ik de McNemar toets?](#wanneer-gebruik-ik-de-mcnemar-toets)
-- [Kan ik de McNemar gebruiken bij het vergelijken van sens en spec van twee testen uitgevoerd bij dezelfde patienten ?](#kan-ik-de-mcnemar-gebruiken-bij-het-vergelijken-van-sens-en-spec-van-twee-testen-uitgevoerd-bij-dezelfde-patienten)
+- [Kan ik de McNemar gebruiken bij het vergelijken van sens en spec van twee testen uitgevoerd bij dezelfde patienten ?](#kan-ik-de-mcnemar-gebruiken-bij-het-vergelijken-van-sens-en-spec-van-twee-testen-uitgevoerd-bij-dezelfde-patienten-)
 - [Kan ik bij een 0 in mijn 2x2 tabel de McNemar toets nog gebruiken?](#kan-ik-bij-een-0-in-mijn-2x2-tabel-de-mcnemar-toets-nog-gebruiken)
 - [Waar vind ik de McNemar test in SPSS?](#waar-vind-ik-de-mcnemar-test-in-spss)
 - [Referenties](#referenties)

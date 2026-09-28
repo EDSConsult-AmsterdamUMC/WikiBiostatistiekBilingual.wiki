@@ -8,14 +8,13 @@ Deze pagina lezen in het [Nederlands](Cursusmateriaal).
 
 On the following pages you will find reliable material to learn more about biostatistics yourself.
 
-- [Kennisbasis statistiek](http://www.kennisbasisstatistiek.net) - a learning environment, extensive glossary, and forum mainly about basic statistics - created by Herman Wijnne from Utrecht University
+- [Kennisbasis statistiek](https://web.archive.org/web/20211210235327/http://kennisbasisstatistiek.net/) - a learning environment, extensive glossary, and forum mainly about basic statistics - created by Herman Wijnne from Utrecht University
 - [Statnotes](http://www.statisticalassociates.com/booklist.htm) - various e-books on both basic and advanced statistical topics, plus how to specify these in SPSS
 - [lecture series 'Help! Statistiek!'](http://www.rug.nl/umcg/faculteit/disciplinegroepen/epidemiologie/downloadarea/index) - presentations of accessible lectures on various statistics topics - Department of Epidemiology at UMC Groningen
-- [Talkstats](http://talkstats.com/) Moderated forum about statistics (English).
 - [BMJ - Statistics at Square One](http://www.bmj.com/collections/statsbk/) Basic textbook on biostatistics, first published in 1976, now available online via BMJ, author M J Campbell. All basic tests, correlation and regression, and survival analysis explained in detail, including formulas for calculating the tests.
-- [SPSS Tools](http://www.spsstools.net/) Website by Raynald Levesque with a lot of handy syntax for operations in SPSS.
+- [SPSS Tools](https://www.spsstools.net/en/) Website by Raynald Levesque with a lot of handy syntax for operations in SPSS.
 - [YouTube channel 'how2stats'](http://www.youtube.com/playlist?list=UUr3OHuCSrwAO2KYP2CJB6zg&page=1) with >200 videos about tests in SPSS.
-- [UCLA Academic Technology Services Online Seminars and Classes](http://www.ats.ucla.edu/stat/seminars/) Videos with statistical explanations - especially a lot of useful explanation on how to work with [statistische software](Statistische-software-EN) (SPSS, SAS, Stata)
+- [UCLA Academic Technology Services Online Seminars and Classes](https://stats.oarc.ucla.edu/other/mult-pkg/seminars/) Videos with statistical explanations - especially a lot of useful explanation on how to work with [statistische software](Statistische-software-EN) (SPSS, SAS, Stata)
 
 ## Courses in biostatistics
 
@@ -25,7 +24,7 @@ On the following pages you will find reliable material to learn more about biost
 - Within Amsterdam UMC, statistics courses are offered through the [Doctoral School](https://www.amsterdamumc.org/en/phd-student/courses.htm). Various courses in data management, statistics, epidemiology, and big data are also offered by the university master's programs [Evidence Based Practice](https://www.amc.nl/web/leren/master-evidence-based-practice-in-health-care-1.htm), [EpidM](http://www.epidm.nl/), and [Health Informatics](https://www.amc.nl/web/leren/master-health-informatics-1.htm). Some of these courses can be taken separately.
 - [NIHES](http://nihes.nl/) - NIHES (Netherlands Institute for Health Sciences) offers training programs and courses in the field of biostatistics and epidemiology. The AMC participates in this alliance; most activities are organized from Erasmus MC.
 - [Cochrane Netherlands](http://netherlands.cochrane.org/) provides training on evidence-based medicine, systematic reviews, and meta-analysis.
-- [Elevate Health](https://elevatehealth.eu/courses), in collaboration with Utrecht University and UMCU, offers courses in epidemiology and statistics through e-learning and blended learning.
+- [Elevate Health](https://elevate.eu/), in collaboration with Utrecht University and UMCU, offers courses in epidemiology and statistics through e-learning and blended learning.
 
 ---
 

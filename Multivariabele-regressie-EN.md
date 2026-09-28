@@ -18,7 +18,7 @@ Deze pagina lezen in het [Nederlands](Multivariabele-regressie).
 - [How do I use univariable regression to select factors for a multivariable regression?](#how-do-i-use-univariable-regression-to-select-factors-for-a-multivariable-regression)
 - [When is it necessary to include age and sex as covariates in my analyses?](#when-is-it-necessary-to-include-age-and-sex-as-covariates-in-my-analyses)
 - [How do I choose which variables to include in my model?](#how-do-i-choose-which-variables-to-include-in-my-model)
-- [There is overlap between two of our predictors — are they allowed to be included together in a multivariable model?](#there-is-overlap-between-two-of-our-predictors-are-they-allowed-to-be-included-together-in-a-multivariable-model)
+- [There is overlap between two of our predictors — are they allowed to be included together in a multivariable model?](#there-is-overlap-between-two-of-our-predictors--are-they-allowed-to-be-included-together-in-a-multivariable-model)
 - [How should I adjust for baseline values?](#how-should-i-adjust-for-baseline-values)
 - [Referenties](#referenties)
 - [Additional resources](#additional-resources)
@@ -51,7 +51,7 @@ The output shows which factors in the final model are associated with the outcom
 
 *There are various methods for performing a multivariable regression. I want to use a backward selection strategy. What is recommended? A manual procedure with enter selection, where you manually remove the variable with the highest p-value until a set of variables remains that are all significant, or an automatic backward procedure?*
 
-I recommend the manual way, because it keeps you in control of the steps yourself, lets you get to know your data, and allows you to intervene where needed. In general you don't want important selections to be made by a 'machine' — you want to be able to notice where variables considered highly relevant are dropped, and also where there might be [collinearity](Multivariabele-regressie-EN#er-is-overlap-tussen-twee-van-onze-voorspellers-mogen-deze-samen-in-een-multivariabel-model), etc.
+I recommend the manual way, because it keeps you in control of the steps yourself, lets you get to know your data, and allows you to intervene where needed. In general you don't want important selections to be made by a 'machine' — you want to be able to notice where variables considered highly relevant are dropped, and also where there might be [collinearity](Multivariabele-regressie-EN#there-is-overlap-between-two-of-our-predictors--are-they-allowed-to-be-included-together-in-a-multivariable-model), etc.
  
 The only reason to go for the automatic option is that, after excluding a variable, the set of previously dropped predictors is often re-offered one by one to the smaller model to see whether they now do contribute significantly. Of course you can also do this manually, but that is quite a lot of work. A good combination is to do it manually first and then run the automatic procedure afterwards as a check.
 
@@ -73,7 +73,7 @@ For this kind of 'univariable preselection', it is methodologically preferable n
 
 ## When is it necessary to include age and sex as covariates in my analyses?
 
-*Among other things, I am performing an [independent sample t-test](T-toets-EN#ongepaarde-t-toets) to examine the difference in a dependent variable (continuous) between two groups, and [Pearson Chi-square analyses](Chi-kwadraat-toets-EN) to examine the difference in a dependent variable (dichotomous) between two groups. 
+*Among other things, I am performing an [independent sample t-test](T-toets-EN#unpaired-t-test) to examine the difference in a dependent variable (continuous) between two groups, and [Pearson Chi-square analyses](Chi-kwadraat-toets-EN) to examine the difference in a dependent variable (dichotomous) between two groups. 
  
 I did check whether the two groups differ significantly in terms of age and sex. This is not the case, and for this reason I did not include age and sex in my further analyses. Is this sufficiently justified, or should you also look at the relationship between sex/age and the dependent variable?* 
 
@@ -88,7 +88,7 @@ Whether the variables differ across the group variable is best examined in your 
 A prerequisite for including extra covariates is that you have enough data to include such an extra term in the model (in terms of power). If you do not have enough room in the data, you would be less 'keen' to include the variables age and sex. You could then do a 'preselection' and look in your own data to see whether there is reason to include them. For example by again looking at the influence in your own data:
 1. check whether they differ across the 2 groups (as you have done) 
 2. check whether they have a (univariable) influence on the outcome.
-See also the previous question about [preselection](Multivariabele-regressie-EN#hoe-selecteer-ik-mbv-univariabele-regressie-factoren-voor-in-een-multivariabele-regressie).
+See also the previous question about [preselection](Multivariabele-regressie-EN#how-do-i-use-univariable-regression-to-select-factors-for-a-multivariable-regression).
 
 ## How do I choose which variables to include in my model?
 
@@ -105,7 +105,7 @@ There are many different ways to build a multivariable model. Here we give an ex
 
 *We are looking for predictive factors for the occurrence of hepatitis A. We tested several factors univariably (age, sex, comorbidity, etc.). In the univariable analysis we found that "male" vs. "female" was positively associated with the outcome, and that "comorbidity" was negatively associated (tested with a [Chi-kwadraat toets](Chi-kwadraat-toets-EN)). The group "without comorbidity" contains many men, and the group "with comorbidity" contains many women, so there is some overlap between the groups. Is it possible to include both predictive factors in a multivariable logistic regression, or should we first test the degree of overlap, for example, because otherwise the model would become unstable?*
 
-The degree of overlap between the two predictors indeed should not be too high, otherwise, as you say, the model will become unstable. This is called the problem of collinearity. It is a good idea to look at this first, although there are no hard cutoffs for when the overlap is too large. One rule of thumb sometimes used is that the [correlation coefficient](Correlatie-EN) between the two predictors should not be higher than 0.8. When the model becomes unstable, you will see this from very large standard errors of the regression coefficients. In SPSS you can also conveniently use the 'Collinearity Diagnostics' option, found under 'Statistics' in the [linear regression](Lineaire-regressie-EN#waar-vind-ik-lineaire-regressie-in-spss) procedure. You then act as if you want to perform a linear regression, request these diagnostics, and then only look at that part of the output to assess whether the predictors do not have too much overlap.
+The degree of overlap between the two predictors indeed should not be too high, otherwise, as you say, the model will become unstable. This is called the problem of collinearity. It is a good idea to look at this first, although there are no hard cutoffs for when the overlap is too large. One rule of thumb sometimes used is that the [correlation coefficient](Correlatie-EN) between the two predictors should not be higher than 0.8. When the model becomes unstable, you will see this from very large standard errors of the regression coefficients. In SPSS you can also conveniently use the 'Collinearity Diagnostics' option, found under 'Statistics' in the [linear regression](Lineaire-regressie-EN#where-do-i-find-linear-regression-in-spss) procedure. You then act as if you want to perform a linear regression, request these diagnostics, and then only look at that part of the output to assess whether the predictors do not have too much overlap.
 
 ## How should I adjust for baseline values?
 
@@ -129,7 +129,7 @@ A likely explanation for your results is that the correlation between age and th
 
 ## Additional resources
 
-- [Guideline on adjustment for baseline covariates in clinical trials](https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-adjustment-baseline-covariates-clinical-trials)
+- [Guideline on adjustment for baseline covariates in clinical trials](https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-adjustment-baseline-covariates-clinical-trials_en.pdf)
 
 - [Guideline on the investigation of subgroups in confirmatory clinical trials](https://www.ema.europa.eu/en/investigation-subgroups-confirmatory-clinical-trials-scientific-guideline)
 

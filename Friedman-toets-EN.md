@@ -21,7 +21,7 @@ The Friedman test is a non-parametric test for comparing a (semi-)continuous var
 
 If you want to test whether the values of a paired, (semi-)continuous variable measured more than twice differ, you can use the Friedman test. For example, if you want to test whether the results of 4 repeated measurements of a patient differ from each other.
 
-It is a simple test for analyzing [herhaalde metingen](Herhaalde-metingen-EN), and thus forms a good alternative to, for example, a [repeated measurements ANOVA](Herhaalde-metingen-EN#repeated-measurements-anova) or [linear mixed model](Herhaalde-metingen-EN#linear-mixed-model) analysis.
+It is a simple test for analyzing [repeated measurements](Herhaalde-metingen-EN), and thus forms a good alternative to, for example, a [repeated measurements ANOVA](Repeated-measures-ANOVA-EN) or [linear mixed model](Mixed-effects-modellen-EN) analysis.
 
 Example of the use of the Friedman test:
 

@@ -38,14 +38,14 @@ Moreover, the outcome of the regression analysis can even be completely wrong, a
 
 ## What analyses are available for repeated measures?
 
-- **Simple methods**: Sometimes repeated measures can be summarized in a single relevant measure. For example, you can use the measurement from just one time point or the change between two measurement points, calculate a summary measure such as the mean or the [area under the curve](Herhaalde-metingen-EN#area-under-the-curve), or analyze the time to reaching a certain threshold value of the outcome measure ([survival analyse](Survival-analyse-EN)).
+- **Simple methods**: Sometimes repeated measures can be summarized in a single relevant measure. For example, you can use the measurement from just one time point or the change between two measurement points, calculate a summary measure such as the mean or the [area under the curve](Herhaalde-metingen-EN#how-can-i-conveniently-calculate-an-area-under-the-curve-in-spss-when-there-are-many-repeated-measures), or analyze the time to reaching a certain threshold value of the outcome measure ([survival analyse](Survival-analyse-EN)).
 
 The simple methods use only part of the collected information, which often results in less discriminative power. On the other hand, their interpretation is potentially much more intuitive than when using more advanced methods.
 
-- **Advanced methods**: There are also methods that do use all the repeated measurements and correct for the dependency of the measurements. Examples of analyses suitable for repeated measures include [mixed effects modellen](Mixed-effects-modellen-EN) (including the [repeated measures ANOVA](Repeated-measures-ANOVA-EN)) and [generalized estimating equations](Mixed-effects-modellen-EN#wat-zijn-gee-modellen) (GEE).
+- **Advanced methods**: There are also methods that do use all the repeated measurements and correct for the dependency of the measurements. Examples of analyses suitable for repeated measures include [mixed effects modellen](Mixed-effects-modellen-EN) (including the [repeated measures ANOVA](Repeated-measures-ANOVA-EN)) and [generalized estimating equations](Mixed-effects-modellen-EN#what-is-a-gee-model) (GEE).
 
 Repeated measurements ANOVA is a specific variant of mixed effects models, specifically for [continuous, normally distributed](KEUZE-TOETS-EN#what-type-is-my-data) dependent variables measured at fixed and identical time points in all patients.
-Mixed effects models and GEE models are more flexible than the [repeated measures ANOVA](Repeated-measures-ANOVA-EN) and are available for both continuous, normally distributed dependent variables and, for example, [dichotomous](KEUZE-TOETS-EN#what-type-is-my-data) dependent variables. Moreover, unlike the [repeated measures ANOVA](Repeated-measures-ANOVA-EN), mixed effects models can also handle a certain amount of [missing values](Missing-values-EN), namely when the data are [missing at random](Missing-values-EN#welke-soorten-missing-values-zijn-er).
+Mixed effects models and GEE models are more flexible than the [repeated measures ANOVA](Repeated-measures-ANOVA-EN) and are available for both continuous, normally distributed dependent variables and, for example, [dichotomous](KEUZE-TOETS-EN#what-type-is-my-data) dependent variables. Moreover, unlike the [repeated measures ANOVA](Repeated-measures-ANOVA-EN), mixed effects models can also handle a certain amount of [missing values](Missing-values-EN), namely when the data are [missing at random](Missing-values-EN#what-types-of-missing-values-are-there).
 
 ## How can I conveniently calculate an area under the curve in SPSS when there are many repeated measures?
 
@@ -57,7 +57,7 @@ Within SPSS you can use 'loops' to carry out operations or recoding efficiently.
 
 *I split the experiments I carried out into 4 sessions, because it was not feasible to process all the samples at once. It now turns out that the comparison groups (different diagnoses) within each series are actually quite small, and I am wondering whether and how I could combine the data from the 4 series.*
 
-What is used in this kind of setting is applying a factor correction. See also the reference to the paper by Ruijter [<a href="#ref-Ruijter2006">1</a>] at the bottom of this page. You can also include a correction for 'clustering' within sessions in a statistical model, for example by using a [mixed](Herhaalde-metingen-EN#mixed-models) model or [repeated measures ANOVA](Repeated-measures-ANOVA-EN). You then treat the experiments as 'repeated measures' within a session.
+What is used in this kind of setting is applying a factor correction. See also the reference to the paper by Ruijter [<a href="#ref-Ruijter2006">1</a>] at the bottom of this page. You can also include a correction for 'clustering' within sessions in a statistical model, for example by using a [mixed](Mixed-effects-modellen-EN) model or [repeated measures ANOVA](Repeated-measures-ANOVA-EN). You then treat the experiments as 'repeated measures' within a session.
 
 # References
 
@@ -77,7 +77,7 @@ What is used in this kind of setting is applying a factor correction. See also t
 # Software tips
 
 - [GLLAMM](http://www.gllamm.org/) A family of functions (freely downloadable/attachable) in [Stata](Statistische-software-EN#stata), offering options for modeling repeatedly measured non-continuous outcome measures (dichotomous, ordinal, etc).
-- [SuperMix](http://tigger.uic.edu/~hedeker/mix.html) A standalone program suitable for modeling repeatedly measured non-continuous outcome measures (dichotomous, ordinal, etc).
+- [SuperMix](https://ssicentral.com/index.php/product/supermix/) A standalone program suitable for modeling repeatedly measured non-continuous outcome measures (dichotomous, ordinal, etc).
 
 ---
 

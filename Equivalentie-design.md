@@ -34,7 +34,7 @@ In het geval van een non-inferioriteitshypothese is - in tegenstelling tot super
 
 - [Ellenberg SS, Temple R., Placebo-controlled trials and active-control trials in the evaluation of new treatments. Part 2: practical issues and specific cases, Ann Intern Med. 2000 Sep 19;133(6):464-70](http://www.annals.org/cgi/content/full/133/6/464)
 
-- [Guideline on the choice of the non-inferiority margin(CHMP), EMEA/CPMP/EWP/2158/99 July 2005](http://www.ema.europa.eu/docs/en_GB/document_library/Scientific_guideline/2009/09/WC500003636.pdf)
+- [Guideline on the choice of the non-inferiority margin(CHMP), EMEA/CPMP/EWP/2158/99 July 2005](https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-choice-non-inferiority-margin_en.pdf)
 
 - [S.J. Pocock, The pros and cons of noninferiority trials, Fundamental & Clinical Pharmacology 17 (2003) 483–490](https://pubmed.ncbi.nlm.nih.gov/12914552/)
 

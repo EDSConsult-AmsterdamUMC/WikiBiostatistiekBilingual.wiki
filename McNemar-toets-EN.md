@@ -54,7 +54,7 @@ In this case, the proportions 161/200 and 159/200 are very similar, and McNemar'
 
 ## Can I use McNemar's test to compare the sensitivity and specificity of two tests performed on the same patients?
 
-*I have a question about comparing the [sensitivity and specificity](Diagnostisch-onderzoek-EN#wat-wordt-bedoeld-met-sensitiviteit-en-specificiteit) of different diagnostic modalities. The researcher in question determined the sensitivity and specificity of 2 different modalities in the same patients. Is it possible to compare these statistically in order to conclude that one modality is better than the other? If so, can this be done with simple McNemar tests, or do we need to do something else?*
+*I have a question about comparing the [sensitivity and specificity](Diagnostisch-onderzoek-EN#what-is-meant-by-sensitivity-and-specificity) of different diagnostic modalities. The researcher in question determined the sensitivity and specificity of 2 different modalities in the same patients. Is it possible to compare these statistically in order to conclude that one modality is better than the other? If so, can this be done with simple McNemar tests, or do we need to do something else?*
 
 Yes, if you select everyone who is positive according to the gold standard, you can perform a McNemar test to see whether one of the two modalities gives more 'true positives'. Likewise, you can select everyone who is negative according to the gold standard and then use a McNemar test to see whether one of the two modalities gives more 'true negatives'.
 

@@ -105,7 +105,7 @@ type II error (β)
 
 ## What information do I need for a power analysis?
 
-A sample size calculation is based on (reasoned) assumptions. You need information on the following topics ([more explanation per topic](Poweranalyse-EN#waar-vind-ik-de-benodigde-informatie-voor-een-power-analyse)):
+A sample size calculation is based on (reasoned) assumptions. You need information on the following topics ([more explanation per topic](Poweranalyse-EN#where-do-i-find-the-information-needed-for-a-power-analysis)):
 
 - The desired power of the study (1-β). The choice of power level determines how confident you can be that a type II error is avoided.<br />
 - The desired significance level (α). This α level shows which probability you accept of making a type I error. <br />
@@ -221,11 +221,11 @@ For the sample size calculation of a cluster-randomized trial you need the follo
 
 ### How can I perform a sample size calculation for a hierarchical design?
 
-For the sample size calculation in a hierarchical design, the [simple adjustment methods used for a clustered design](Poweranalyse-EN#hoe-wordt-een-groepsgrootte-berekening-aangepast-bij-een-clustered-trial) can often be used. There are also more advanced approaches in which you can incorporate more expected relationships into the calculation. Please contact a statistician for this.
+For the sample size calculation in a hierarchical design, the [simple adjustment methods used for a clustered design](Poweranalyse-EN#how-is-a-group-size-calculation-adjusted-for-a-clustered-trial) can often be used. There are also more advanced approaches in which you can incorporate more expected relationships into the calculation. Please contact a statistician for this.
 
 ### Can I do a power analysis for a diagnostic study?
 
-In a diagnostic study, the [sensitivity and specificity](Diagnostisch-onderzoek-EN#wat-wordt-bedoeld-met-sensitiviteit-en-specificiteit) of a diagnostic instrument is often analyzed. A power calculation tells you how many positive and negative people you need to be able to test sensitivity and specificity with a certain power. Depending on how often both types occur in the population, you will need a certain sample size. As you can imagine, the number of the rarest type is decisive for the sample size. Sample size for sensitivity and specificity is calculated separately.
+In a diagnostic study, the [sensitivity and specificity](Diagnostisch-onderzoek-EN#what-is-meant-by-sensitivity-and-specificity) of a diagnostic instrument is often analyzed. A power calculation tells you how many positive and negative people you need to be able to test sensitivity and specificity with a certain power. Depending on how often both types occur in the population, you will need a certain sample size. As you can imagine, the number of the rarest type is decisive for the sample size. Sample size for sensitivity and specificity is calculated separately.
 In [nQuery](Statistische-software-EN#nquery-advisor) you can, for example, do the following for a power analysis on sensitivity. Calculate the sample size for 1 proportion (choose: Proportions – one Group – Confidence Interval). The 'expected proportion' can be interpreted as the intended sensitivity, while the 'distance from proportion to limit' indicates the desired width (in one direction) of the confidence interval around the sensitivity. The sample size calculated this way relates to the number of patients who score positive on the gold standard. Suppose you expect a 'prevalence' of 0.33 in your study population, then you must multiply your calculated sample size by (1/0.33=3) to get the total number of people needed. Examples of these kinds of calculations have been published [<a href="#ref-lameris2007">16</a>], and nomograms have also been published for this [<a href="#ref-carley2005">17</a>].
 
 ### What information do I need for a power analysis if I use a non-parametric test?
@@ -337,7 +337,7 @@ If you are working with other proportions, it may be necessary to use the option
 <li><a id="ref-goodman1994"></a>Goodman SN, Berlin JA. The Use of Predicted Confidence Intervals When Planning Experiments and the Misuse of Power When Interpreting the Results. Annals Internal Medicine. 1994 121(3): 200-206. <a href="https://doi.org/10.7326/0003-4819-121-3-199408010-00008">DOI</a></li>
 <li><a id="ref-lenth2001"></a>Lenth RV. Some Practical Guidelines for Effective Sample Size Determination. The American Statistician. 2001 55(3): 187-193. <a href="https://www.jstor.org/stable/2685797">DOI</a></li>
 <li><a id="ref-Gelman2019a"></a>Gelman A. Don't Calculate Post-hoc Power Using Observed Estimate of Effect Size. Annals of Surgery. 2019 269(1):e9–e10. <a href="https://doi.org/10.1097/SLA.0000000000002908">DOI</a></li>
-<li><a id="ref-Gelman2019b"></a>Gelman A. Post-hoc Power Using Observed Estimate of Effect Size is too Noisy to be Useful. 2019 270(2):e64. <a href="https://doi.org.10.1097/SLA.0000000000003089">DOI</a></li>
+<li><a id="ref-Gelman2019b"></a>Gelman A. Post-hoc Power Using Observed Estimate of Effect Size is too Noisy to be Useful. 2019 270(2):e64. <a href="https://doi.org/10.1097/SLA.0000000000003089">DOI</a></li>
 <li><a id="ref-zou2012"></a>Zou GY. Sample size formulas for estimating intraclass correlation coefficients with precision and assurance. Stat Med. 2012 31(29):3972-81. <a href="http://dx.doi.org/10.1002/sim.5466">DOI</a></li>
 <li><a id="ref-kerry1998"></a>Kerry SM, Bland JM, Statistics notes: sample size in cluster randomization. BMJ 1998 volume 316(5):549. <a href="https://doi.org/10.1136/bmj.316.7130.549">DOI</a></li>
 <li><a id="ref-mccarthy2007"></a>McCarthy WF. Assessment of Sample Size and Power for the Analysis of Clustered Matched-Pair Data. COBRA Preprint Series. Working Paper 28. July 2007. <a href="http://biostats.bepress.com/cobra/art28">DOI</a>.</li>

@@ -19,7 +19,7 @@ De Friedman toets is een niet-parametrische toets voor het vergelijken van een (
 
 Als je wilt toetsen of de waardes van een meer dan twee maal gemeten, gepaarde, (semi-)continue variabele verschillen, kun je de Friedman toets gebruiken. Bijvoorbeeld als je wilt testen of de resultaten van 4 herhaalde metingen van een patiënt van elkaar verschillen. 
 
-Het is een eenvoudige toets voor het analyseren van [herhaalde metingen](Herhaalde-metingen), en vormt daarmee een goed alternatief voor bijvoorbeeld een [repeated measurements ANOVA](Herhaalde-metingen#repeated-measurements-anova) of [linear mixed model](Herhaalde-metingen#linear-mixed-model) analyse.  
+Het is een eenvoudige toets voor het analyseren van [herhaalde metingen](Herhaalde-metingen), en vormt daarmee een goed alternatief voor bijvoorbeeld een [repeated measurements ANOVA](Repeated-measures-ANOVA) of [linear mixed model](Mixed-effects-modellen) analyse.  
 
 Voorbeeld van het gebruik van de Friedman-toets:
 

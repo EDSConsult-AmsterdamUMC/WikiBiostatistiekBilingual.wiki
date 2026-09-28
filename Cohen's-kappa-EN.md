@@ -19,7 +19,7 @@ Deze pagina lezen in het [Nederlands](Cohen's-kappa).
   - [How can I specify the weights myself for a weighted kappa?](#how-can-i-specify-the-weights-myself-for-a-weighted-kappa)
 - [Referenties](#referenties)
 
-Kappa (also known as Cohen's kappa) is a measure of [intra- and inter-observer agreement](Diagnostisch-onderzoek-EN#hoe-analyseer-ik-de-betrouwbaarheid-van-mijn-meetmethode). The kappa coefficient is a chance-corrected measure of agreement between ratings. A kappa of 0 means that the agreement between ratings is entirely due to chance, while a kappa of 1 is complete agreement.
+Kappa (also known as Cohen's kappa) is a measure of [intra- and inter-observer agreement](Diagnostisch-onderzoek-EN#how-do-i-analyze-the-reliability-of-my-measurement-method). The kappa coefficient is a chance-corrected measure of agreement between ratings. A kappa of 0 means that the agreement between ratings is entirely due to chance, while a kappa of 1 is complete agreement.
 
 ## How is kappa calculated?
 
@@ -127,7 +127,7 @@ See also the [references](Cohen's-kappa-EN#referenties) to Feinstein, Cicchetti 
 
 *Cohen's Kappa takes on a value of 0.82. However, it is only in 3 of 332 patients that there is discrepancy between rater 1 and rater 2. Can you explain how it can be that with less than 1% of the 'population' having no agreement, this results in a relatively low kappa value? If you compare this, for example, with the agreement for another outcome parameter, where there is discrepancy in 6 of 129 patients (4.6%) and this leads to a Cohen's kappa (nominal values) of 0.91, I don't quite understand the discrepancy. Is this due to the correction for the percentage chance-corrected agreement?* 
 
-This can indeed be due to the correction for chance agreement. Because in the analysis of 332 patients the same category occurred very often (for both raters), the probability of having agreement based on chance alone is also very high. It is difficult to add much on top of that. See also the question [above](Cohen's-kappa-EN#mijn-kappa-komt-veel-lager-uit-dan-ik-verwacht-waar-kan-dit-door-komen-1). In the 2nd analysis there is overall more variation in the categories that occur, so it is less likely, based on chance, to find that much agreement.
+This can indeed be due to the correction for chance agreement. Because in the analysis of 332 patients the same category occurred very often (for both raters), the probability of having agreement based on chance alone is also very high. It is difficult to add much on top of that. See also the question [above](Cohen's-kappa-EN#my-kappa-comes-out-much-lower-than-i-expected-what-could-be-causing-this-1). In the 2nd analysis there is overall more variation in the categories that occur, so it is less likely, based on chance, to find that much agreement.
 
 See also the [references](Cohen's-kappa-EN#referenties) to Feinstein, Cicchetti and Lantz at the bottom of this page.
 

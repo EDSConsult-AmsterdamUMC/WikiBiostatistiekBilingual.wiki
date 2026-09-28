@@ -118,7 +118,7 @@ Dan zal de vergelijking van de AUCs rekening moeten houden met de gepaardheid. D
 - T.G. Tape. Interpretating diagnostic tests. Internettekst, laatste raadpleging: 24.11.2010. 
 - K.E. Thornton & D.P. Carmody. Traumatic Brain Injury Rehabilitation. Efficacy Review of Computers, Strategies, QEEG Guided Neurofeedback and Medications, Technical Report #1 of the Brain Foundation. Internettekst, laatste raadpleging: 24.11.2010.
 - M. Davidson. The interpretation of diagnostic tests: a primer for physiotherapists.  Australian Journal for Physiotherapists, 2002, 48:227-233.
-- [Hanley JA, McNeil BJ. A Method of Comparing the Areas under Receiver Operating Characteristic Curves Derived from the Same Cases. Radiology 1983.](http://www.medicine.mcgill.ca/epidemiology/hanley/software/Hanley_McNeil_Radiology_83.pdf) A simple though somewhat rough way to test the difference between two AUCs derived from the same cases.
+- [Hanley JA, McNeil BJ. A Method of Comparing the Areas under Receiver Operating Characteristic Curves Derived from the Same Cases. Radiology 1983.](https://jhanley.biostat.mcgill.ca/Reprints/Method_of_Comparing_1983.pdf) A simple though somewhat rough way to test the difference between two AUCs derived from the same cases.
 
 ---
 

@@ -66,7 +66,7 @@ My questions are: 1. Does the n of both groups need to be equal for the test? SP
 
 * I have a question about a discrepancy in results between GraphPad Prism on the one hand and SPSS Statistics on the other. For the analysis of the data from my pilot study, I used both of these programs. For instance, I compared the outcome of my primary outcome variable between the groups "Low risk" and "High risk". The result of the Mann Whitney according to GraphPad is a p-value of 0.0252; SPSS comes up with a p-value of 0.021. Although this difference is small, I keep getting 2 (slightly) different results for other variables as well. I wondered if you could help me figure out where that difference comes from and which of the 2 values I should use.*
 
-I usually recommend trusting the results of [SPSS](Statistische-software-EN#spss) more than those of GraphPad. See for example this [notice](http://www.graphpad.com/faq/viewfaq.cfm?faq=416) about earlier errors in the Mann Whitney implementation of [GraphPad](Statistische-software-EN#graphpad). In this case, however, it turns out, after replicating the analysis in [R](Statistische-software-EN#r), that GraphPad uses a continuity correction when calculating the p-value, while SPSS gives a somewhat cruder p-value without correction. Neither is right or wrong, but given your relatively small numbers, I would use the GraphPad outcome with continuity correction. This applies to the case where there are ties (equal values) and GraphPad reports the 'asymptotic' – rather than exact – p-value.
+I usually recommend trusting the results of [SPSS](Statistische-software-EN#spss) more than those of GraphPad. See for example this [notice](http://www.graphpad.com/faq/viewfaq.cfm?faq=416) about earlier errors in the Mann Whitney implementation of GraphPad. In this case, however, it turns out, after replicating the analysis in [R](Statistische-software-EN#r), that GraphPad uses a continuity correction when calculating the p-value, while SPSS gives a somewhat cruder p-value without correction. Neither is right or wrong, but given your relatively small numbers, I would use the GraphPad outcome with continuity correction. This applies to the case where there are ties (equal values) and GraphPad reports the 'asymptotic' – rather than exact – p-value.
 
 ## What does the "missing analysis" line that appears in the SPSS syntax mean?
 
@@ -89,7 +89,7 @@ You will find the test in SPSS under Analyze->Non-parametric Tests-> (Legacy Dia
 
 ## References
 
-- [Nadim Nachar. The Mann‐Whitney U, A Test for Assessing Whether Two Independent Samples Come from the Same Distribution. Tutorials in Quantitative Methods for Psychology 2008; vol. 4(1), p. 13‐20.](http://www.tqmp.org/Content/vol04-1/p013/p013.pdf)
+- [Nadim Nachar. The Mann‐Whitney U, A Test for Assessing Whether Two Independent Samples Come from the Same Distribution. Tutorials in Quantitative Methods for Psychology 2008; vol. 4(1), p. 13‐20.](https://www.tqmp.org/RegularArticles/vol04-1/p013/p013.pdf)
 
 ---
 

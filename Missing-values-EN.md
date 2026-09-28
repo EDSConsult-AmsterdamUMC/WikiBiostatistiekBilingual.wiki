@@ -28,7 +28,7 @@ In general, three types of missing values are distinguished:
 
 *I want to use a general linear model (GLM) on a database. I have understood that if you have missing values, you cannot perform this analysis and therefore need to impute the data. Is this correct?* 
 
-You can indeed run a GLM when you have missing values, but it will then only include the patients who have no missing values. It is therefore important to know for what percentage of your patients the data are incomplete. If this is a very small proportion, and the patients with missing values are expected to be fully comparable to patients without missing values (MCAR), you can simply apply a GLM. If not, you could perhaps impute the data or switch to another model that can better handle missing values (for example a [mixed model in the case of repeated measures](Herhaalde-metingen-EN#linear-mixed-model)).
+You can indeed run a GLM when you have missing values, but it will then only include the patients who have no missing values. It is therefore important to know for what percentage of your patients the data are incomplete. If this is a very small proportion, and the patients with missing values are expected to be fully comparable to patients without missing values (MCAR), you can simply apply a GLM. If not, you could perhaps impute the data or switch to another model that can better handle missing values (for example a [mixed model in the case of repeated measures](Mixed-effects-modellen-EN)).
 
 ## How do a mixed model and a GEE analysis account for missing values?
 
@@ -38,13 +38,13 @@ With an assumed missing-at-random mechanism, you are saying that there are -obse
 
 ## For what percentage of my patients does the data need to be complete to justify imputation?
 
-Unfortunately there is no single percentage that can be given that still makes imputation valid. See the [list of additional resources](Missing-values-EN#aanvullende-bronnen) at the bottom of this page for information on the (im)possibilities of (multiple) imputation.
+Unfortunately there is no single percentage that can be given that still makes imputation valid. See the [list of additional resources](Missing-values-EN#additional-resources) at the bottom of this page for information on the (im)possibilities of (multiple) imputation.
 
 ## Which program is best to use for imputing my missing data?
 
 In [SPSS](Statistische-software-EN#spss) there is the option of using *multiple imputation* methods (go to Analyze -> Multiple Imputation). The 'SPSS Missing Values add-on' also offers multiple imputation when using earlier versions. The difference between simple and multiple imputation is, in short: with "simple" imputation you impute the data once, in one way, and use the resulting dataset in your analysis. With multiple imputation methods, you impute multiple times and account for the uncertainty in the imputed values.
 
-Furthermore, packages such as [Stata](Statistische-software-EN#stata), [S-Plus](Statistische-software-EN#s-plus), [SAS](Statistische-software-EN#sas) and [R](Statistische-software-EN#r) (for example **mice** or **Hmisc**) all have routines for multiple imputation.
+Furthermore, packages such as [Stata](Statistische-software-EN#stata), S-Plus, [SAS](Statistische-software-EN#sas) and [R](Statistische-software-EN#r) (for example **mice** or **Hmisc**) all have routines for multiple imputation.
 
 ## Referenties
 
@@ -56,7 +56,7 @@ Furthermore, packages such as [Stata](Statistische-software-EN#stata), [S-Plus](
 
 - [National Research Council. The Prevention and Treatment of Missing Data in Clinical Trials. The National Academies Press, 2010.](http://www.nap.edu/catalog/12955/the-prevention-and-treatment-of-missing-data-in-clinical-trials) 
 
-- [The European Medicines Agency’s (EMA’s) guideline on missing data in confirmatory clinical trials](http://www.ema.europa.eu/docs/en_GB/document_library/Scientific_guideline/2010/09/WC500096793.pdf) came into force on 1 January 2011.
+- [The European Medicines Agency’s (EMA’s) guideline on missing data in confirmatory clinical trials](https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-missing-data-confirmatory-clinical-trials_en.pdf) came into force on 1 January 2011.
 
 - [Treatment of missing data, website by David C. Howell](https://www.uvm.edu/~statdhtx/StatPages/Missing_Data/Missing.html)
 

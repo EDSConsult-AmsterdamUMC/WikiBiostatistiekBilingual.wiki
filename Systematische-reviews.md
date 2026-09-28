@@ -99,7 +99,7 @@ Tot slot is het belangrijk om in de rapportage of publicatie duidelijk en met de
 - Cochrane Reviews en de protocollen hiervan worden in [The Cochrane Library](https://www.cochranelibrary.com/) gepubliceerd.
 - Onderzoekers kunnen een protocol aanmelden bij [PROSPERO](https://www.crd.york.ac.uk/prospero/) international prospective register of systematic reviews om het openbaar te archiveren.
 - The [Newcastle-Ottawa Scale](http://www.ohri.ca/programs/clinical_epidemiology/oxford.asp) (NOS) for assessing the quality of nonrandomised studies in meta-analyses.
-- [Cochrane Methods Prognosis Review Group Tools](https://methods.cochrane.org/prognosis/our-publications).
+- [Cochrane Methods Prognosis Review Group Tools](https://methods.cochrane.org/prognosis/tools).
 - [Cochrane Qualitative and Implementation Methods Group](https://methods.cochrane.org/qi/welcome) 
 - [The Equator Network](https://www.equator-network.org/) heeft een bibliotheek van richtlijnen over welke informatie in een wetenschappelijke artikel hoort te zijn.
 - [The GRADE working group](http://www.gradeworkinggroup.org/).

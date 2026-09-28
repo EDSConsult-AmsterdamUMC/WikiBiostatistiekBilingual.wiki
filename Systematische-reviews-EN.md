@@ -101,7 +101,7 @@ Finally, it is important to clearly state in the report or publication, with the
 - Cochrane Reviews and their protocols are published in [The Cochrane Library](https://www.cochranelibrary.com/).
 - Researchers can register a protocol with [PROSPERO](https://www.crd.york.ac.uk/prospero/), the international prospective register of systematic reviews, in order to archive it publicly.
 - The [Newcastle-Ottawa Scale](http://www.ohri.ca/programs/clinical_epidemiology/oxford.asp) (NOS) for assessing the quality of nonrandomised studies in meta-analyses.
-- [Cochrane Methods Prognosis Review Group Tools](https://methods.cochrane.org/prognosis/our-publications).
+- [Cochrane Methods Prognosis Review Group Tools](https://methods.cochrane.org/prognosis/tools).
 - [Cochrane Qualitative and Implementation Methods Group](https://methods.cochrane.org/qi/welcome)
 - [The Equator Network](https://www.equator-network.org/) has a library of guidelines about what information should be included in a scientific article.
 - [The GRADE working group](http://www.gradeworkinggroup.org/).

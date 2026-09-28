@@ -5,7 +5,6 @@ Read this page in [English](Meeschrijven-EN).
 
 ## Inhoud
 
-- [Uitproberen?](#uitproberen)
 - [Lay-out codes](#lay-out-codes)
   - [Level 2](#level-2)
     - [Level 3](#level-3)
@@ -17,10 +16,6 @@ Deze [wiki biostatistiek](About) is gebaseerd op [Mediawiki](http://www.mediawik
 Iedereen is welkom om deze website te verbeteren. Hiervoor is wel een gebruikersaccount nodig. Heeft u opmerkingen over of wilt u meeschrijven aan de wiki biostatistiek? Mail dan naar edsconsult@amsterdamumc.nl. 
 
 Bent u ingelogd onder een account, klik dan op **'bewerken**' om te kunnen schrijven. U belandt in een bewerkingsscherm van de pagina waar u zich dan bevindt. Lees deze [handleiding](http://nl.wikipedia.org/wiki/Help:Uitleg) en onderstaande codes om te leren hoe u de leesbaarheid van uw aanpassingen kan vergroten. Alle aanpassingen zijn direct voor iedereen zichtbaar nadat u op 'pagina opslaan' heeft geklikt. Aanpassingen worden gemodereerd door een statisticus. Lees over het [auteurschap](Auteurschap) op onze site.
-
-## Uitproberen?
-
-De ['zandbak'](Zandbak) is een speciale pagina om het bewerken van pagina's een keer uit te proberen.
 
 ## Lay-out codes
 

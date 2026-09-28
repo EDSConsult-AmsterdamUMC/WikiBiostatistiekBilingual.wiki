@@ -18,7 +18,7 @@ The One-way ANOVA (short for One-way ANalysis Of VAriance) is a parametric testi
 
 ## When do I use the One-way ANOVA?
 
-If you want to test whether the means of 2 or more groups are equal to each other, you can use the unpaired One-way ANOVA. As a rule, the One-way ANOVA is only used when comparing at least 3 groups. For comparing two groups, the One-way ANOVA is equivalent to performing an [unpaired t-test](T-toets-EN#ongepaarde-t-toets).
+If you want to test whether the means of 2 or more groups are equal to each other, you can use the unpaired One-way ANOVA. As a rule, the One-way ANOVA is only used when comparing at least 3 groups. For comparing two groups, the One-way ANOVA is equivalent to performing an [unpaired t-test](T-toets-EN#unpaired-t-test).
 
 The One-way ANOVA assumes that the groups come from a multivariate normal distribution (within each group, the variable is normally distributed). It then tests whether the means of these distributions are equal or not. The One-way ANOVA also assumes that the groups come from a distribution with the same variance (spread). With, for example, Levene's Test for equality of variance, you can test whether the variance in the groups can be assumed to be equal. If these conditions are not met, a non-parametric [Kruskal Wallis](Kruskal-Wallis-EN) analysis can be considered.
 
@@ -63,7 +63,6 @@ You can find the One-way ANOVA in SPSS under Analyze->Compare Means.
 
 ## References
 
-- [A short guide to running ANOVA:s in SPSS](http://www.teorekol.lu.se/statistics_for_biologists/SPSS_ANOVA_guide.pdf) By Jörgen Ripa - explains how one-way ANOVAs, as well as more advanced ANOVAs, can be specified in SPSS. Very useful for better understanding ANOVA SPSS syntax.
 
 ---
 

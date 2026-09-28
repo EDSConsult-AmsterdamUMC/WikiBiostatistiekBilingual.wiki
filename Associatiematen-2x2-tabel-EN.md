@@ -74,7 +74,7 @@ The OR is calculated as:
 
 So you divide the ratio of probabilities. The ratios a/b and c/d are called 'odds'. In this example, a/b is the ratio between the probability of having and not having a cardiovascular condition among smokers, and c/d is the ratio between the probability of having and not having a cardiovascular condition among non-smokers. The OR is thus a measure of the risk ratio for disease in the presence or absence of the determinant. OR < 1 means, in this example, a protective effect of the determinant on the outcome, and OR > 1 a harmful effect. In other words: the odds of having a cardiovascular condition for smokers are 3.9 times as high as the odds of having this condition for non-smokers. This association also turns out to be significant: p < 0.001 ([Chi-kwadraat toets](Chi-kwadraat-toets-EN)).
 
-Because the interpretation of an odds is rather difficult, the OR is often treated as if it were an [RR](Associatiematen-2x2-tabel-EN#relatief-risico), but they are not the same. The OR is in fact always an overestimate of the RR. This overestimation becomes larger as the prevalence of the outcome variable increases.
+Because the interpretation of an odds is rather difficult, the OR is often treated as if it were an [RR](Associatiematen-2x2-tabel-EN#relative-risk), but they are not the same. The OR is in fact always an overestimate of the RR. This overestimation becomes larger as the prevalence of the outcome variable increases.
 
 The odds ratio is widely used in [logistische regressie](Logistische-regressie-EN).
 
@@ -132,7 +132,7 @@ The OR can also be used to judge whether a test meets a mathematical requirement
 
 To get the odds ratio "the other way round", you need to change the reference category of the variable. For example: if men vs women, with women as your reference (0), gives an OR <1, then women vs men, with men as your reference (0), gives an OR>1. The resulting OR equals the reciprocal (or inverse) of the OR (1/OR).
 
-NB: It makes no sense to calculate the inverse odds ratio for the [diagnostic OR](Associatiematen-2x2-tabel-EN#hoe-werkt-de-diagnostische-odds-ratio). The diagnostic OR is always greater than 1. This follows from the definition of the concept 'positive test result'. A positive test result is a test result that occurs relatively more often in people who have the target disease than in people who do not. For the diagnostic odds ratio, a/(a+c) must therefore always be greater than c/(c+d).
+NB: It makes no sense to calculate the inverse odds ratio for the [diagnostic OR](Associatiematen-2x2-tabel-EN#how-does-the-diagnostic-odds-ratio-work). The diagnostic OR is always greater than 1. This follows from the definition of the concept 'positive test result'. A positive test result is a test result that occurs relatively more often in people who have the target disease than in people who do not. For the diagnostic odds ratio, a/(a+c) must therefore always be greater than c/(c+d).
 
 ## Can I interpret an OR as an RR?
 

@@ -20,7 +20,7 @@ Deze pagina lezen in het [Nederlands](T-toets).
   - [When do I use the one sample t-test?](#when-do-i-use-the-one-sample-t-test)
 - [Where do I find the t-test in SPSS?](#where-do-i-find-the-t-test-in-spss)
 
-The t-test is a parametric test for testing hypotheses about the means of (semi-)continuous data. The most commonly used t-test is the [unpaired t-test](T-toets-EN#ongepaarde-t-toets). This test compares the means of 2 independent groups. For [paired](KEUZE-TOETS-EN#do-i-have-paired-or-unpaired-data) groups there is the [paired t-test](T-toets-EN#gepaarde-t-toets), and for hypotheses about the mean in 1 group there is the [one sample t-test](T-toets-EN#one-sample-t-toets).
+The t-test is a parametric test for testing hypotheses about the means of (semi-)continuous data. The most commonly used t-test is the [unpaired t-test](T-toets-EN#unpaired-t-test). This test compares the means of 2 independent groups. For [paired](KEUZE-TOETS-EN#do-i-have-paired-or-unpaired-data) groups there is the [paired t-test](T-toets-EN#paired-t-test), and for hypotheses about the mean in 1 group there is the [one sample t-test](T-toets-EN#one-sample-t-test).
 
 # Unpaired t-test
 

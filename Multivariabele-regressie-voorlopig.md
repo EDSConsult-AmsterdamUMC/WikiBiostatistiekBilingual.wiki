@@ -58,7 +58,7 @@ Het tweede doel is voorspellen; ook wel predictie of prognostisch onderzoek geno
 
 Meestal is een dergelijke uitkomst in de toekomst gelegen, maar soms, zoals vaak het geval is bij [diagnostisch onderzoek](Diagnostisch-onderzoek), is deze uitkomst op (ongeveer) hetzelfde moment gemeten. Dit gebeurt bijvoorbeeld wanneer de uitkomst te invasief, duur of onpraktisch is om op grote schaal te meten [<a href="#ref-Hamaker2020">5</a>].  
 
-Multivariabele regressie is een nuttig en veelgebruikt gereedschap in dergelijk onderzoek. Bij deze vorm van onderzoek worden predictoren gekozen op basis van expertise, maar kan het nuttig zijn om statistische technieken te gebruiken voor het selecteren van predictoren of concurrerende modellen. Daarover [hieronder](Multivariabele-regressie-voorlopig#overfitting) meer.  
+Multivariabele regressie is een nuttig en veelgebruikt gereedschap in dergelijk onderzoek. Bij deze vorm van onderzoek worden predictoren gekozen op basis van expertise, maar kan het nuttig zijn om statistische technieken te gebruiken voor het selecteren van predictoren of concurrerende modellen. Daarover [hieronder](#wat-is-overfitting-en-waarom-is-dat-een-probleem) meer.  
 
 Anders dan vaak gedacht, hoeft een statistisch model niet veel te lijken op ‘de echte wereld' [<a href="#ref-Shmueli2010">1</a>] om nauwkeurige voorspellingen op te leveren. Bovendien: de individuele parameters van het model hebben geen betekenisvolle interpretatie (zie ook: [Table 2 fallacy](Multivariabele-regressie-voorlopig#table-2-fallacy)), deze zijn bij voorspellend onderzoek ondergeschikt aan de mate waarin het uiteindelijke model in staat is om nauwkeurige voorspellingen in (nieuwe) cases te generen.  
 
@@ -175,7 +175,7 @@ Je onderzoeksvraag verdient mogelijk nog wat aanscherping. Zie [deze paragraaf](
 - Het gebruik van de term voorspellers, lijkt te duiden op het zo goed mogelijk willen 'voorspellen' van fysiek functioneren na totale heupprothese. 
 - De term 'correctie', en het interpreteren van de p-waarden, duidt echter op een 'verklarende' onderzoeksvraag. Het antwoord hieronder leunt dan ook op deze laatste interpretatie van je onderzoeksdoel. 
 
-Een waarschijnlijke verklaring van jouw uitkomsten is dat de correlatie tussen leeftijd en HOOS score op baseline de schijnbare significantie in model 3 veroorzaakt. In het algemeen is het aan te raden de baseline score als covariaat mee te geven in het model, zie ook de [EMA Guideline on adjustment for baseline covariates](https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-adjustment-baseline-covariates-clinical-trials), paragraaf 4.2.6, daar staat ook de te verwachten overeenstemming van model 1 en 2 genoemd.
+Een waarschijnlijke verklaring van jouw uitkomsten is dat de correlatie tussen leeftijd en HOOS score op baseline de schijnbare significantie in model 3 veroorzaakt. In het algemeen is het aan te raden de baseline score als covariaat mee te geven in het model, zie ook de [EMA Guideline on adjustment for baseline covariates](https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-adjustment-baseline-covariates-clinical-trials_en.pdf), paragraaf 4.2.6, daar staat ook de te verwachten overeenstemming van model 1 en 2 genoemd.
 
 # Referenties
 
@@ -203,7 +203,7 @@ Een waarschijnlijke verklaring van jouw uitkomsten is dat de correlatie tussen l
 
 ## Aanvullende bronnen
 
-- [Guideline on adjustment for baseline covariates in clinical trials](https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-adjustment-baseline-covariates-clinical-trials)
+- [Guideline on adjustment for baseline covariates in clinical trials](https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-adjustment-baseline-covariates-clinical-trials_en.pdf)
 - [Guideline on the investigation of subgroups in confirmatory clinical trials](https://www.ema.europa.eu/en/investigation-subgroups-confirmatory-clinical-trials-scientific-guideline)
 - [Everything You Always Wanted to Know About Evaluating Prediction Models (But Were Too Afraid to Ask)](http://www.ncbi.nlm.nih.gov/pubmed/21030068) Andrew J. Vickers and Angel M. Cronin, Urology Volume 76, Issue 6, December 2010, Pages 1298-1301. 
 

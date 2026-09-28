@@ -39,7 +39,7 @@ Especially in a large dataset (like yours), it is quite possible for a small, an
 
 ## Additional sources
 
-- You may also find our pages on [sample size analysis](Poweranalyse-EN) or [meta-analysis](Meta-analyse-EN#hoe-kan-ik-een-meta-analyse-op-kwaliteit-van-leven-uitvoeren) useful.
+- You may also find our pages on [sample size analysis](Poweranalyse-EN) or [meta-analysis](Meta-analyse-EN#how-can-i-carry-out-a-meta-analysis-on-quality-of-life) useful.
 
 ---
 

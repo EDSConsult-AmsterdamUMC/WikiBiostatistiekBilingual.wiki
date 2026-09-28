@@ -53,7 +53,7 @@ verdeeld</th>
   <td style="" width="100"><a href="T-toets#one-sample-t-toets">1 sample t-toets</a></td>
   <td style="" width="100"><a href="T-toets#gepaarde-t-toets">gepaarde t-toets</a></td>
   <td style="" width="100"><a href="T-toets#ongepaarde-t-toets">ongepaarde t-toets</a></td>
-  <td style="" width="100"><a href="Herhaalde-metingen#linear-mixed-models">linear mixed models</a></td>
+  <td style="" width="100"><a href="Mixed-effects-modellen">linear mixed models</a></td>
   <td style="" width="100"><a href="One-way-ANOVA">One-way ANOVA</a></td>
 </tr>
 <tr>
@@ -109,7 +109,7 @@ ordinaal</th>
   <th style="background:#efefef;" rowspan="2" width="50">numeriek (continu)</th>
   <th height="100" width="50">normaal
 verdeeld</th>
-  <td><a href="Correlatie#pearsons-rho">Pearson's rho</a>/<a href="Lineaire-regressie">enkelvoudige lineaire regressie</a></td>
+  <td><a href="Correlatie#pearsons-r">Pearson's rho</a>/<a href="Lineaire-regressie">enkelvoudige lineaire regressie</a></td>
   <td><a href="Lineaire-regressie">meervoudige lineaire regressie</a></td>
   <td colspan="2" rowspan="2"><a href="Herhaalde-metingen">herhaalde metingen</a></td>
 </tr>

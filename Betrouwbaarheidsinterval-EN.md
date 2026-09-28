@@ -38,7 +38,7 @@ You can calculate a 95% confidence interval around an '[effect measure](Effect-m
 
 ## How do I calculate the confidence interval around a relative risk belonging to a paired (McNemar) comparison?
 
-*We compared our matched dichotomous outcome measure with paired tests ([McNemar test](McNemar-toets-EN)), which yield some very nice p-values. However, to lend more weight to these findings, we would also like to present a [relative risk](Associatiematen-2x2-tabel-EN#relatief-risico) with confidence interval alongside this. However, if you calculate these relative risks in the 'usual' way, the conclusion about significance based on the confidence interval does not always match the p-value from the McNemar test. For instance, the confidence interval may contain 1, yet the P may be <0.05, or vice versa. This difference can probably be explained by the fact that this relative risk with confidence interval does not take into account the fact that this is paired data. My question is therefore whether there is a way to calculate the relative risk with confidence interval for paired data, in such a way that we can present both this confidence interval and the p-value from the McNemar test together in a table.*
+*We compared our matched dichotomous outcome measure with paired tests ([McNemar test](McNemar-toets-EN)), which yield some very nice p-values. However, to lend more weight to these findings, we would also like to present a [relative risk](Associatiematen-2x2-tabel-EN#relative-risk) with confidence interval alongside this. However, if you calculate these relative risks in the 'usual' way, the conclusion about significance based on the confidence interval does not always match the p-value from the McNemar test. For instance, the confidence interval may contain 1, yet the P may be <0.05, or vice versa. This difference can probably be explained by the fact that this relative risk with confidence interval does not take into account the fact that this is paired data. My question is therefore whether there is a way to calculate the relative risk with confidence interval for paired data, in such a way that we can present both this confidence interval and the p-value from the McNemar test together in a table.*
 
 After a brief search I came across the following [method by Bonett and Price](http://www.ncbi.nlm.nih.gov/pubmed/16345058).
 On this [website](https://www.researchgate.net/publication/305073462_Excel_spreadsheet_to_calculate_Bonett-Price_confidence_interval_for_a_ratio_of_paired_proportions_or_of_sizes_of_overlapping_groups) an implementation of this is offered in the form of an Excel calculator. Note that the calculator assumes the following data structure:
@@ -85,9 +85,9 @@ Do pay attention to exactly which difference you are estimating. This Hodges-Leh
 
 ## Possibly also of interest on this wiki
 
-[How do I determine a confidence interval for a proportion?](Proporties-EN#hoe-bepaal-ik-een-betrouwbaarheidsinterval-voor-een-proportie-in-spss)
+[How do I determine a confidence interval for a proportion?](Proporties-EN#how-do-i-determine-a-confidence-interval-for-a-proportion-in-spss)
 
-[How do I calculate the confidence interval of an odds ratio?](Associatiematen-2x2-tabel-EN#hoe-kan-ik-in-spss-het-betrouwbaarheidsinterval-van-een-odds-ratio-krijgen-als-ik-enkel-een-kruistabel-heb)
+[How do I calculate the confidence interval of an odds ratio?](Associatiematen-2x2-tabel-EN#how-can-i-obtain-the-confidence-interval-of-an-odds-ratio-in-spss-if-i-only-have-a-cross-tabulation)
 
 ## References
 

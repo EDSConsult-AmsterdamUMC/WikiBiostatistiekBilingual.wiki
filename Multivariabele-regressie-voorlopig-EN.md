@@ -38,11 +38,11 @@ Deze pagina lezen in het [Nederlands](Multivariabele-regressie-voorlopig).
 
 # What is multivariable regression?
 
-Multivariable regression is a form of regression in which several variables are simultaneously related to an outcome measure. These variables are also referred to as covariates, predictors, independent variables, or factors. Most multivariable regression models in the clinical literature belong to the family of [generalized linear models](https://en.wikipedia.org/wiki/Generalized_linear_model). Besides [linear regression](Lineaire-regressie-EN), this also includes [logistic](Logistische-regressie-EN) and [multinomial logistic regression](Multinomiale-logistische-regressie-EN). In addition, [Cox regression](Survival-analyse-EN#cox-regressie) is a widely used form of multivariable regression. This page focuses on the general principles of regression with multiple covariates and assumes a dataset with [independent observations](Herhaalde-metingen-EN).
+Multivariable regression is a form of regression in which several variables are simultaneously related to an outcome measure. These variables are also referred to as covariates, predictors, independent variables, or factors. Most multivariable regression models in the clinical literature belong to the family of [generalized linear models](https://en.wikipedia.org/wiki/Generalized_linear_model). Besides [linear regression](Lineaire-regressie-EN), this also includes [logistic](Logistische-regressie-EN) and [multinomial logistic regression](Multinomiale-logistische-regressie-EN). In addition, [Cox regression](Survival-analyse-EN#cox-regression) is a widely used form of multivariable regression. This page focuses on the general principles of regression with multiple covariates and assumes a dataset with [independent observations](Herhaalde-metingen-EN).
 
 # What can multivariable regression be used for?
 
-A statistical analysis can broadly serve three purposes [<a href="#ref-Shmueli2010">1</a>,<a href="#ref-Hernan2019">2</a>,<a href="#ref-Carlin2024">3</a>]: [description](Multivariabele-regressie-voorlopig-EN#beschrijven), [prediction](Multivariabele-regressie-voorlopig-EN#voorspellen) or [explanation](Multivariabele-regressie-voorlopig-EN#verklaren). Each purpose requires a different use of multivariable regression. Below, common applications and pitfalls of multivariable regression are discussed for each purpose.
+A statistical analysis can broadly serve three purposes [<a href="#ref-Shmueli2010">1</a>,<a href="#ref-Hernan2019">2</a>,<a href="#ref-Carlin2024">3</a>]: [description](Multivariabele-regressie-voorlopig-EN#description), [prediction](Multivariabele-regressie-voorlopig-EN#prediction) or [explanation](Multivariabele-regressie-voorlopig-EN#explanation). Each purpose requires a different use of multivariable regression. Below, common applications and pitfalls of multivariable regression are discussed for each purpose.
 
 ## Description
 
@@ -60,7 +60,7 @@ The second purpose is prediction; also referred to as predictive or prognostic r
 
 Usually such an outcome lies in the future, but sometimes, as is often the case in [diagnostic research](Diagnostisch-onderzoek-EN), this outcome is measured at (approximately) the same time. This happens, for example, when the outcome is too invasive, expensive, or impractical to measure on a large scale [<a href="#ref-Hamaker2020">5</a>].
 
-Multivariable regression is a useful and widely used tool in this type of research. In this form of research, predictors are chosen based on expertise, but it can be useful to use statistical techniques to select predictors or competing models. More on that [below](Multivariabele-regressie-voorlopig-EN#overfitting).
+Multivariable regression is a useful and widely used tool in this type of research. In this form of research, predictors are chosen based on expertise, but it can be useful to use statistical techniques to select predictors or competing models. More on that [below](Multivariabele-regressie-voorlopig-EN#what-is-overfitting-and-why-is-it-a-problem).
 
 Contrary to what is often thought, a statistical model does not need to resemble 'the real world' very closely [<a href="#ref-Shmueli2010">1</a>] in order to produce accurate predictions. Moreover, the individual parameters of the model have no meaningful interpretation (see also: [Table 2 fallacy](Multivariabele-regressie-voorlopig-EN#table-2-fallacy)); in predictive research these are subordinate to the extent to which the final model is able to generate accurate predictions for (new) cases.
 
@@ -159,7 +159,7 @@ Steyerberg has written a very useful and open-access guide for building predicti
 
 *We are looking for predictive factors for the occurrence of hepatitis A. We tested several factors univariately (age, sex, comorbidity, etc.). In the univariate analysis, we found that "male" vs. "female" was positively associated with the outcome measure and that "comorbidity" was negatively associated (tested with a [chi-square test](Chi-kwadraat-toets-EN)). The group "without comorbidity" contains many men, and the group "with comorbidity" contains many women, so there is some overlap between the groups. Is it possible to include both predictive factors in a multivariable logistic regression, or should we first test the degree of overlap, since otherwise the model might become unstable?*
 
-Your research question may need some sharpening. See [this section](Multivariabele-regressie-voorlopig-EN#let-op-vaak-is-verklaren-wel-degelijk-het-doel). The following answer assumes that the aim is to build a prognostic model for the occurrence of hepatitis A.
+Your research question may need some sharpening. See [this section](Multivariabele-regressie-voorlopig-EN#note-explanation-is-often-the-actual-purpose). The following answer assumes that the aim is to build a prognostic model for the occurrence of hepatitis A.
 
 If the overlap between two predictors is high, then, as you say, the model will indeed become unstable. This is called the problem of collinearity. When the model becomes unstable, you will see this in very large standard errors of the regression coefficients.
 
@@ -173,11 +173,11 @@ If the overlap between two predictors is high, then, as you say, the model will 
 
 *As you can see, there is a difference in significance depending on the correction for baseline. Which outcome should I use?*
 
-Your research question may need some sharpening. See [this section](Multivariabele-regressie-voorlopig-EN#let-op-vaak-is-verklaren-wel-degelijk-het-doel).
+Your research question may need some sharpening. See [this section](Multivariabele-regressie-voorlopig-EN#note-explanation-is-often-the-actual-purpose).
 - The use of the term predictors seems to indicate that the goal is to **predict** physical functioning after total hip replacement as accurately as possible.
 - The term 'correction', however, and the interpretation of p-values, points to an 'explanatory' research question. The answer below is therefore based on this latter interpretation of your research goal.
 
-A likely explanation for your results is that the correlation between age and HOOS score at baseline causes the apparent significance in model 3. In general, it is advisable to include the baseline score as a covariate in the model; see also the [EMA Guideline on adjustment for baseline covariates](https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-adjustment-baseline-covariates-clinical-trials), section 4.2.6, which also states the expected agreement between models 1 and 2.
+A likely explanation for your results is that the correlation between age and HOOS score at baseline causes the apparent significance in model 3. In general, it is advisable to include the baseline score as a covariate in the model; see also the [EMA Guideline on adjustment for baseline covariates](https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-adjustment-baseline-covariates-clinical-trials_en.pdf), section 4.2.6, which also states the expected agreement between models 1 and 2.
 
 # References
 
@@ -205,7 +205,7 @@ A likely explanation for your results is that the correlation between age and HO
 
 ## Additional resources
 
-- [Guideline on adjustment for baseline covariates in clinical trials](https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-adjustment-baseline-covariates-clinical-trials)
+- [Guideline on adjustment for baseline covariates in clinical trials](https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-adjustment-baseline-covariates-clinical-trials_en.pdf)
 - [Guideline on the investigation of subgroups in confirmatory clinical trials](https://www.ema.europa.eu/en/investigation-subgroups-confirmatory-clinical-trials-scientific-guideline)
 - [Everything You Always Wanted to Know About Evaluating Prediction Models (But Were Too Afraid to Ask)](http://www.ncbi.nlm.nih.gov/pubmed/21030068) Andrew J. Vickers and Angel M. Cronin, Urology Volume 76, Issue 6, December 2010, Pages 1298-1301.
 

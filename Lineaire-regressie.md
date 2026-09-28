@@ -349,7 +349,7 @@ Wat je alternatief zou kunnen doen is het opdelen van de afwijkvariabele in cate
 ## Hoeveel predictoren mag ik aan mijn model meegeven?
 
 Zie de pagina over steekproefgrootte op deze wiki:
-- [poweranalyse bij een predictiemodel](Poweranalyse#hoeveel-patiënten-heb-ik-nodig-om-een-predictie-model-te-bouwen).
+- [poweranalyse bij een predictiemodel](Poweranalyse#hoeveel-patiënten-heb-ik-nodig-om-een-predictiemodel-te-bouwen).
 
 ## Hoe rapporteer ik mijn ANCOVA analyse?
 

@@ -64,7 +64,7 @@ Mijn vragen zijn: 1. Moet de n van beide groepen gelijk zijn voor de test? SPSS 
 
 * Ik heb een vraag over een discrepantie in uitslagen tussen GraphPad Prism enerzijds en SPSS statistics anderzijds. Voor de analyse van de data uit mijn pilot studie heb ik gebruik gemaakt van deze beide programma's. Zo vergeleek ik de uitkomst van mijn primaire uitkomst variabele tussen de groepen "Low risk" en "High risk". Het resultaat van de Mann Whitney volgens GraphPad is een p waarde van 0.0252, SPSS komt met een p waarde van 0.021. Hoewel dit verschil klein is krijg ik ook voor andere variabele steeds 2 (licht) verschillende resultaten. Ik vroeg mij af of jullie mij konden helpen achterhalen waar dat verschil in zit en welk van de 2 waardes ik aan zou moeten houden.*
 
-Gewoonlijk raad ik aan om de resultaten van [SPSS](Statistische-software#spss) meer te vertrouwen dan die van graphpad. Zie bijvoorbeeld deze [melding](http://www.graphpad.com/faq/viewfaq.cfm?faq=416) van eedere fouten in de Mann Whitney versie van [Graphpad](Statistische-software#graphpad). In dit geval echter blijkt dat na repliceren van de analyse in [R](Statistische-software#r) dat graphpad een continuiteitscorrectie gebruikt voor het berekenen van de p-waarde en SPSS een iets ruwere p-waarde zonder correctie geeft. Niet goed of fout, maar gezien jouw relatief kleine aantallen zou ik in Graphpad uitkomst met continuiteitscorrectie gebruiken. Dit geldt voor het geval waarbij er ties (gelijke waarden) zijn en Graphpad de 'asymptotic' - en niet exact - p-waarde rapporteert.
+Gewoonlijk raad ik aan om de resultaten van [SPSS](Statistische-software#spss) meer te vertrouwen dan die van graphpad. Zie bijvoorbeeld deze [melding](http://www.graphpad.com/faq/viewfaq.cfm?faq=416) van eedere fouten in de Mann Whitney versie van Graphpad. In dit geval echter blijkt dat na repliceren van de analyse in [R](Statistische-software#r) dat graphpad een continuiteitscorrectie gebruikt voor het berekenen van de p-waarde en SPSS een iets ruwere p-waarde zonder correctie geeft. Niet goed of fout, maar gezien jouw relatief kleine aantallen zou ik in Graphpad uitkomst met continuiteitscorrectie gebruiken. Dit geldt voor het geval waarbij er ties (gelijke waarden) zijn en Graphpad de 'asymptotic' - en niet exact - p-waarde rapporteert.
 
 ## Wat betekent de "missing analysis" regel die in de SPSS syntax verschijnt?
 
@@ -87,7 +87,7 @@ Je vindt de test in SPSS onder Analyze->Non-parametric Tests-> (Legacy Dialogs) 
 
 ## Referenties
 
-- [Nadim Nachar. The Mann‐Whitney U, A Test for Assessing Whether Two Independent Samples Come from the Same Distribution. Tutorials in Quantitative Methods for Psychology 2008; vol. 4(1), p. 13‐20.](http://www.tqmp.org/Content/vol04-1/p013/p013.pdf)
+- [Nadim Nachar. The Mann‐Whitney U, A Test for Assessing Whether Two Independent Samples Come from the Same Distribution. Tutorials in Quantitative Methods for Psychology 2008; vol. 4(1), p. 13‐20.](https://www.tqmp.org/RegularArticles/vol04-1/p013/p013.pdf)
 
 ---
 

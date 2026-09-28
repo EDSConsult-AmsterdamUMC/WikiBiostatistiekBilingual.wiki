@@ -20,7 +20,7 @@ Read this page in [English](Randomiseren-EN).
   - [Gestratificeerde randomisatie](#gestratificeerde-randomisatie)
   - [Minimisatie](#minimisatie)
 - [Vragen over randomisatie](#vragen-over-randomisatie)
-  - [Kan ik op volgorde van aanmelding randomiseren ?](#kan-ik-op-volgorde-van-aanmelding-randomiseren)
+  - [Kan ik op volgorde van aanmelding randomiseren ?](#kan-ik-op-volgorde-van-aanmelding-randomiseren-)
   - [Kan het bij gestratificeerde randomisatie voorkomen dat bepaalde patiënten niet meer geïncludeerd kunnen worden?](#kan-het-bij-gestratificeerde-randomisatie-voorkomen-dat-bepaalde-patiënten-niet-meer-geïncludeerd-kunnen-worden)
   - [Een van onze trialpatiënten is uitgevallen, is het verstandig om de randomisatieplek weer vrij te maken en te vergeven aan een nieuwe patiënt?](#een-van-onze-trialpatiënten-is-uitgevallen-is-het-verstandig-om-de-randomisatieplek-weer-vrij-te-maken-en-te-vergeven-aan-een-nieuwe-patiënt)
 - [Referenties](#referenties)
@@ -117,7 +117,7 @@ Voorbeeld van een gestratificeerde blok randomisatie waarin gestratificeerd word
 Op basis van de eigenschappen van een patiënt wordt de juiste lijst gekozen,  een man die ouder is dan de  mediane leeftijd wordt gerandomiseerd vanuit lijst 2. 
 Het stratificeren wordt belangrijker naarmate de steekproef kleiner is omdat het risico op een onevenredige verdeling van de prognostische factoren dan groter is. Echter, het aantal randomisatielijsten dat je moet hanteren groeit snel naarmate je met meer prognostische factoren rekening wil houden. Voor je het weet heb je evenveel strata als patiënten in je steekproef. Bij deze methode is evenzogoed een onevenredige verdeling van patiënten aantallen tussen de studiearmen mogelijk (zie blok randomisatie). Hierbij speelt de blokgrootte en het aantal strata een rol. Als in het bovenstaande voorbeeld toevalligerwijs in alle strata de laatste blokken AABB zouden zijn en de studie stopt nadat alleen de AA's zijn gebruikt is de maximale (erg theoretische) scheefheid 8 patiënten. 
 Als je met meerdere prognostische factoren rekening wilt houden kun je meerdere factoren combineren in een index waarna je de index gebruikt om de strata te definiëren.
-Let op: wanneer er gestratificeerd gerandomiseerd wordt, dan moet ook de analyse corrigeren voor de stratificatiefactoren. Zie bijvoorbeeld de artikelen van Kahan en Morris [<a href="#ref-Kahan2011">2</a>,<a href="#ref-Kahan2012">3</a>] en de [EMA guideline on adjustment for baseline covariates (draft)](http://www.ema.europa.eu/docs/en_GB/document_library/Scientific_guideline/2013/06/WC500144946.pdf). Een toegankelijke uitleg hierover vind je in deze [post van Jonathan Bartlett](http://thestatsgeek.com/2016/04/05/matching-analysis-to-design-stratified-randomization-in-trials/).
+Let op: wanneer er gestratificeerd gerandomiseerd wordt, dan moet ook de analyse corrigeren voor de stratificatiefactoren. Zie bijvoorbeeld de artikelen van Kahan en Morris [<a href="#ref-Kahan2011">2</a>,<a href="#ref-Kahan2012">3</a>] en de [EMA guideline on adjustment for baseline covariates](https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-adjustment-baseline-covariates-clinical-trials_en.pdf). Een toegankelijke uitleg hierover vind je in deze [post van Jonathan Bartlett](http://thestatsgeek.com/2016/04/05/matching-analysis-to-design-stratified-randomization-in-trials/).
 
 ### Minimisatie
 
