@@ -171,3 +171,11 @@ You will find GEE in SPSS under Analyze -> Generalized Linear Models -> Generali
 ## What options for using mixed models are there in other packages?
 
 In other packages such as [R](Statistical-software-EN#r) (package 'nlme' and package 'lme4'), Stata ([GLAMM](http://www.gllamm.org)) and [SAS](Statistical-software-EN#sas), mixed models are available for various types of outcome measures.
+
+---
+
+Finished reading? You can go to the [Overview](Overview-EN) of all topics, or to [Choosing a test](Choosing-the-right-test-EN) for help picking a suitable test or analysis. Want to learn more about biostatistics? Then follow the [AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Did you find something on these pages that isn't correct? Does a link not work? Or would you like to contribute to the wiki? Then get in [touch](Contributing-EN) with us.
+
+This biostatistics wiki is an initiative of the former statistics helpdesk of Amsterdam UMC, location AMC.
+Amsterdam UMC staff can request statistical support via
+[intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm).

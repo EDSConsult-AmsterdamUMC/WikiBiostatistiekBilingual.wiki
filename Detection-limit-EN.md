@@ -21,3 +21,11 @@ If you exclude these participants from the analysis, your conclusions will only 
 If a small number of values (say, up to 5%) fall below the detection limit, you can use an assigned value. However, if the percentage of values below the detection limit increases, it becomes questionable whether your values together are still really continuous. This is because a large number of values have the same value (the 'assigned value'). The data are then no longer really continuous, but a mix of continuous and categorical. In that case, your data no longer satisfy the assumptions of the Wilcoxon signed-rank test. This is certainly the case if 46% (64/140) of your data fall below the detection limit.
 
 One option for easily performing a test on this is to classify the Granzyme B outcome per patient as below (0) or above (1) the detection limit. You can then perform a [chi-square test](Chi-square-test-EN). However, I do wonder whether this is a good marker if almost half of the measurements fall below the detection limit. Furthermore, there is an extensive literature on this topic, including [this review](https://pmc.ncbi.nlm.nih.gov/articles/PMC3122101/).
+
+---
+
+Finished reading? You can go to the [Overview](Overview-EN) of all topics, or to [Choosing a test](Choosing-the-right-test-EN) for help picking a suitable test or analysis. Want to learn more about biostatistics? Then follow the [AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Did you find something on these pages that isn't correct? Does a link not work? Or would you like to contribute to the wiki? Then get in [touch](Contributing-EN) with us.
+
+This biostatistics wiki is an initiative of the former statistics helpdesk of Amsterdam UMC, location AMC.
+Amsterdam UMC staff can request statistical support via
+[intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm).
