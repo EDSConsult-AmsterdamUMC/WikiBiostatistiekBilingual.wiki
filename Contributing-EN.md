@@ -5,11 +5,11 @@ Deze pagina lezen in het [Nederlands](Meeschrijven).
 > *This page was translated from the [Dutch-language original](Meeschrijven) using AI and has not been fully reviewed. Where the two differ, the Dutch version takes precedence.*
 
 
-This [biostatistics wiki](About-EN) is based on [Mediawiki](http://www.mediawiki.org), the same software used by the [Wikipedia](http://www.wikipedia.org) encyclopedia.
+This [biostatistics wiki](About-EN) is hosted on [GitHub](https://github.com) and uses GitHub's wiki feature. The pages are written in Markdown, a simple formatting language.
 
-Everyone is welcome to improve this website. A user account is required for this. Do you have comments about, or would you like to contribute to, the biostatistics wiki? Then email edsconsult@amsterdamumc.nl.
+Everyone is welcome to improve this website. A GitHub account with write access to this wiki is required for this. Do you have comments about, or would you like to contribute to, the biostatistics wiki? Then email edsconsult@amsterdamumc.nl.
 
-If you are logged in with an account, click on **'edit'** to be able to write. You will land on an editing screen for the page you are currently on. Read this [guide](https://en.wikipedia.org/wiki/Help:Introduction) and the codes below to learn how to improve the readability of your changes. All changes are immediately visible to everyone after you click 'save page'. Changes are moderated by a statistician. Read about [authorship](Authorship-EN) on our site.
+If you are logged in with an account that has write access, click **'Edit'** at the top right of the page to be able to write. You will land on an editing screen for the page you are currently on. Read this [guide](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content) and the codes below to learn how to improve the readability of your changes. All changes are immediately visible to everyone after you click **'Save page'**. Earlier versions of a page can be found via the '... revisions' link below the page title. Changes are moderated by a statistician. Read about [authorship](Authorship-EN) on our site.
 
 ## Layout codes
 

@@ -3,11 +3,11 @@
 Read this page in [English](Contributing-EN).
 
 
-Deze [wiki biostatistiek](About) is gebaseerd op [Mediawiki](http://www.mediawiki.org), dezelfde software die gebruikt wordt door de [Wikipedia](http://www.wikipedia.org) encyclopedia. 
+Deze [wiki biostatistiek](About) staat op [GitHub](https://github.com) en maakt gebruik van de wiki-functie van GitHub. De pagina's zijn geschreven in Markdown, een eenvoudige opmaaktaal.
 
-Iedereen is welkom om deze website te verbeteren. Hiervoor is wel een gebruikersaccount nodig. Heeft u opmerkingen over of wilt u meeschrijven aan de wiki biostatistiek? Mail dan naar edsconsult@amsterdamumc.nl. 
+Iedereen is welkom om deze website te verbeteren. Hiervoor is wel een GitHub-account met schrijfrechten voor deze wiki nodig. Heeft u opmerkingen over of wilt u meeschrijven aan de wiki biostatistiek? Mail dan naar edsconsult@amsterdamumc.nl. 
 
-Bent u ingelogd onder een account, klik dan op **'bewerken'** om te kunnen schrijven. U belandt in een bewerkingsscherm van de pagina waar u zich dan bevindt. Lees deze [handleiding](http://nl.wikipedia.org/wiki/Help:Uitleg) en onderstaande codes om te leren hoe u de leesbaarheid van uw aanpassingen kan vergroten. Alle aanpassingen zijn direct voor iedereen zichtbaar nadat u op 'pagina opslaan' heeft geklikt. Aanpassingen worden gemodereerd door een statisticus. Lees over het [auteurschap](Auteurschap) op onze site.
+Bent u ingelogd met een account dat schrijfrechten heeft, klik dan rechtsboven op de pagina op **'Edit'** om te kunnen schrijven. U belandt in een bewerkingsscherm van de pagina waar u zich dan bevindt. Lees deze [handleiding](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content) (Engels) en onderstaande codes om te leren hoe u de leesbaarheid van uw aanpassingen kan vergroten. Alle aanpassingen zijn direct voor iedereen zichtbaar nadat u op **'Save page'** heeft geklikt. Eerdere versies van een pagina vindt u via de link '... revisions' onder de paginatitel. Aanpassingen worden gemodereerd door een statisticus. Lees over het [auteurschap](Auteurschap) op onze site.
 
 ## Lay-out codes
 
