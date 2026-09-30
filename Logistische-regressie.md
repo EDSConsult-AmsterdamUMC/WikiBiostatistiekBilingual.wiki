@@ -325,7 +325,7 @@ Overigens lijkt de variabele HIV in dit model niet significant bij te dragen (ov
 
 Statistisch is het mooier om age als continue voorspeller mee te nemen en daarbij een lineaire relatie te veronderstellen, omdat je dan maar 1 parameter hoeft te schatten, je houdt dan meer ruimte over in het model voor het schatten van andere effecten. Die ene parameter staat voor het extra risico per jaar en je veronderstelt dan dat het effect van een jaar extra niet afhangt van de startleeftijd. Bijv leeftijd 21 t.o.v. leeftijd 20 geeft dan evenveel 'extra risico' als leeftijd 76 t.o.v. leeftijd 75. Om te checken of die aanname redelijk is om te maken in jouw data, zou je de data eerst een keer ingedeeld in (4, eventueel meer, je moet wel een redelijk aantal personen per categorie overhouden) categorieën te analyseren. Je kunt dan kijken of de risicoschatting inderdaad mooi 'linear' oploopt. Bijv:
 
-> <table>
+<table>
 <tr>
   <td width="70">categorie</td>
   <td width="70">OR</td>
@@ -350,7 +350,7 @@ Statistisch is het mooier om age als continue voorspeller mee te nemen en daarbi
 
 loopt prachtig linear op (iedere 10 jaar verder wordt de OR vermenigvuldigd met 1.1), terwijl een uitslag als
 
-> <table>
+<table>
 <tr>
   <td width="70">categorie</td>
   <td width="70">OR</td>
@@ -432,7 +432,7 @@ De P is 'kans op het event', maar kan ook geïnterpreteerd worden als (voorspeld
 
 *Ik heb een binaire uitkomstmaat (wel of geen detectie) waarvoor ik met logistische regressie aan de gang ben gegaan. Nu kom ik echter bij een voorspellende factor (ook binair) waarbij ik in de war raak. Ik heb een 2x2 tabel gemaakt om een odds ratio te berekenen (ter controle omdat de logistische regressie niet werkt), maar kom dan niet verder.*
 
-> <table>
+<table>
 <tr>
   <td></td>
   <td>Wel detectie</td>

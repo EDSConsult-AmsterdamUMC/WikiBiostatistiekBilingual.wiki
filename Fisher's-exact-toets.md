@@ -28,7 +28,7 @@ Fisher's exact test kan gebruikt worden om te toetsen of het verschil tussen twe
 
 Voorbeeld van een klassieke 2x2 tabel:
 
-> <table>
+<table>
 <tr>
   <td align="left" width="70"></td>
   <td align="right" width="70">Cases</td>

@@ -30,7 +30,7 @@ Fisher's exact test can be used to test whether the difference between two propo
 
 Example of a classic 2x2 table:
 
-> <table>
+<table>
 <tr>
   <td align="left" width="70"></td>
   <td align="right" width="70">Cases</td>

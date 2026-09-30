@@ -327,7 +327,7 @@ Incidentally, the variable HIV does not appear to contribute significantly in th
 
 Statistically, it is cleaner to include age as a continuous predictor and assume a linear relationship, because then you only have to estimate 1 parameter, leaving more room in the model for estimating other effects. That single parameter represents the extra risk per year, and you then assume that the effect of one extra year does not depend on the starting age. For example, age 21 compared to age 20 then gives the same amount of 'extra risk' as age 76 compared to age 75. To check whether that assumption is reasonable for your data, you could first analyze the data divided into (4, or possibly more — you do need a reasonable number of people per category) categories. You can then see whether the risk estimate indeed indeed increases 'linearly'. For example:
 
-> <table>
+<table>
 <tr>
   <td width="70">category</td>
   <td width="70">OR</td>
@@ -352,7 +352,7 @@ Statistically, it is cleaner to include age as a continuous predictor and assume
 
 increases in a clearly linear fashion (every additional 10 years the OR is multiplied by 1.1), whereas a result such as
 
-> <table>
+<table>
 <tr>
   <td width="70">category</td>
   <td width="70">OR</td>
@@ -434,7 +434,7 @@ P is the 'probability of the event', but can also be interpreted as the (predict
 
 *I have a binary outcome measure (detection or no detection) for which I have been using logistic regression. However, I now run into a predictive factor (also binary) that confuses me. I made a 2x2 table to calculate an odds ratio (as a check, because the logistic regression does not work), but I can't get any further.*
 
-> <table>
+<table>
 <tr>
   <td></td>
   <td>Detection</td>
