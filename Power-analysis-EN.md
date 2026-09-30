@@ -270,7 +270,7 @@ There are no clear rules about how many patients to include when conducting a pi
 
 You can apply the following calculation rule to determine the contrast in sample size between the parallel and cross-over design [<a href="#ref-bonten2012">20</a>]
 
-$n_{cross-over} = \frac{((1-r) * n_{parallel})}{2}$.
+$`n_{cross-over} = \frac{((1-r) * n_{parallel})}{2}`$.
 
 Here, r is the [correlation](Correlation-EN) between measurements within the same individuals. A drawback of a cross-over study can be that the total radiation dose per patient will be higher. You need to be able to justify well why giving fewer patients more radiation is better than giving everyone the same radiation. Furthermore, there must be no carry-over or cumulative effects.
 
@@ -286,21 +286,21 @@ I looked at the references cited by nQuery [<a href="#ref-hsieh1989">21</a>] and
 
 The standard power analysis for GWAS is similar to that for a study looking at 1 SNP, except that the significance level is lowered. Usually we use a [Bonferroni correction](Multiple-testing-EN), so the significance level then becomes 0.05 divided by the number of SNPs. So if you use a 250K chip and 200K SNPs meet all quality criteria, then the significance level becomes 0.05/200,000 = 0.00000025. If you use a larger platform with, say, 1,000,000 SNPs, or if you impute SNPs to GONL or 1000genomes, then we use the so-called "genomewide significance" of 8.5x10^9. If you limit the analysis to nonsynonymous SNPs with MAF>5%, this greatly limits the number. I think most general platforms contain very few such SNPs, and even dedicated platforms (such as the cardiochip, metabochip or cancer chips) have very few such SNPs with MAF>5%. Here too, the significance level equals 0.05/number of remaining SNPs.
 
-The comparison you are going to make concerns the genotyping of a SNP in the groups of patients with good or poorer kidney function. Suppose you are going to look at the percentage of patients with genotypes AA or Aa versus genotype aa, then you can call these percentages $p_1$ and $p_2$. You need to make statements about those $p_1$ and $p_2$, and then you can use the standard sample size formula:
+The comparison you are going to make concerns the genotyping of a SNP in the groups of patients with good or poorer kidney function. Suppose you are going to look at the percentage of patients with genotypes AA or Aa versus genotype aa, then you can call these percentages $`p_1`$ and $`p_2`$. You need to make statements about those $`p_1`$ and $`p_2`$, and then you can use the standard sample size formula:
 
 $N_{\rm{per\,
 group}} = \frac{(z_{\alpha} + z_{\beta})^2 * (p_1*(1-p_1)+p_2*(1-p_2))}{(p_1-p_2)^2}$.
 
-$\beta$ = 1-power and if power is 80%, then $z_{\beta}$=0.84 (if power is 90%, then $z_{\beta}$=1.28).
-$\alpha$ = significance level and if $\alpha$=0.05, then $z_{\alpha}$=1.96. If $\alpha=\frac{0.05}{200000}$, then $z_{\alpha}$=5.16, and if $\alpha=$0.000000085 then $z_{\alpha}$=5.36.
+$\beta$ = 1-power and if power is 80%, then $`z_{\beta}`$=0.84 (if power is 90%, then $`z_{\beta}`$=1.28).
+$\alpha$ = significance level and if $\alpha$=0.05, then $`z_{\alpha}`$=1.96. If $\alpha=\frac{0.05}{200000}$, then $`z_{\alpha}`$=5.16, and if $\alpha=0.000000085$ then $`z_{\alpha}`$=5.36.
 
-Suppose you assume that in the "healthy" population the AA+Aa genotype occurs in 10% of people, then $p_1$=0.10. Suppose further that the [odds ratio](Association-measures-2x2-table-EN#odds-ratio) of this SNP for having poorer kidney function equals 2.5. Then you expect that $p_2$ is approximately equal to 0.10*2.5 = 0.25 (you can calculate this a bit more precisely). To have 80% power to find such a SNP significant when testing 200,000 SNPs, you need
+Suppose you assume that in the "healthy" population the AA+Aa genotype occurs in 10% of people, then $`p_1`$=0.10. Suppose further that the [odds ratio](Association-measures-2x2-table-EN#odds-ratio) of this SNP for having poorer kidney function equals 2.5. Then you expect that $`p_2`$ is approximately equal to 0.10*2.5 = 0.25 (you can calculate this a bit more precisely). To have 80% power to find such a SNP significant when testing 200,000 SNPs, you need
 
-$N_{\rm{per\, group}} = \frac{(5.16+0.84)^2 * (0.10*(1-0.10)+0.25*(1-0.25))} {(0.10-0.25)^2} = 444$
+$`N_{\rm{per\, group}} = \frac{(5.16+0.84)^2 * (0.10*(1-0.10)+0.25*(1-0.25))} {(0.10-0.25)^2} = 444`$
 
 patients with poor and 444 patients with good kidney function.
 
-Incidentally, we rarely see such strong associations with SNPs; usually the [odds ratios](Association-measures-2x2-table-EN#odds-ratio) are 1.1 or 1.2 or thereabouts, and then you test $p_1$=0.10 versus $p_2$=0.11 or 0.12, and you will find that you need a very large number of patients.
+Incidentally, we rarely see such strong associations with SNPs; usually the [odds ratios](Association-measures-2x2-table-EN#odds-ratio) are 1.1 or 1.2 or thereabouts, and then you test $`p_1`$=0.10 versus $`p_2`$=0.11 or 0.12, and you will find that you need a very large number of patients.
 
 ### How many patients do I need to build a prediction model?
 

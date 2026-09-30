@@ -120,7 +120,7 @@ De odds ratio, afgekort als OR, is een associatiemaat voor variabelen met twee u
  
 a is dan het aantal van de 'waar-positieven' en die frequentie is, tenzij bij gebrek aan associatie, relatief gezien altijd hoger bij diegenen die een positieve testuitslag hebben dan bij de 'negatieven' a/(a+b)> c/(c+d) en hoger dan de prevalentie (a+c)/(a+b+c+d). 'Waar-positieven' zijn personen die (terecht) positief zijn omdat ze ook tevens ziek zijn. b is dan de frequentie van de 'vals-positieven', deze scoren positief op de test maar zijn niet ziek, c is het aantal 'vals-negatieven', d is het aantal 'waar-negatieven'. De diagnostische OR is hier het product der 'waren' (a\*d) gedeeld door het product der 'valsen' (b\*c):
 
-> $OR = \frac{a/b}{c/d}=\frac{a*d}{b*c}.$
+> $`OR = \frac{a/b}{c/d}=\frac{a*d}{b*c}.`$
 
 Is de OR van test A groter dan die van test B dan is test A diagnostisch beter dan test B. 
  

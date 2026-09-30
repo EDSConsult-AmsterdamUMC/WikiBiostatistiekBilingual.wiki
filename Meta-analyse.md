@@ -36,13 +36,13 @@ Je kunt deze analyse uitvoeren in [R](Statistische-software) gebruik makend van 
 
 *Voor een review wil ik voor een overzicht van de geconcludeerde artikelen de gemiddelde en standaarddeviatie van de gehele studie populatie beschrijven. In de artikelen staat echter vaak een aparte gemiddelde en standaarddeviatie voor de behandel- en een voor de controlegroep. Hoe kan ik hiermee een gemiddelde en standaarddeviatie van de gehele studiepopulatie berekenen?*
 
-Stel we noemen de gemiddelde en standaarddeviatie van de controlegroep $m_1$ en $s_1$ en de mean en standaarddeviatie van de behandelgroep $m_2$ en $s_2$. Zeg dat de controle groep $n_1$ patiënten bevat en de behandelgroep $n_2$. De gemiddelde van de twee groepen samen $m$ is dan simpel een gewogen gemiddelde van de twee gemiddelden:
+Stel we noemen de gemiddelde en standaarddeviatie van de controlegroep $`m_1`$ en $`s_1`$ en de mean en standaarddeviatie van de behandelgroep $`m_2`$ en $`s_2`$. Zeg dat de controle groep $`n_1`$ patiënten bevat en de behandelgroep $`n_2`$. De gemiddelde van de twee groepen samen $m$ is dan simpel een gewogen gemiddelde van de twee gemiddelden:
 
-$m = \frac{(n_1*m_1+n_2*m_2)}{(n_1+n_2)}$
+$`m = \frac{(n_1*m_1+n_2*m_2)}{(n_1+n_2)}`$
 
-Voor het berekenen van de gepoolde standaarddeviatie is meer nodig. Hiervoor kun je de volgende formules aanhouden. Het is hierbij belangrijk om te weten dat de variantie gelijk is aan de standaarddeviatie in het kwadraat, oftwel $\operatorname{Var}_{1}=s_{1}^{2}$ en $\operatorname{Var}_{2}=s_{2}^{2}$. Dan is
+Voor het berekenen van de gepoolde standaarddeviatie is meer nodig. Hiervoor kun je de volgende formules aanhouden. Het is hierbij belangrijk om te weten dat de variantie gelijk is aan de standaarddeviatie in het kwadraat, oftwel $`\operatorname{Var}_{1}=s_{1}^{2}`$ en $`\operatorname{Var}_{2}=s_{2}^{2}`$. Dan is
 
-$\operatorname{Var} = \frac{(n_{1}*\operatorname{Var}_{1}+n_{2}*\operatorname{Var}_{2}+n_{1}*(m_{1}-m)^{2}+n_{2}*(m_{2}-m)^{2})}{(n_{1}+n_{2})}$
+$`\operatorname{Var} = \frac{(n_{1}*\operatorname{Var}_{1}+n_{2}*\operatorname{Var}_{2}+n_{1}*(m_{1}-m)^{2}+n_{2}*(m_{2}-m)^{2})}{(n_{1}+n_{2})}`$
 
 Tenslotte kan je de standard deviatie van beide groepen samen, $s$ krijgen door de wortel te nemen: $s = \sqrt{\operatorname{Var}}$.
 

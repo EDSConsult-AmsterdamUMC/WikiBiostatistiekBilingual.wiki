@@ -268,7 +268,7 @@ Er zijn geen duidelijke regels over hoeveel patiënten je meeneemt als je een pi
 
 Je kunt de volgende rekenregel toepassen om het contrast in steekproefomvang tussen het parallelle en cross-over design te bepalen [<a href="#ref-bonten2012">20</a>] 
 
-$n_{cross-over} = \frac{((1-r) * n_{parallel})}{2}$.
+$`n_{cross-over} = \frac{((1-r) * n_{parallel})}{2}`$.
 
 Hierbij is r de [correlatie](Correlatie) tussen metingen binnen dezelfde personen. Bezwaar van een cross-over studie kan wel zijn dat de totale stralingsbelasting per patiënt hoger zal zijn. Je moet goed kunnen motiveren waarom minder patiënten meer straling geven beter is dan iedereen dezelfde straling geven. En verder moet er geen sprake zijn van carry-over of cumulerende effecten.
 
@@ -284,21 +284,21 @@ Ik heb de door nQuery [<a href="#ref-hsieh1989">21</a>] en PASS [<a href="#ref-h
 
 De standaard poweranalyse voor GWAS is vergelijkbaar met die van een studie waar u naar 1 SNP kijkt, behalve dan dat het significantie-niveau wordt verlaagd. Meestal gebruiken we een [Bonferroni correctie](Multiple-testing), dus het significantie niveau wordt dan 0.05 gedeeld door het aantal SNPs. Dus als u een 250K chip gebruikt en 200K SNPs voldoen aan alle kwaliteitscriteria dan wordt het significantie niveau 0.05/200,000 = 0.00000025. Als u een groter platform gaat gebruiken met, zeg, 1,000,000 SNPs of als u SNPs gaat imputeren naar GONL of 1000genomes, dan gebruiken we de zogenaamde "genomewide significance" van 8.5x10^9. Als u de analyse beperkt tot nonsynonymous SNPs met MAF>5%, dan beperkt u het aantal enorm. Ik denk dat de meeste algemene platforms heel weinig van dergelijke SNPs bevatten en zelfs dedicated platforms (zoals de cardiochip, metabochip of kankerchips) hebben heel weinig van dergelijke SNPs met mAF>5%. Ook dan is het significantie-niveau gelijk aan 0.05/aantal resterende SNPs.
 
-De vergelijking die u gaat maken betreft de genotyperingen van een SNP in de groepen patienten met goede of minder goede nierfunctie. Stel dat u gaat kijken naar het percentage patienten met genotypes AA of Aa versus het genotype aa, dan kunt u die percentages $p_1$ en $p_2$ noemen. Over die $p_1$ en $p_2$ moet u uitspraken doen en daarna kunt u de standaard steekproefgrootte formule gebruiken:
+De vergelijking die u gaat maken betreft de genotyperingen van een SNP in de groepen patienten met goede of minder goede nierfunctie. Stel dat u gaat kijken naar het percentage patienten met genotypes AA of Aa versus het genotype aa, dan kunt u die percentages $`p_1`$ en $`p_2`$ noemen. Over die $`p_1`$ en $`p_2`$ moet u uitspraken doen en daarna kunt u de standaard steekproefgrootte formule gebruiken:
 
 $N_{\rm{per\, 
 groep}} = \frac{(z_{\alpha} + z_{\beta})^2 * (p_1*(1-p_1)+p_2*(1-p_2))}{(p_1-p_2)^2}$.
 
-$\beta$ = 1-power en als power 80% is, dan is $z_{\beta}$=0.84 (als power 90% is, dan is $z_{\beta}$=1.28). 
-$\alpha$ = significantie niveau en als $\alpha$=0.05, dan is  $z_{\alpha}$=1.96. Als $\alpha=\frac{0.05}{200000}$, dan is $z_{\alpha}$=5.16 en als $\alpha=$0.000000085 dan is $z_{\alpha}$=5.36.
+$\beta$ = 1-power en als power 80% is, dan is $`z_{\beta}`$=0.84 (als power 90% is, dan is $`z_{\beta}`$=1.28). 
+$\alpha$ = significantie niveau en als $\alpha$=0.05, dan is  $`z_{\alpha}`$=1.96. Als $\alpha=\frac{0.05}{200000}$, dan is $`z_{\alpha}`$=5.16 en als $\alpha=0.000000085$ dan is $`z_{\alpha}`$=5.36.
 
-Stel je neemt aan dat in de "gezonde" populatie het AA+Aa genotype in 10% van de personen voorkomt, dan geldt dat $p_1$=0.10. Stel verder dat de [odds ratio](Associatiematen-2x2-tabel#odds-ratio) van deze SNP voor het hebben van minder goede nierfunctie gelijk is aan 2.5. Dan verwacht je dat $p_2$ ongeveer gelijk is aan 0.10*2.5 = 0.25 (je kunt het iets preciezer uitrekenen). Om 80% power te hebben om zo'n SNP significante te vinden als je 200,000 SNPs toets, dan heb je 
+Stel je neemt aan dat in de "gezonde" populatie het AA+Aa genotype in 10% van de personen voorkomt, dan geldt dat $`p_1`$=0.10. Stel verder dat de [odds ratio](Associatiematen-2x2-tabel#odds-ratio) van deze SNP voor het hebben van minder goede nierfunctie gelijk is aan 2.5. Dan verwacht je dat $`p_2`$ ongeveer gelijk is aan 0.10*2.5 = 0.25 (je kunt het iets preciezer uitrekenen). Om 80% power te hebben om zo'n SNP significante te vinden als je 200,000 SNPs toets, dan heb je 
 
-$N_{\rm{per\, groep}} = \frac{(5.16+0.84)^2 * (0.10*(1-0.10)+0.25*(1-0.25))} {(0.10-0.25)^2} = 444$
+$`N_{\rm{per\, groep}} = \frac{(5.16+0.84)^2 * (0.10*(1-0.10)+0.25*(1-0.25))} {(0.10-0.25)^2} = 444`$
 
 patiënten met slechte en 444 patienten met goede nier functie nodig. 
 
-Overigens zien we zelden zulke sterke associaties bij SNPs, meestal zijn de [odds ratio's](Associatiematen-2x2-tabel#odds-ratio) 1.1 of 1.2 of zoiets en dan toets je $p_1$=0.10 versus $p_2$=0.11 of 0.12 en zul je zien dat je heel erg veel patienten nodig hebt.
+Overigens zien we zelden zulke sterke associaties bij SNPs, meestal zijn de [odds ratio's](Associatiematen-2x2-tabel#odds-ratio) 1.1 of 1.2 of zoiets en dan toets je $`p_1`$=0.10 versus $`p_2`$=0.11 of 0.12 en zul je zien dat je heel erg veel patienten nodig hebt.
 
 ### Hoeveel patiënten heb ik nodig om een predictiemodel te bouwen?
 

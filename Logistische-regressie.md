@@ -38,9 +38,9 @@ In tegenstelling tot bij [lineaire regressie](Lineaire-regressie) gelden bij log
 
 In een logistisch regressiemodel wordt niet de dichotome uitkomst zelf gemodelleerd, maar de kans op die uitkomst. Omdat een kans loopt van minimum 0 tot maximaal 1 en bij lineaire regressie de uitkomstvariabele continu moet zijn, kunnen we de kans niet rechtstreeks als uitkomstvariabele gebruiken. We kunnen wel gebruik maken van de relatieve kans: de [odds](https://nl.wikipedia.org/wiki/Odds). Immers, de odds kan gezien worden als een continue variabele die loopt van 0 tot oneindig. Vervolgens moet er statistisch nog iets aanvullends worden gedaan. De odds loopt van 0 tot oneindig, waarden onder de 0 zijn niet mogelijk. Als uitkomstvariabele wordt daarom niet de odds gebruikt, maar de natuurlijke logaritme van de odds. Deze ln(odds), ook wel logit genoemd, kan alle waarden tussen min oneindig en oneindig aannemen. In de logistische regressievergelijking
 
-> $\ln(odds)=a+b_1X_1+b_2X_2+\cdots+b_kX_k$ 
+> $`\ln(odds)=a+b_1X_1+b_2X_2+\cdots+b_kX_k`$ 
 
-is de natuurlijke logaritme van de odds de uitkomstvariabele, is $a$ de constante, zijn $X_i,  (i = 1,2, .., k)$ de verklarende variabelen of covariaten, en vormen $b_1, b_2, \ldots b_k$ de logistische regressiecoëfficiënten.
+is de natuurlijke logaritme van de odds de uitkomstvariabele, is $a$ de constante, zijn $`X_i,  (i = 1,2, .., k)`$ de verklarende variabelen of covariaten, en vormen $`b_1, b_2, \ldots b_k`$ de logistische regressiecoëfficiënten.
 
 ## Hoe interpreteer ik mijn SPSS output bij gebruik van een enkelvoudig logistisch model?
 
@@ -77,7 +77,7 @@ In een case-control onderzoek wordt bij 100 patiënten en 100 controlepersonen d
 
 De odds ratio (OR) voor roken in vergelijking tot niet-roken op het krijgen van een hartinfarct kan op de volgende manier berekend worden:
 
-> $OR = \frac{a/b}{c/d}=\frac{a*d}{b*c} = \frac{39*86}{14*61} = 3,93.$ 
+> $`OR = \frac{a/b}{c/d}=\frac{a*d}{b*c} = \frac{39*86}{14*61} = 3,93.`$ 
 
 Het 95% [betrouwbaarheidsinterval](Betrouwbaarheidsinterval) loopt van 1,70 tot 7,86. Er is een significante associatie, want de waarde van de nulhypothese (er is geen associatie: OR = 1) ligt buiten het betrouwbaarheidsinterval.
 

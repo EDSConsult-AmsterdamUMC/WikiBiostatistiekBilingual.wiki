@@ -40,9 +40,9 @@ Unlike [linear regression](Linear-regression-EN), logistic regression does not r
 
 In a logistic regression model it is not the dichotomous outcome itself that is modeled, but the probability of that outcome. Because a probability ranges from a minimum of 0 to a maximum of 1, and in linear regression the outcome variable must be continuous, we cannot use the probability directly as the outcome variable. We can, however, make use of the relative probability: the [odds](https://en.wikipedia.org/wiki/Odds). After all, the odds can be regarded as a continuous variable ranging from 0 to infinity. Statistically, one further step is still needed. The odds range from 0 to infinity; values below 0 are not possible. The outcome variable used is therefore not the odds itself, but the natural logarithm of the odds. This ln(odds), also called the logit, can take on any value between minus infinity and infinity. In the logistic regression equation
 
-> $\ln(odds)=a+b_1X_1+b_2X_2+\cdots+b_kX_k$
+> $`\ln(odds)=a+b_1X_1+b_2X_2+\cdots+b_kX_k`$
 
-the natural logarithm of the odds is the outcome variable, $a$ is the constant, $X_i,  (i = 1,2, .., k)$ are the explanatory variables or covariates, and $b_1, b_2, \ldots b_k$ form the logistic regression coefficients.
+the natural logarithm of the odds is the outcome variable, $a$ is the constant, $`X_i,  (i = 1,2, .., k)`$ are the explanatory variables or covariates, and $`b_1, b_2, \ldots b_k`$ form the logistic regression coefficients.
 
 ## How do I interpret my SPSS output when using a simple (univariable) logistic model?
 
@@ -79,7 +79,7 @@ In a case-control study, the relationship between smoking and having a myocardia
 
 The odds ratio (OR) for smoking compared to not smoking with respect to having a myocardial infarction can be calculated as follows:
 
-> $OR = \frac{a/b}{c/d}=\frac{a*d}{b*c} = \frac{39*86}{14*61} = 3.93.$
+> $`OR = \frac{a/b}{c/d}=\frac{a*d}{b*c} = \frac{39*86}{14*61} = 3.93.`$
 
 The 95% [confidence interval](Confidence-interval-EN) ranges from 1.70 to 7.86. There is a significant association, because the value corresponding to the null hypothesis (no association: OR = 1) lies outside the confidence interval.
 

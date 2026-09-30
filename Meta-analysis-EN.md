@@ -38,13 +38,13 @@ You can perform this analysis in [R](Statistical-software-EN) using the *metapro
 
 *For a review, I want to describe the mean and standard deviation of the entire study population for an overview of the included articles. However, the articles often report a separate mean and standard deviation for the treatment group and for the control group. How can I use these to calculate a mean and standard deviation for the entire study population?*
 
-Suppose we call the mean and standard deviation of the control group $m_1$ and $s_1$, and the mean and standard deviation of the treatment group $m_2$ and $s_2$. Say the control group contains $n_1$ patients and the treatment group $n_2$. The mean of the two groups combined $m$ is then simply a weighted average of the two means:
+Suppose we call the mean and standard deviation of the control group $`m_1`$ and $`s_1`$, and the mean and standard deviation of the treatment group $`m_2`$ and $`s_2`$. Say the control group contains $`n_1`$ patients and the treatment group $`n_2`$. The mean of the two groups combined $m$ is then simply a weighted average of the two means:
 
-$m = \frac{(n_1*m_1+n_2*m_2)}{(n_1+n_2)}$
+$`m = \frac{(n_1*m_1+n_2*m_2)}{(n_1+n_2)}`$
 
-Calculating the pooled standard deviation requires more. You can use the following formulas for this. It is important to know here that the variance equals the standard deviation squared, i.e. $\operatorname{Var}_{1}=s_{1}^{2}$ and $\operatorname{Var}_{2}=s_{2}^{2}$. Then
+Calculating the pooled standard deviation requires more. You can use the following formulas for this. It is important to know here that the variance equals the standard deviation squared, i.e. $`\operatorname{Var}_{1}=s_{1}^{2}`$ and $`\operatorname{Var}_{2}=s_{2}^{2}`$. Then
 
-$\operatorname{Var} = \frac{(n_{1}*\operatorname{Var}_{1}+n_{2}*\operatorname{Var}_{2}+n_{1}*(m_{1}-m)^{2}+n_{2}*(m_{2}-m)^{2})}{(n_{1}+n_{2})}$
+$`\operatorname{Var} = \frac{(n_{1}*\operatorname{Var}_{1}+n_{2}*\operatorname{Var}_{2}+n_{1}*(m_{1}-m)^{2}+n_{2}*(m_{2}-m)^{2})}{(n_{1}+n_{2})}`$
 
 Finally, you can obtain the standard deviation of both groups combined, $s$, by taking the square root: $s = \sqrt{\operatorname{Var}}$.
 
