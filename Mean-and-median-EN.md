@@ -84,7 +84,7 @@ In practical terms, it is best to report the median and range or interquartile r
 ## References
 
 <ol>
-<li><a id="ref-razali2011"></a>Razali NM, Yap BW. Power comparisons of Shapiro-Wilk, Kolmogorov-Smirnov, Lilliefors and Anderson-Darling tests. Journal of Statistical Modeling and Analytics Vol 2.1 (2011): 21-33. <em>(The original link, <code>http://www.instatmy.org.my/downloads/e-jurnal%202/3.pdf</code>, no longer works.)</em></li>
+<li><a id="ref-razali2011"></a>Razali NM, Yap BW. Power comparisons of Shapiro-Wilk, Kolmogorov-Smirnov, Lilliefors and Anderson-Darling tests. Journal of Statistical Modeling and Analytics Vol 2.1 (2011): 21-33. <a href="https://www.nrc.gov/docs/ml1714/ml17143a100.pdf">link</a></li>
 </ol>
 
 ## Additional resources
