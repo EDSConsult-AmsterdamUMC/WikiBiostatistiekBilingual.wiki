@@ -11,141 +11,89 @@ Bent u ingelogd onder een account, klik dan op **'bewerken'** om te kunnen schri
 
 ## Lay-out codes
 
-Hieronder een "cheatsheet" met daarin veel voorkomende layout trucs. Overgenomen van [ECGpedia](http://nl.ecgpedia.org/wiki/Hoofdpagina).
+Hieronder een overzicht van veelgebruikte opmaakcodes. Deze wiki gebruikt Markdown; een volledige uitleg vind je in de [Markdown-handleiding van GitHub](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) (Engels).
 
 <table>
 <tr>
-  <td colspan="3" align="center" style="background:#cee0f2; text-align:center;"><h2 style="margin:.5em; margin-top:.1em; margin-bottom:.1em; border-bottom:0; font-weight:bold;">Cheatsheet</h2></td>
+  <td width="25%"><strong>Omschrijving</strong></td>
+  <td><strong>Je typt</strong></td>
+  <td width="30%"><strong>Resultaat</strong></td>
 </tr>
 <tr>
-  <td width="25%" style="background:#cee0f2; padding:0.3em; text-align:center;"><strong>Description</strong></td>
-  <td style="background:#cee0f2; padding:0.3em; text-align:center;"><strong>You type</strong></td>
-  <td width="25%" style="background:#cee0f2; padding:0.3em; text-align:center;"><strong>You get</strong></td>
+  <td colspan="3" style="background:#E6F2FF; text-align:center;"><strong>Overal toepasbaar</strong></td>
 </tr>
 <tr>
-  <td colspan="3" style="background:#E6F2FF; padding: 0.2em; font-family: sans-serif; font-size: 0.9em; text-align:center;">Applies anywhere</td>
+  <td>Cursief</td>
+  <td><code>*cursief*</code></td>
+  <td><em>cursief</em></td>
 </tr>
 <tr>
-  <td><a href="https://en.wikipedia.org/wiki/How_to_edit_a_page#Character_formatting">Italicise text</a></td>
-  <td><!--2ND COLUMN-->
-<tt><code>''italic''</code></tt></td>
-  <td><!--3RD COLUMN-->
-<em>italic</em></td>
+  <td>Vet</td>
+  <td><code>**vet**</code></td>
+  <td><strong>vet</strong></td>
 </tr>
 <tr>
-  <td colspan="3" style="border-top:1px solid #cee0f2;"></td>
+  <td>Vet en cursief</td>
+  <td><code>***vet en cursief***</code></td>
+  <td><strong><em>vet en cursief</em></strong></td>
 </tr>
 <tr>
-  <td><a href="https://en.wikipedia.org/wiki/How_to_edit_a_page#Character_formatting">Bold text</a></td>
-  <td><tt><code>'''bold'''</code></tt></td>
-  <td><strong>bold</strong></td>
+  <td>Link naar een andere pagina op deze wiki</td>
+  <td><code>[T-toets](T-toets)</code></td>
+  <td><a href="T-toets">T-toets</a></td>
 </tr>
 <tr>
-  <td colspan="3" style="border-top:1px solid #cee0f2;"></td>
+  <td>Link naar een kopje op een pagina</td>
+  <td><code>[Wanneer gebruik ik de ongepaarde t-toets?](T-toets#wanneer-gebruik-ik-de-ongepaarde-t-toets)</code></td>
+  <td><a href="T-toets#wanneer-gebruik-ik-de-ongepaarde-t-toets">Wanneer gebruik ik de ongepaarde t-toets?</a></td>
 </tr>
 <tr>
-  <td><a href="https://en.wikipedia.org/wiki/How_to_edit_a_page#Character_formatting">Bold and italic</a></td>
-  <td><tt><code>'''''bold &amp; italic'''''</code></tt></td>
-  <td><strong><em>bold & italic</em></strong></td>
+  <td>Externe link (naar andere websites)</td>
+  <td><code>[weergavetekst](https://www.example.org)<br />&lt;https://www.example.org&gt;</code></td>
+  <td><a href="https://www.example.org">weergavetekst</a><br /><a href="https://www.example.org">https://www.example.org</a></td>
 </tr>
 <tr>
-  <td colspan="3" style="border-top:1px solid #cee0f2;"></td>
+  <td>Afbeelding (bestand eerst aan de wiki toevoegen)</td>
+  <td><code>![omschrijving](Afbeelding.png)</code></td>
+  <td>toont de afbeelding <em>Afbeelding.png</em></td>
 </tr>
 <tr>
-  <td><a href="https://en.wikipedia.org/wiki/How_to_edit_a_page#Links_and_URLs">Internal link</a><br />
-(within Wikipedia)</td>
-  <td><tt><code>[[Name of page]]</code></tt><br />
-<tt><code>[[Name of page|display text]]</code></tt><br /></td>
-  <td><a href="Name-of-page">Name of page</a><br />
-<a href="Name-of-page">display text</a><br /></td>
+  <td>Formule</td>
+  <td><code>$a^2 + b^2 = c^2$</code></td>
+  <td>a<sup>2</sup> + b<sup>2</sup> = c<sup>2</sup></td>
 </tr>
 <tr>
-  <td colspan="3" style="border-top:1px solid #cee0f2;"></td>
+  <td colspan="3" style="background:#E6F2FF; text-align:center;"><strong>Alleen aan het begin van een regel</strong></td>
 </tr>
 <tr>
-  <td><a href="https://en.wikipedia.org/wiki/How_to_edit_a_page#Links_and_URLs">Redirect to another page</a></td>
-  <td><tt><code>#REDIRECT [[Target page]]</code></tt></td>
-  <td><a href="Target-page">Target page</a></td>
+  <td>Kopjes</td>
+  <td><code>## Niveau 1<br />### Niveau 2<br />#### Niveau 3</code></td>
+  <td>kopjes van niveau 1, 2 en 3 (de paginatitel zelf is <code># Titel</code>)</td>
 </tr>
 <tr>
-  <td colspan="3" style="border-top:1px solid #cee0f2;"></td>
+  <td>Opsomming</td>
+  <td><code>- Een<br />- Twee<br />&nbsp;&nbsp;- Twee punt een<br />- Drie</code></td>
+  <td><ul><li>Een</li><li>Twee<ul><li>Twee punt een</li></ul></li><li>Drie</li></ul></td>
 </tr>
 <tr>
-  <td><a href="https://en.wikipedia.org/wiki/How_to_edit_a_page#Links_and_URLs">External link</a><br />
-(to other websites)</td>
-  <td><tt><code>[http://www.example.org]</code></tt><br />
-<tt><code>[http://www.example.org display text]</code></tt><br />
-<tt><code>http://www.example.org</code></tt></td>
-  <td><a href="http://www.example.org">http://www.example.org</a><br />
-<a href="http://www.example.org">display text</a><br />
-http://www.example.org</td>
+  <td>Genummerde lijst</td>
+  <td><code>1. Een<br />2. Twee<br />&nbsp;&nbsp;&nbsp;1. Twee punt een<br />3. Drie</code></td>
+  <td><ol><li>Een</li><li>Twee<ol><li>Twee punt een</li></ol></li><li>Drie</li></ol></td>
 </tr>
 <tr>
-  <td colspan="3" style="border-top:1px solid #cee0f2;"></td>
+  <td>Citaat</td>
+  <td><code>&gt; tekst</code></td>
+  <td><blockquote>tekst</blockquote></td>
 </tr>
 <tr>
-  <td>Sign your posts <br />
-on talk pages</td>
-  <td><tt><code>~~~~</code></tt></td>
-  <td>Your username <em>(tijdstip)</em>, <br />
-<em>(dag) (maand) (jaar)</em> (UTC)</td>
+  <td>Tabel</td>
+  <td><code>| Kop 1 | Kop 2 |<br />| --- | --- |<br />| cel | cel |</code></td>
+  <td><table><tr><th>Kop 1</th><th>Kop 2</th></tr><tr><td>cel</td><td>cel</td></tr></table></td>
 </tr>
 <tr>
-  <td colspan="3" style="background:#E6F2FF; padding: 0.2em; font-family: sans-serif; font-size: 0.9em; text-align:center;">Applies only at the beginning of the line</td>
-</tr>
-<tr>
-  <td>Headings<br />
-<span style="font-size:0.9em;"><em>A Table of Contents will automatically be generated when four headings are added to an article.</em></span></td>
-  <td><tt><code>== Level 1 ==</code></tt><br />
-<tt><code>=== Level 2 ===</code></tt><br />
-<tt><code>==== Level 3 ====</code></tt><br />
-<tt><code>===== Level 4 =====</code></tt><br />
-<tt><code>====== Level 5 ======</code></tt></td>
-  <td><h2>Level 1</h2><h3>Level 2</h3><h4>Level 3</h4><h5>Level 4</h5><h6>Level 5</h6></td>
-</tr>
-<tr>
-  <td colspan="3" style="border-top:1px solid #cee0f2;"></td>
-</tr>
-<tr>
-  <td></td>
-  <td><tt>* One</tt><br />
-<tt>* Two</tt><br />
-<tt>** Two point one</tt><br />
-<tt>* Three</tt></td>
-  <td><ul>
-<li>One</li>
-<li>Two</li>
-<ul>
-<li>Two point one</li>
-</ul>
-<li>Three</li>
-</ul></td>
-</tr>
-<tr>
-  <td colspan="3" style="border-top:1px solid #cee0f2;"></td>
-</tr>
-<tr>
-  <td><a href="https://en.wikipedia.org/wiki/Help:List">Numbered list</a></td>
-  <td><tt># One</tt><br />
-<tt># Two</tt><br />
-<tt>## Two point one</tt><br />
-<tt># Three</tt></td>
-  <td><ol>
-<li>One</li>
-<li>Two</li>
-<ol>
-<li>Two point one</li>
-</ol>
-<li>Three</li>
-</ol></td>
-</tr>
-<tr>
-  <td colspan="3" style="border-top:1px solid #cee0f2;">&nbsp;</td>
-</tr>
-<tr>
-  <td></td>
-  <td></td>
-  <td></td>
+  <td>Nieuwe alinea</td>
+  <td><code>regel 1<br /><br />regel 2</code></td>
+  <td>een lege regel begint een nieuwe alinea</td>
 </tr>
 </table>
 
