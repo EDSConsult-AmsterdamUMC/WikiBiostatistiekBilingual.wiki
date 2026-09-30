@@ -3,19 +3,11 @@
 Read this page in [English](Contributing-EN).
 
 
-## Inhoud
-
-- [Lay-out codes](#lay-out-codes)
-  - [Level 2](#level-2)
-    - [Level 3](#level-3)
-      - [Level 4](#level-4)
-
-__NOTOC__ 
 Deze [wiki biostatistiek](About) is gebaseerd op [Mediawiki](http://www.mediawiki.org), dezelfde software die gebruikt wordt door de [Wikipedia](http://www.wikipedia.org) encyclopedia. 
 
 Iedereen is welkom om deze website te verbeteren. Hiervoor is wel een gebruikersaccount nodig. Heeft u opmerkingen over of wilt u meeschrijven aan de wiki biostatistiek? Mail dan naar edsconsult@amsterdamumc.nl. 
 
-Bent u ingelogd onder een account, klik dan op **'bewerken**' om te kunnen schrijven. U belandt in een bewerkingsscherm van de pagina waar u zich dan bevindt. Lees deze [handleiding](http://nl.wikipedia.org/wiki/Help:Uitleg) en onderstaande codes om te leren hoe u de leesbaarheid van uw aanpassingen kan vergroten. Alle aanpassingen zijn direct voor iedereen zichtbaar nadat u op 'pagina opslaan' heeft geklikt. Aanpassingen worden gemodereerd door een statisticus. Lees over het [auteurschap](Auteurschap) op onze site.
+Bent u ingelogd onder een account, klik dan op **'bewerken'** om te kunnen schrijven. U belandt in een bewerkingsscherm van de pagina waar u zich dan bevindt. Lees deze [handleiding](http://nl.wikipedia.org/wiki/Help:Uitleg) en onderstaande codes om te leren hoe u de leesbaarheid van uw aanpassingen kan vergroten. Alle aanpassingen zijn direct voor iedereen zichtbaar nadat u op 'pagina opslaan' heeft geklikt. Aanpassingen worden gemodereerd door een statisticus. Lees over het [auteurschap](Auteurschap) op onze site.
 
 ## Lay-out codes
 
@@ -36,7 +28,7 @@ Hieronder een "cheatsheet" met daarin veel voorkomende layout trucs. Overgenomen
 <tr>
   <td><a href="https://en.wikipedia.org/wiki/How_to_edit_a_page#Character_formatting">Italicise text</a></td>
   <td><!--2ND COLUMN-->
-<tt><code><em>italic</em></code></tt></td>
+<tt><code>''italic''</code></tt></td>
   <td><!--3RD COLUMN-->
 <em>italic</em></td>
 </tr>
@@ -45,7 +37,7 @@ Hieronder een "cheatsheet" met daarin veel voorkomende layout trucs. Overgenomen
 </tr>
 <tr>
   <td><a href="https://en.wikipedia.org/wiki/How_to_edit_a_page#Character_formatting">Bold text</a></td>
-  <td><tt><code><strong>bold</strong></code></tt></td>
+  <td><tt><code>'''bold'''</code></tt></td>
   <td><strong>bold</strong></td>
 </tr>
 <tr>
@@ -53,17 +45,17 @@ Hieronder een "cheatsheet" met daarin veel voorkomende layout trucs. Overgenomen
 </tr>
 <tr>
   <td><a href="https://en.wikipedia.org/wiki/How_to_edit_a_page#Character_formatting">Bold and italic</a></td>
-  <td><tt><code><strong><em>bold & italic</em></strong></code></tt></td>
+  <td><tt><code>'''''bold &amp; italic'''''</code></tt></td>
   <td><strong><em>bold & italic</em></strong></td>
 </tr>
 <tr>
   <td colspan="3" style="border-top:1px solid #cee0f2;"></td>
 </tr>
 <tr>
-  <td>|<a href="https://en.wikipedia.org/wiki/How_to_edit_a_page#Links_and_URLs">Internal link</a><br />
+  <td><a href="https://en.wikipedia.org/wiki/How_to_edit_a_page#Links_and_URLs">Internal link</a><br />
 (within Wikipedia)</td>
-  <td><tt><code><a href="Name-of-page">Name of page</a></code></tt><br />
-<tt><code><a href="Name-of-page">display text</a></code></tt><br /></td>
+  <td><tt><code>[[Name of page]]</code></tt><br />
+<tt><code>[[Name of page|display text]]</code></tt><br /></td>
   <td><a href="Name-of-page">Name of page</a><br />
 <a href="Name-of-page">display text</a><br /></td>
 </tr>
@@ -72,7 +64,7 @@ Hieronder een "cheatsheet" met daarin veel voorkomende layout trucs. Overgenomen
 </tr>
 <tr>
   <td><a href="https://en.wikipedia.org/wiki/How_to_edit_a_page#Links_and_URLs">Redirect to another page</a></td>
-  <td><tt><code>#REDIRECT <a href="Target-page">Target page</a></code></tt></td>
+  <td><tt><code>#REDIRECT [[Target page]]</code></tt></td>
   <td><a href="Target-page">Target page</a></td>
 </tr>
 <tr>
@@ -81,8 +73,8 @@ Hieronder een "cheatsheet" met daarin veel voorkomende layout trucs. Overgenomen
 <tr>
   <td><a href="https://en.wikipedia.org/wiki/How_to_edit_a_page#Links_and_URLs">External link</a><br />
 (to other websites)</td>
-  <td><tt><code><a href="http://www.example.org">http://www.example.org</a></code></tt><br />
-<tt><code><a href="http://www.example.org">display text</a></code></tt><br />
+  <td><tt><code>[http://www.example.org]</code></tt><br />
+<tt><code>[http://www.example.org display text]</code></tt><br />
 <tt><code>http://www.example.org</code></tt></td>
   <td><a href="http://www.example.org">http://www.example.org</a><br />
 <a href="http://www.example.org">display text</a><br />
@@ -95,10 +87,8 @@ http://www.example.org</td>
   <td>Sign your posts <br />
 on talk pages</td>
   <td><tt><code>~~~~</code></tt></td>
-  <td>Your username *(tijdstip)*, <br />
-<ul>
-<li>(dag)* *(maand)* *(jaar)* (UTC)</li>
-</ul></td>
+  <td>Your username <em>(tijdstip)</em>, <br />
+<em>(dag) (maand) (jaar)</em> (UTC)</td>
 </tr>
 <tr>
   <td colspan="3" style="background:#E6F2FF; padding: 0.2em; font-family: sans-serif; font-size: 0.9em; text-align:center;">Applies only at the beginning of the line</td>
@@ -111,15 +101,7 @@ on talk pages</td>
 <tt><code>==== Level 3 ====</code></tt><br />
 <tt><code>===== Level 4 =====</code></tt><br />
 <tt><code>====== Level 5 ======</code></tt></td>
-  <td>== Level 1 ==
-
-### Level 2
-
-#### Level 3
-
-##### Level 4
-
-====== Level 5 ======</td>
+  <td><h2>Level 1</h2><h3>Level 2</h3><h4>Level 3</h4><h5>Level 4</h5><h6>Level 5</h6></td>
 </tr>
 <tr>
   <td colspan="3" style="border-top:1px solid #cee0f2;"></td>

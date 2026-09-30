@@ -60,9 +60,9 @@ Wat wel gebruikt wordt bij zulk soort settings is het toepassen van een factor-c
 # Referenties
 
 <ol>
-<li><a id="ref-Ruijter2006"></a>Ruijter JM et al.. Factor correction as a tool to eliminate between-session variation in replicate experiments: application to molecular biology and retrovirology. Retrovirology. 2006;3:2 <a href="https://pubmed.ncbi.nlm.nih.gov/16398936/">PMID: 16398936</a></li>
-<li><a id="ref-Gueorguieva2004"></a>Gueorguieva R et al.. Move over ANOVA: progress in analyzing repeated-measures data and its reflection in papers published in the Archives of General Psychiatry. Arch Gen Psychiatry. 2004;61(3):310-7 <a href="https://pubmed.ncbi.nlm.nih.gov/14993119/">PMID: 14993119</a></li>
-<li><a id="ref-West2009"></a>West BT. Analyzing longitudinal data with the linear mixed models procedure in SPSS. Eval Health Prof. 2009;32(3):207-28 <a href="https://pubmed.ncbi.nlm.nih.gov/19679634/">PMID: 19679634</a></li>
+<li><a id="ref-Ruijter2006"></a>Ruijter JM, Thygesen HH, Schoneveld OJ, Das AT, Berkhout B, and Lamers WH. <em>Factor correction as a tool to eliminate between-session variation in replicate experiments: application to molecular biology and retrovirology.</em> Retrovirology. 2006 Jan 6;3:2. <a href="https://doi.org/10.1186/1742-4690-3-2">DOI: 10.1186/1742-4690-3-2</a> | <a href="https://pubmed.ncbi.nlm.nih.gov/16398936/">PMID: 16398936</a></li>
+<li><a id="ref-Gueorguieva2004"></a>Gueorguieva R and Krystal JH. <em>Move over ANOVA: progress in analyzing repeated-measures data and its reflection in papers published in the Archives of General Psychiatry.</em> Arch Gen Psychiatry. 2004 Mar;61(3):310-7. <a href="https://doi.org/10.1001/archpsyc.61.3.310">DOI: 10.1001/archpsyc.61.3.310</a> | <a href="https://pubmed.ncbi.nlm.nih.gov/14993119/">PMID: 14993119</a></li>
+<li><a id="ref-West2009"></a>West BT. <em>Analyzing longitudinal data with the linear mixed models procedure in SPSS.</em> Eval Health Prof. 2009 Sep;32(3):207-28. <a href="https://doi.org/10.1177/0163278709338554">DOI: 10.1177/0163278709338554</a> | <a href="https://pubmed.ncbi.nlm.nih.gov/19679634/">PMID: 19679634</a></li>
 </ol>
 
 # Aanvullende bronnen

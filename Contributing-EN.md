@@ -5,19 +5,11 @@ Deze pagina lezen in het [Nederlands](Meeschrijven).
 > *This page was translated from the [Dutch-language original](Meeschrijven) using AI and has not been fully reviewed. Where the two differ, the Dutch version takes precedence.*
 
 
-## Contents
-
-- [Layout codes](#layout-codes)
-  - [Level 2](#level-2)
-    - [Level 3](#level-3)
-      - [Level 4](#level-4)
-
-__NOTOC__
 This [biostatistics wiki](About-EN) is based on [Mediawiki](http://www.mediawiki.org), the same software used by the [Wikipedia](http://www.wikipedia.org) encyclopedia.
 
 Everyone is welcome to improve this website. A user account is required for this. Do you have comments about, or would you like to contribute to, the biostatistics wiki? Then email edsconsult@amsterdamumc.nl.
 
-If you are logged in with an account, click on **'edit**' to be able to write. You will land on an editing screen for the page you are currently on. Read this [guide](https://en.wikipedia.org/wiki/Help:Introduction) and the codes below to learn how to improve the readability of your changes. All changes are immediately visible to everyone after you click 'save page'. Changes are moderated by a statistician. Read about [authorship](Authorship-EN) on our site.
+If you are logged in with an account, click on **'edit'** to be able to write. You will land on an editing screen for the page you are currently on. Read this [guide](https://en.wikipedia.org/wiki/Help:Introduction) and the codes below to learn how to improve the readability of your changes. All changes are immediately visible to everyone after you click 'save page'. Changes are moderated by a statistician. Read about [authorship](Authorship-EN) on our site.
 
 ## Layout codes
 
@@ -38,7 +30,7 @@ Below is a "cheatsheet" containing commonly used layout tricks. Adapted from [EC
 <tr>
   <td><a href="https://en.wikipedia.org/wiki/How_to_edit_a_page#Character_formatting">Italicise text</a></td>
   <td><!--2ND COLUMN-->
-<tt><code><em>italic</em></code></tt></td>
+<tt><code>''italic''</code></tt></td>
   <td><!--3RD COLUMN-->
 <em>italic</em></td>
 </tr>
@@ -47,7 +39,7 @@ Below is a "cheatsheet" containing commonly used layout tricks. Adapted from [EC
 </tr>
 <tr>
   <td><a href="https://en.wikipedia.org/wiki/How_to_edit_a_page#Character_formatting">Bold text</a></td>
-  <td><tt><code><strong>bold</strong></code></tt></td>
+  <td><tt><code>'''bold'''</code></tt></td>
   <td><strong>bold</strong></td>
 </tr>
 <tr>
@@ -55,17 +47,17 @@ Below is a "cheatsheet" containing commonly used layout tricks. Adapted from [EC
 </tr>
 <tr>
   <td><a href="https://en.wikipedia.org/wiki/How_to_edit_a_page#Character_formatting">Bold and italic</a></td>
-  <td><tt><code><strong><em>bold & italic</em></strong></code></tt></td>
+  <td><tt><code>'''''bold &amp; italic'''''</code></tt></td>
   <td><strong><em>bold & italic</em></strong></td>
 </tr>
 <tr>
   <td colspan="3" style="border-top:1px solid #cee0f2;"></td>
 </tr>
 <tr>
-  <td>|<a href="https://en.wikipedia.org/wiki/How_to_edit_a_page#Links_and_URLs">Internal link</a><br />
+  <td><a href="https://en.wikipedia.org/wiki/How_to_edit_a_page#Links_and_URLs">Internal link</a><br />
 (within this wiki)</td>
-  <td><tt><code><a href="Name-of-page-EN">Name of page</a></code></tt><br />
-<tt><code><a href="Name-of-page-EN">display text</a></code></tt><br /></td>
+  <td><tt><code>[[Name of page]]</code></tt><br />
+<tt><code>[[Name of page|display text]]</code></tt><br /></td>
   <td><a href="Name-of-page-EN">Name of page</a><br />
 <a href="Name-of-page-EN">display text</a><br /></td>
 </tr>
@@ -74,7 +66,7 @@ Below is a "cheatsheet" containing commonly used layout tricks. Adapted from [EC
 </tr>
 <tr>
   <td><a href="https://en.wikipedia.org/wiki/How_to_edit_a_page#Links_and_URLs">Redirect to another page</a></td>
-  <td><tt><code>#REDIRECT <a href="Target-page-EN">Target page</a></code></tt></td>
+  <td><tt><code>#REDIRECT [[Target page]]</code></tt></td>
   <td><a href="Target-page-EN">Target page</a></td>
 </tr>
 <tr>
@@ -83,8 +75,8 @@ Below is a "cheatsheet" containing commonly used layout tricks. Adapted from [EC
 <tr>
   <td><a href="https://en.wikipedia.org/wiki/How_to_edit_a_page#Links_and_URLs">External link</a><br />
 (to other websites)</td>
-  <td><tt><code><a href="http://www.example.org">http://www.example.org</a></code></tt><br />
-<tt><code><a href="http://www.example.org">display text</a></code></tt><br />
+  <td><tt><code>[http://www.example.org]</code></tt><br />
+<tt><code>[http://www.example.org display text]</code></tt><br />
 <tt><code>http://www.example.org</code></tt></td>
   <td><a href="http://www.example.org">http://www.example.org</a><br />
 <a href="http://www.example.org">display text</a><br />
@@ -97,10 +89,8 @@ http://www.example.org</td>
   <td>Sign your posts <br />
 on talk pages</td>
   <td><tt><code>~~~~</code></tt></td>
-  <td>Your username *(time)*, <br />
-<ul>
-<li>(day)* *(month)* *(year)* (UTC)</li>
-</ul></td>
+  <td>Your username <em>(time)</em>, <br />
+<em>(day) (month) (year)</em> (UTC)</td>
 </tr>
 <tr>
   <td colspan="3" style="background:#E6F2FF; padding: 0.2em; font-family: sans-serif; font-size: 0.9em; text-align:center;">Applies only at the beginning of the line</td>
@@ -113,15 +103,7 @@ on talk pages</td>
 <tt><code>==== Level 3 ====</code></tt><br />
 <tt><code>===== Level 4 =====</code></tt><br />
 <tt><code>====== Level 5 ======</code></tt></td>
-  <td>== Level 1 ==
-
-### Level 2
-
-#### Level 3
-
-##### Level 4
-
-====== Level 5 ======</td>
+  <td><h2>Level 1</h2><h3>Level 2</h3><h4>Level 3</h4><h5>Level 4</h5><h6>Level 5</h6></td>
 </tr>
 <tr>
   <td colspan="3" style="border-top:1px solid #cee0f2;"></td>

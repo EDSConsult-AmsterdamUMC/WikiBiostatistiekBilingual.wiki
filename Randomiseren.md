@@ -123,7 +123,7 @@ Let op: wanneer er gestratificeerd gerandomiseerd wordt, dan moet ook de analyse
 
 Met minimisatie wordt ook gestreefd naar een gelijke verdeling van patiënten en hun prognostische factoren onder de studiearmen. Het verschil met gestratificeerde blok randomisatie is dat er bij minimisatie geen strata (subgroepen) vooraf worden gedefinieerd van waaruit gerandomiseerd wordt. De minimisatie methode beoordeelt alvorens een nieuwe patiënt wordt gerandomiseerd hoe zijn of haar verdeling van de prognostische factoren is bij de tot dan toe gerandomiseerde patiënten. Als deze verdeling in balans is wordt de patiënt gewoon (kop of munt) gerandomiseerd. Als er een onbalans bestaat zal de trekking bewust worden beïnvloed ten gunste van de groep die de onbalans doet verminderen.
 
-*Voorbeeld van een randomisatie met de minimisatie methode. *<br/>
+*Voorbeeld van een randomisatie met de minimisatie methode.*<br/>
 <table>
 <tr>
   <td width="200" colspan="3">Overzicht eerder gerandomiseerde patiënten</td>

@@ -73,9 +73,9 @@ For this kind of 'univariable preselection', it is methodologically preferable n
 
 ## When is it necessary to include age and sex as covariates in my analyses?
 
-*Among other things, I am performing an [independent sample t-test](T-test-EN#unpaired-t-test) to examine the difference in a dependent variable (continuous) between two groups, and [Pearson Chi-square analyses](Chi-square-test-EN) to examine the difference in a dependent variable (dichotomous) between two groups. 
+*Among other things, I am performing an [independent sample t-test](T-test-EN#unpaired-t-test) to examine the difference in a dependent variable (continuous) between two groups, and [Pearson Chi-square analyses](Chi-square-test-EN) to examine the difference in a dependent variable (dichotomous) between two groups.* 
  
-I did check whether the two groups differ significantly in terms of age and sex. This is not the case, and for this reason I did not include age and sex in my further analyses. Is this sufficiently justified, or should you also look at the relationship between sex/age and the dependent variable?* 
+*I did check whether the two groups differ significantly in terms of age and sex. This is not the case, and for this reason I did not include age and sex in my further analyses. Is this sufficiently justified, or should you also look at the relationship between sex/age and the dependent variable?* 
 
 The principles for inclusion are as follows:
 1. If there is a difference in age/sex between the two groups & age and sex do have an influence on the outcome, then you must adjust for it, because otherwise it can lead to bias. 
@@ -122,7 +122,7 @@ A likely explanation for your results is that the correlation between age and th
 ## References
 
 <ol>
-<li><a id="ref-Sullivan2004"></a>Sullivan LM et al.. Presentation of multivariate data for clinical use: The Framingham Study risk score functions. Stat Med. 2004;23(10):1631-60 <a href="https://pubmed.ncbi.nlm.nih.gov/15122742/">PMID: 15122742</a></li>
+<li><a id="ref-Sullivan2004"></a>Sullivan LM, Massaro JM, and D'Agostino RB Sr. <em>Presentation of multivariate data for clinical use: The Framingham Study risk score functions.</em> Stat Med. 2004 May 30;23(10):1631-60. <a href="https://doi.org/10.1002/sim.1742">DOI: 10.1002/sim.1742</a> | <a href="https://pubmed.ncbi.nlm.nih.gov/15122742/">PMID: 15122742</a></li>
 <li><a id="ref-Peduzzi1996"></a><a href="http://dx.doi.org/10.1016/S0895-4356(96)00236-3">Peduzzi P, Concato J, Kemper E, Holford TR, Feinstein AR. A simulation study of the number of events per variable in logistic regression analysis. <em>J Clin Epidemiol</em>. 1996 Dec;49(12):1373-9.</a></li>
 <li><a id="ref-Harrel"></a>Regression Modeling Strategies with Applications to Linear Models, Logistic Regression and Survival Analysis. Frank E. Harrell, Jun, Springer-Verlag, New York, 2001. No. of pages: 568. ISBN 0-387-95232-2.</li>
 </ol>

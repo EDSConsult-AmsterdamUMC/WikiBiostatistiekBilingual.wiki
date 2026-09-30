@@ -8,9 +8,9 @@ All [textual contributions](Contributing-EN) on this wiki can be tracked via the
 
 The biostatistics wiki uses different roles:
 
-;Author: The main author of the page. The person who did the writing and made a substantial contribution to the page.
-;Co-author(s): Users who have made important improvements to the page or have checked the page for accuracy.
-;Moderator: All pages of the biostatistics wiki are moderated by a statistician from the [Epidemiology and Data Science (EDS)](https://www.vumc.nl/research/overzicht/epidemiologie-en-data-science-eds.htm) department of [Amsterdam UMC](http://www.amc.nl/). The moderator is responsible for checking changes to the pages and can approve or reject a change. [Editing](Contributing-EN) the pages is restricted to users with login credentials. In this way we try to keep the quality of the pages high. The moderator checks all changes, but incorrect information can never be 100% avoided. See also our [disclaimer](General-disclaimer-EN). In technical terms, the moderator has the user level of 'bureaucrat'.
+**Author:** The main author of the page. The person who did the writing and made a substantial contribution to the page.
+**Co-author(s):** Users who have made important improvements to the page or have checked the page for accuracy.
+**Moderator:** All pages of the biostatistics wiki are moderated by a statistician from the [Epidemiology and Data Science (EDS)](https://www.vumc.nl/research/overzicht/epidemiologie-en-data-science-eds.htm) department of [Amsterdam UMC](http://www.amc.nl/). The moderator is responsible for checking changes to the pages and can approve or reject a change. [Editing](Contributing-EN) the pages is restricted to users with login credentials. In this way we try to keep the quality of the pages high. The moderator checks all changes, but incorrect information can never be 100% avoided. See also our [disclaimer](General-disclaimer-EN). In technical terms, the moderator has the user level of 'bureaucrat'.
 
 ---
 

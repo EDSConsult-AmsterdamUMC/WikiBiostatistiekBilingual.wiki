@@ -134,8 +134,7 @@ See also the [references](Cohen's-kappa-EN#references) to Feinstein, Cicchetti a
 ## Where do I find kappa in SPSS?
 
 For two raters, Cohen's Kappa can be calculated in SPSS as follows. Put the variables (the ratings 
-from the 1st and 2nd rater) in columns next to each other. Then go to Analyze->Descriptive statistics-
->Crosstabs, enter one variable under "rows" and the other under "columns", click on "statistics" and check 
+from the 1st and 2nd rater) in columns next to each other. Then go to Analyze->Descriptive statistics->Crosstabs, enter one variable under "rows" and the other under "columns", click on "statistics" and check 
 "Kappa". Then click continue and OK. The output gives you the cross-tabulation and Cohen's Kappa.
 To calculate intra-observer agreement (two ratings from 1 rater), you can follow the same approach. You then put the first rating and second rating in columns next to each other and enter them under "rows" and "columns".
 

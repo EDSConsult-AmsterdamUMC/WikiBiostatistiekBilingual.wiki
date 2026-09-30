@@ -125,7 +125,7 @@ Note: when stratified randomization is used, the analysis must also correct for 
 
 Minimization also aims for an equal distribution of patients and their prognostic factors among the study arms. The difference with stratified block randomization is that with minimization, no strata (subgroups) are defined in advance from which randomization takes place. Before a new patient is randomized, the minimization method assesses how his or her distribution of prognostic factors compares with the patients randomized so far. If this distribution is in balance, the patient is simply randomized (heads or tails). If there is an imbalance, the draw will be deliberately influenced in favor of the group that reduces the imbalance.
 
-*Example of randomization using the minimization method. *<br/>
+*Example of randomization using the minimization method.*<br/>
 <table>
 <tr>
   <td width="200" colspan="3">Overview of previously randomized patients</td>

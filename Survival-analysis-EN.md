@@ -85,8 +85,8 @@ We figured it out ourselves, as follows: in our case we wanted to put 3 differen
 
 ## How can I perform my log-rank analysis over only the first year of follow-up?
 
-*At an outpatient clinic for HIV-infected children in Malawi, we followed a cohort of children from the moment they started antiretroviral therapy over the period 2004-2008. We are interested in their outcomes and risk factors for mortality and loss to follow-up (LTFU). 1) I am trying to list outcomes after 12 months using analyze_survival_lifetables. This seems to be working. 2) I want to look at predictive factors for death and death at 12 months.
-For univariate analyses I would like to use: analyze_survival -> kaplanmeier with compare factor log-rank test. With this I perform an analysis for the outcome over the total duration of follow-up. I cannot manage to specifically look at outcomes up to 12 months with this.*
+*At an outpatient clinic for HIV-infected children in Malawi, we followed a cohort of children from the moment they started antiretroviral therapy over the period 2004-2008. We are interested in their outcomes and risk factors for mortality and loss to follow-up (LTFU). 1) I am trying to list outcomes after 12 months using analyze_survival_lifetables. This seems to be working. 2) I want to look at predictive factors for death and death at 12 months.*
+*For univariate analyses I would like to use: analyze_survival -> kaplanmeier with compare factor log-rank test. With this I perform an analysis for the outcome over the total duration of follow-up. I cannot manage to specifically look at outcomes up to 12 months with this.*
 
 If there is a longer follow-up, and you want to focus an analysis only on the period up to 12 months, then it is necessary to censor the information of the individuals at 12 months. If all is well, you now have the following 2 variables in the dataset:
 
@@ -112,8 +112,8 @@ With the new FUtime (which is never greater than 12) and the new status (which n
 
 ## How do I handle patients who, due to death, can no longer experience the event of interest?
 
-*I conducted an RCT with a follow-up of 1 year with as the main outcome measure: the number of days from randomization to return to work. Now I want to investigate whether the time to return to work differs significantly between the two groups (control group and intervention group). For this I performed a KM survival analysis with a log-rank test.
-Now it turns out that a number of patients died during the follow-up period and a number of patients are being treated palliatively. These patients can never achieve the positive outcome measure (back to work) again. How do you deal with these patients in the survival analysis? Should I remove these patients from the analysis entirely? Should I treat them as censored? Should I regard these patients as a negative outcome (= not working)? In short, what is the effect of censored data on a survival analysis and log-rank test, and which approach is most appropriate?*
+*I conducted an RCT with a follow-up of 1 year with as the main outcome measure: the number of days from randomization to return to work. Now I want to investigate whether the time to return to work differs significantly between the two groups (control group and intervention group). For this I performed a KM survival analysis with a log-rank test.*
+*Now it turns out that a number of patients died during the follow-up period and a number of patients are being treated palliatively. These patients can never achieve the positive outcome measure (back to work) again. How do you deal with these patients in the survival analysis? Should I remove these patients from the analysis entirely? Should I treat them as censored? Should I regard these patients as a negative outcome (= not working)? In short, what is the effect of censored data on a survival analysis and log-rank test, and which approach is most appropriate?*
 
 The advantages and disadvantages of the various alternatives:
 
@@ -223,7 +223,7 @@ It is not the case that if the lines cross you may then not include the variable
   <td align="right">4.795</td>
 </tr>
 <tr>
-  <td>|age(2)</td>
+  <td>age(2)</td>
   <td align="right">.773</td>
   <td align="right">.211</td>
   <td align="right">13.379</td>

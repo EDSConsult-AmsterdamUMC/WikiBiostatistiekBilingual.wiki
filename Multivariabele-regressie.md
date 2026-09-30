@@ -71,9 +71,9 @@ Bij dergelijke 'univariabele preselectie' is het methodologisch te prefereren om
 
 ## Wanneer is het noodzakelijk om leeftijd en geslacht als covariaat mee te nemen in mijn analyses?
 
-*Ik doe oa. een [independent sample t-test](T-toets#ongepaarde-t-toets) om het verschil op een afhankelijke variabele (continu) te bekijken tussen twee groepen en [Pearson Chi-Square analyses](Chi-kwadraat-toets) om het verschil op een afhankelijke variabele (dichotoom) te bekijken tussen twee groepen. 
+*Ik doe oa. een [independent sample t-test](T-toets#ongepaarde-t-toets) om het verschil op een afhankelijke variabele (continu) te bekijken tussen twee groepen en [Pearson Chi-Square analyses](Chi-kwadraat-toets) om het verschil op een afhankelijke variabele (dichotoom) te bekijken tussen twee groepen.* 
  
-Nu heb ik wel bekeken of de twee groepen significant van elkaar verschillen qua leeftijd en geslacht. Dit is niet zo en om deze reden heb ik leeftijd en geslacht niet meegenomen in mijn verdere analyses. Is dit zo voldoende gegrond of moet je ook bekijken hoe het zit met de relatie tussen geslacht/leeftijd en de afhankelijke variabele?* 
+*Nu heb ik wel bekeken of de twee groepen significant van elkaar verschillen qua leeftijd en geslacht. Dit is niet zo en om deze reden heb ik leeftijd en geslacht niet meegenomen in mijn verdere analyses. Is dit zo voldoende gegrond of moet je ook bekijken hoe het zit met de relatie tussen geslacht/leeftijd en de afhankelijke variabele?* 
 
 Uitgangspunt van meenemen zijn de volgende:
 1. Als er een verschil in leeftijd/geslacht is in de twee groepen & leeftijd en geslacht hebben wel invloed op de uitkomstmaat, dan moet je ervoor corrigeren, want dan kan het tot bias leiden. 
@@ -120,7 +120,7 @@ Een waarschijnlijke verklaring van jouw uitkomsten is dat de correlatie tussen l
 ## Referenties
 
 <ol>
-<li><a id="ref-Sullivan2004"></a>Sullivan LM et al.. Presentation of multivariate data for clinical use: The Framingham Study risk score functions. Stat Med. 2004;23(10):1631-60 <a href="https://pubmed.ncbi.nlm.nih.gov/15122742/">PMID: 15122742</a></li>
+<li><a id="ref-Sullivan2004"></a>Sullivan LM, Massaro JM, and D'Agostino RB Sr. <em>Presentation of multivariate data for clinical use: The Framingham Study risk score functions.</em> Stat Med. 2004 May 30;23(10):1631-60. <a href="https://doi.org/10.1002/sim.1742">DOI: 10.1002/sim.1742</a> | <a href="https://pubmed.ncbi.nlm.nih.gov/15122742/">PMID: 15122742</a></li>
 <li><a id="ref-Peduzzi1996"></a><a href="http://dx.doi.org/10.1016/S0895-4356(96)00236-3">Peduzzi P, Concato J, Kemper E, Holford TR, Feinstein AR. A simulation study of the number of events per variable in logistic regression analysis. <em>J Clin Epidemiol</em>. 1996 Dec;49(12):1373-9.</a></li>
 <li><a id="ref-Harrel"></a>Regression Modeling Strategies with Applications to Linear Models, Logistic Regression and Survival Analysis. Frank E. Harrell, Jun, Springer-Verlag, New York, 2001. No. of pages: 568. ISBN 0-387-95232-2.</li>
 </ol>

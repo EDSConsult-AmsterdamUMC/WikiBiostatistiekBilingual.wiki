@@ -118,7 +118,7 @@ The odds ratio, abbreviated as OR, is a measure of association for variables wit
 <tr><td>total</td><td>a+c</td><td>b+d</td><td>a+b+c+d</td></tr>
 </table>
 
-a is then the number of 'true positives', and this frequency is, unless there is no association, always relatively higher among those with a positive test result than among the 'negatives': a/(a+b) > c/(c+d), and higher than the prevalence (a+c)/(a+b+c+d). 'True positives' are people who are (correctly) positive because they are indeed also diseased. b is then the frequency of the 'false positives' — these test positive but are not diseased; c is the number of 'false negatives'; d is the number of 'true negatives'. The diagnostic OR here is the product of the 'trues' (a*d) divided by the product of the 'falses' (b*c):
+a is then the number of 'true positives', and this frequency is, unless there is no association, always relatively higher among those with a positive test result than among the 'negatives': a/(a+b) > c/(c+d), and higher than the prevalence (a+c)/(a+b+c+d). 'True positives' are people who are (correctly) positive because they are indeed also diseased. b is then the frequency of the 'false positives' — these test positive but are not diseased; c is the number of 'false negatives'; d is the number of 'true negatives'. The diagnostic OR here is the product of the 'trues' (a\*d) divided by the product of the 'falses' (b\*c):
 
 > $OR = \frac{a/b}{c/d}=\frac{a*d}{b*c}.$
 
