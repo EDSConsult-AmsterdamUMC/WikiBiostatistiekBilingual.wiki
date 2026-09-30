@@ -51,7 +51,7 @@ Below is an overview of commonly used formatting codes. This wiki uses Markdown;
 </tr>
 <tr>
   <td>External link (to other websites)</td>
-  <td><code>[display text](https://www.example.org)<br />&lt;https://www.example.org&gt;</code></td>
+  <td><code>[display text](https://www.example.org)</code><br /><code>&lt;https://www.example.org&gt;</code></td>
   <td><a href="https://www.example.org">display text</a><br /><a href="https://www.example.org">https://www.example.org</a></td>
 </tr>
 <tr>
@@ -69,17 +69,17 @@ Below is an overview of commonly used formatting codes. This wiki uses Markdown;
 </tr>
 <tr>
   <td>Headings</td>
-  <td><code>## Level 1<br />### Level 2<br />#### Level 3</code></td>
+  <td><code>## Level 1</code><br /><code>### Level 2</code><br /><code>#### Level 3</code></td>
   <td>headings of level 1, 2 and 3 (the page title itself is <code># Title</code>)</td>
 </tr>
 <tr>
   <td>Bulleted list</td>
-  <td><code>- One<br />- Two<br />&nbsp;&nbsp;- Two point one<br />- Three</code></td>
+  <td><code>- One</code><br /><code>- Two</code><br /><code>&nbsp;&nbsp;- Two point one</code><br /><code>- Three</code></td>
   <td><ul><li>One</li><li>Two<ul><li>Two point one</li></ul></li><li>Three</li></ul></td>
 </tr>
 <tr>
   <td>Numbered list</td>
-  <td><code>1. One<br />2. Two<br />&nbsp;&nbsp;&nbsp;1. Two point one<br />3. Three</code></td>
+  <td><code>1. One</code><br /><code>2. Two</code><br /><code>&nbsp;&nbsp;&nbsp;1. Two point one</code><br /><code>3. Three</code></td>
   <td><ol><li>One</li><li>Two<ol><li>Two point one</li></ol></li><li>Three</li></ol></td>
 </tr>
 <tr>
@@ -89,12 +89,12 @@ Below is an overview of commonly used formatting codes. This wiki uses Markdown;
 </tr>
 <tr>
   <td>Table</td>
-  <td><code>| Heading 1 | Heading 2 |<br />| --- | --- |<br />| cell | cell |</code></td>
+  <td><code>| Heading 1 | Heading 2 |</code><br /><code>| --- | --- |</code><br /><code>| cell | cell |</code></td>
   <td><table><tr><th>Heading 1</th><th>Heading 2</th></tr><tr><td>cell</td><td>cell</td></tr></table></td>
 </tr>
 <tr>
   <td>New paragraph</td>
-  <td><code>line 1<br /><br />line 2</code></td>
+  <td><code>line 1</code><br />&nbsp;<br /><code>line 2</code></td>
   <td>an empty line starts a new paragraph</td>
 </tr>
 </table>

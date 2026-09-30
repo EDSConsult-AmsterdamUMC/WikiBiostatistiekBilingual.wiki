@@ -49,7 +49,7 @@ Hieronder een overzicht van veelgebruikte opmaakcodes. Deze wiki gebruikt Markdo
 </tr>
 <tr>
   <td>Externe link (naar andere websites)</td>
-  <td><code>[weergavetekst](https://www.example.org)<br />&lt;https://www.example.org&gt;</code></td>
+  <td><code>[weergavetekst](https://www.example.org)</code><br /><code>&lt;https://www.example.org&gt;</code></td>
   <td><a href="https://www.example.org">weergavetekst</a><br /><a href="https://www.example.org">https://www.example.org</a></td>
 </tr>
 <tr>
@@ -67,17 +67,17 @@ Hieronder een overzicht van veelgebruikte opmaakcodes. Deze wiki gebruikt Markdo
 </tr>
 <tr>
   <td>Kopjes</td>
-  <td><code>## Niveau 1<br />### Niveau 2<br />#### Niveau 3</code></td>
+  <td><code>## Niveau 1</code><br /><code>### Niveau 2</code><br /><code>#### Niveau 3</code></td>
   <td>kopjes van niveau 1, 2 en 3 (de paginatitel zelf is <code># Titel</code>)</td>
 </tr>
 <tr>
   <td>Opsomming</td>
-  <td><code>- Een<br />- Twee<br />&nbsp;&nbsp;- Twee punt een<br />- Drie</code></td>
+  <td><code>- Een</code><br /><code>- Twee</code><br /><code>&nbsp;&nbsp;- Twee punt een</code><br /><code>- Drie</code></td>
   <td><ul><li>Een</li><li>Twee<ul><li>Twee punt een</li></ul></li><li>Drie</li></ul></td>
 </tr>
 <tr>
   <td>Genummerde lijst</td>
-  <td><code>1. Een<br />2. Twee<br />&nbsp;&nbsp;&nbsp;1. Twee punt een<br />3. Drie</code></td>
+  <td><code>1. Een</code><br /><code>2. Twee</code><br /><code>&nbsp;&nbsp;&nbsp;1. Twee punt een</code><br /><code>3. Drie</code></td>
   <td><ol><li>Een</li><li>Twee<ol><li>Twee punt een</li></ol></li><li>Drie</li></ol></td>
 </tr>
 <tr>
@@ -87,12 +87,12 @@ Hieronder een overzicht van veelgebruikte opmaakcodes. Deze wiki gebruikt Markdo
 </tr>
 <tr>
   <td>Tabel</td>
-  <td><code>| Kop 1 | Kop 2 |<br />| --- | --- |<br />| cel | cel |</code></td>
+  <td><code>| Kop 1 | Kop 2 |</code><br /><code>| --- | --- |</code><br /><code>| cel | cel |</code></td>
   <td><table><tr><th>Kop 1</th><th>Kop 2</th></tr><tr><td>cel</td><td>cel</td></tr></table></td>
 </tr>
 <tr>
   <td>Nieuwe alinea</td>
-  <td><code>regel 1<br /><br />regel 2</code></td>
+  <td><code>regel 1</code><br />&nbsp;<br /><code>regel 2</code></td>
   <td>een lege regel begint een nieuwe alinea</td>
 </tr>
 </table>
