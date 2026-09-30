@@ -8,7 +8,7 @@ Deze pagina lezen in het [Nederlands](Cursusmateriaal).
 
 On the following pages you will find reliable material to learn more about biostatistics yourself.
 
-- [Kennisbasis statistiek](https://web.archive.org/web/20211210235327/http://kennisbasisstatistiek.net/) - a learning environment, extensive glossary, and forum mainly about basic statistics - created by Herman Wijnne from Utrecht University
+- Kennisbasis statistiek - a learning environment, extensive glossary, and forum mainly about basic statistics - created by Herman Wijnne from Utrecht University. *(The original link, `http://www.kennisbasisstatistiek.net`, no longer works.)*
 - [Statnotes](http://www.statisticalassociates.com/booklist.htm) - various e-books on both basic and advanced statistical topics, plus how to specify these in SPSS
 - [lecture series 'Help! Statistiek!'](http://www.rug.nl/umcg/faculteit/disciplinegroepen/epidemiologie/downloadarea/index) - presentations of accessible lectures on various statistics topics - Department of Epidemiology at UMC Groningen
 - Talkstats. Moderated forum about statistics (English). *(The original link, `http://talkstats.com/`, no longer works.)*

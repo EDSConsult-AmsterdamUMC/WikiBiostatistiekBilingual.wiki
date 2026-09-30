@@ -107,7 +107,7 @@ Je zou kunnen zeggen dat deze twee ICC's onafhankelijk van elkaar zijn en ze dus
 
 ## Referenties
 
-- [Kennisbasis - pagina intraclass correlatiecoefficient](https://web.archive.org/web/20200229034702/http://wynneconsult.com/root/Assoc/Intr341.htm) Goede uitleg over de ICC, inclusief meerdere voorbeelden en de formules voor hoe de ICC zelf uit te rekenen in verschillende situaties.
+- Kennisbasis - pagina intraclass correlatiecoefficient. Goede uitleg over de ICC, inclusief meerdere voorbeelden en de formules voor hoe de ICC zelf uit te rekenen in verschillende situaties. *(De oorspronkelijke link, `http://wynneconsult.com/root/Assoc/Intr341.htm`, werkt niet meer.)*
 - [Shrout, P. E., and J. L. Fleiss. 1979. Intraclass correlations: Uses in assessing reliability. Psychological Bulletin, 86:, 420-428.](http://www.ncbi.nlm.nih.gov/pubmed/18839484)
 - [Hallgren KA. Computing Inter-Rater Reliability for Observational Data: An Overview and Tutorial. Tutorials in quantitative methods forpsychology. 2012;8(1):23-34.](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3402032/)
 - Cicchetti DV. Guidelines, criteria, and rules of thumb for evaluating normed and standardized assessment instruments in psychology. Psychological Assessment. 1994;6(4):284–290.
