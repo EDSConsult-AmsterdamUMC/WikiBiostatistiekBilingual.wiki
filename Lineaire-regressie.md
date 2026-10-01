@@ -54,15 +54,15 @@ Stel dat in een steekproef van n=25 de [Pearson’s correlatie](Correlatie) tuss
 </tr>
 <tr>
   <td width="100">Model</td>
-  <td width="100" style="background:#faecc8">R</td>
-  <td width="100" style="background:#faecc8">R square</td>
+  <td width="100" style="background:#faecc8"><mark>R</mark></td>
+  <td width="100" style="background:#faecc8"><mark>R square</mark></td>
   <td width="100">Adjusted R square</td>
   <td width="100">SE of the estimate</td>
 </tr>
 <tr>
   <td align="left">1</td>
-  <td align="right" style="background:#faecc8">.821</td>
-  <td align="right" style="background:#faecc8">.659</td>
+  <td align="right" style="background:#faecc8"><mark>.821</mark></td>
+  <td align="right" style="background:#faecc8"><mark>.659</mark></td>
   <td align="right">.645</td>
   <td align="right">6.3898</td>
 </tr>
@@ -79,8 +79,8 @@ De tabel Model Summary geeft de [Pearson’s correlatie](Correlatie) weer tussen
   <td width="100">Sum of squares</td>
   <td width="100">df</td>
   <td width="100">Mean Square</td>
-  <td style="background:#faecc8" width="100">F</td>
-  <td style="background:#faecc8" width="100">Sig.</td>
+  <td style="background:#faecc8" width="100"><mark>F</mark></td>
+  <td style="background:#faecc8" width="100"><mark>Sig.</mark></td>
 </tr>
 <tr>
   <td align="left" width="100">1</td>
@@ -95,8 +95,8 @@ De tabel Model Summary geeft de [Pearson’s correlatie](Correlatie) weer tussen
   <td align="right" width="100">1818,362</td>
   <td align="right" width="100">1</td>
   <td align="right" width="100">1818,362</td>
-  <td align="right" style="background:#faecc8" width="100">44,535</td>
-  <td align="right" style="background:#faecc8" width="100">,000</td>
+  <td align="right" style="background:#faecc8" width="100"><mark>44,535</mark></td>
+  <td align="right" style="background:#faecc8" width="100"><mark>,000</mark></td>
 </tr>
 <tr>
   <td align="left" width="100">Residuals</td>
@@ -124,30 +124,30 @@ De F-test in de ANOVA tabel toets de nulhypothese: regressiecoëfficiënt b = 0 
 </tr>
 <tr>
   <td colspan="2" width="100">&nbsp;</td>
-  <td colspan="2" style="background:#faecc8" align="center" width="100">Unstandardized
-coefficients</td>
+  <td colspan="2" style="background:#faecc8" align="center" width="100"><mark>Unstandardized
+coefficients</mark></td>
   <td width="100">t</td>
   <td width="100">Sig.</td>
 </tr>
 <tr>
   <td>model</td>
   <td style="background:#faecc8">&nbsp;</td>
-  <td style="background:#faecc8">B</td>
+  <td style="background:#faecc8"><mark>B</mark></td>
   <td>SE</td>
   <td>&nbsp;</td>
   <td>&nbsp;</td>
 </tr>
 <tr>
   <td rowspan="2">1</td>
-  <td align="left" style="background:#faecc8">(Constant)</td>
-  <td align="right" style="background:#faecc8">2,507</td>
+  <td align="left" style="background:#faecc8"><mark>(Constant)</mark></td>
+  <td align="right" style="background:#faecc8"><mark>2,507</mark></td>
   <td align="right">3,932</td>
   <td align="right">,638</td>
   <td align="right">,530</td>
 </tr>
 <tr>
-  <td align="left" style="background:#faecc8">Leeftijd</td>
-  <td align="right" style="background:#faecc8">,549</td>
+  <td align="left" style="background:#faecc8"><mark>Leeftijd</mark></td>
+  <td align="right" style="background:#faecc8"><mark>,549</mark></td>
   <td align="right">,082</td>
   <td align="right">6,673</td>
   <td align="right">,000</td>
@@ -181,13 +181,13 @@ Stel dat we bij 100 kinderen een onderzoek doen naar de relatie tussen gewicht e
   <td width="100">Model</td>
   <td width="100">R</td>
   <td width="100">R square</td>
-  <td width="130" style="background:#faecc8">Adjusted R square</td>
+  <td width="130" style="background:#faecc8"><mark>Adjusted R square</mark></td>
 </tr>
 <tr>
   <td align="left">1</td>
   <td align="right">.564</td>
   <td align="right">.318</td>
-  <td align="right" style="background:#faecc8">.297</td>
+  <td align="right" style="background:#faecc8"><mark>.297</mark></td>
 </tr>
 </table>
 a. Adjusted R square betekent dat bij berekening van de verklaarde variantie rekening is gehouden met het aantal verklarende variabelen in het model.
@@ -203,8 +203,8 @@ Uit de Model Summary komt naar voren dat de adjusted R square = 0,297. Met ander
   <td width="100">Sum of squares</td>
   <td width="100">df</td>
   <td width="100">Mean Square</td>
-  <td style="background:#faecc8" width="100">F</td>
-  <td style="background:#faecc8" width="100">Sig.</td>
+  <td style="background:#faecc8" width="100"><mark>F</mark></td>
+  <td style="background:#faecc8" width="100"><mark>Sig.</mark></td>
 </tr>
 <tr>
   <td align="left" width="100">1</td>
@@ -219,8 +219,8 @@ Uit de Model Summary komt naar voren dat de adjusted R square = 0,297. Met ander
   <td align="right" width="100">2804,045</td>
   <td align="right" width="100">3</td>
   <td align="right" width="100">934,682</td>
-  <td align="right" style="background:#faecc8" width="100">14,952</td>
-  <td align="right" style="background:#faecc8" width="100">,0001</td>
+  <td align="right" style="background:#faecc8" width="100"><mark>14,952</mark></td>
+  <td align="right" style="background:#faecc8" width="100"><mark>,0001</mark></td>
 </tr>
 <tr>
   <td width="100" align="left">Residuals</td>
@@ -248,44 +248,44 @@ De F-test in de ANOVA tabel toetst de nulhypothese: regressiecoëfficiënten $b_
 </tr>
 <tr>
   <td colspan="2" width="100">&nbsp;</td>
-  <td colspan="2" style="background:#faecc8">Unstandardized
-coefficients</td>
+  <td colspan="2" style="background:#faecc8"><mark>Unstandardized
+coefficients</mark></td>
   <td width="100">t</td>
   <td width="100">Sig.</td>
 </tr>
 <tr>
   <td width="100">model</td>
   <td style="background:#faecc8" width="100">&nbsp;</td>
-  <td style="background:#faecc8" width="100">B</td>
+  <td style="background:#faecc8" width="100"><mark>B</mark></td>
   <td width="100">SE</td>
   <td>&nbsp;</td>
   <td>&nbsp;</td>
 </tr>
 <tr>
   <td rowspan="4" align="top" align="left">1</td>
-  <td style="background:#faecc8" align="left">(Constant)</td>
-  <td align="right" style="background:#faecc8">75,211</td>
+  <td style="background:#faecc8" align="left"><mark>(Constant)</mark></td>
+  <td align="right" style="background:#faecc8"><mark>75,211</mark></td>
   <td align="right">17,118</td>
   <td align="right">4,641</td>
   <td align="right">,0001</td>
 </tr>
 <tr>
-  <td style="background:#faecc8" align="left">Gewicht</td>
-  <td align="right" style="background:#faecc8">1,180</td>
+  <td style="background:#faecc8" align="left"><mark>Gewicht</mark></td>
+  <td align="right" style="background:#faecc8"><mark>1,180</mark></td>
   <td align="right">,261</td>
   <td align="right">4,512</td>
   <td align="right">,0001</td>
 </tr>
 <tr>
-  <td style="background:#faecc8" align="left">Lengte</td>
-  <td align="right" style="background:#faecc8">-,031</td>
+  <td style="background:#faecc8" align="left"><mark>Lengte</mark></td>
+  <td align="right" style="background:#faecc8"><mark>-,031</mark></td>
   <td align="right">,172</td>
   <td align="right">-,181</td>
   <td align="right">,857</td>
 </tr>
 <tr>
-  <td style="background:#faecc8" align="left">Geslacht</td>
-  <td align="right" style="background:#faecc8">4,230</td>
+  <td style="background:#faecc8" align="left"><mark>Geslacht</mark></td>
+  <td align="right" style="background:#faecc8"><mark>4,230</mark></td>
   <td align="right">1,611</td>
   <td align="right">2,626</td>
   <td align="right">,010</td>

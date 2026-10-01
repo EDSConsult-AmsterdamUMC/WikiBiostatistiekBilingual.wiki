@@ -80,10 +80,10 @@ H0 true</td>
 result</td>
   <td align="center">effect detected
 H0 rejected</td>
-  <td align="center" style="background:#faecc8">true positive
-power (1-β)
+  <td align="center" style="background:#faecc8"><mark>true positive</mark>
+<mark>power (1-β)</mark>
 
-80%</td>
+<mark>80%</mark></td>
   <td align="center">false positive
 type I error (α)
 

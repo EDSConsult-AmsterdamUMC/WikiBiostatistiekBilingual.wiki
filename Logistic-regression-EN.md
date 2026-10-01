@@ -59,14 +59,14 @@ In a case-control study, the relationship between smoking and having a myocardia
 </tr>
 <tr>
   <td>smoker</td>
-  <td style="background:#faecc8">39</td>
-  <td style="background:#faecc8">14</td>
+  <td style="background:#faecc8"><mark>39</mark></td>
+  <td style="background:#faecc8"><mark>14</mark></td>
   <td>53</td>
 </tr>
 <tr>
   <td>non-smoker</td>
-  <td style="background:#faecc8">61</td>
-  <td style="background:#faecc8">86</td>
+  <td style="background:#faecc8"><mark>61</mark></td>
+  <td style="background:#faecc8"><mark>86</mark></td>
   <td>147</td>
 </tr>
 <tr>
@@ -91,29 +91,29 @@ We will now repeat this analysis, but this time using logistic regression. If, i
 </tr>
 <tr>
   <td colspan="2" rowspan="2">&nbsp;</td>
-  <td width="70" style="background:#faecc8" rowspan="2">B</td>
+  <td width="70" style="background:#faecc8" rowspan="2"><mark>B</mark></td>
   <td width="70" rowspan="2">S.E.</td>
-  <td width="70" style="background:#faecc8" rowspan="2">Wald</td>
+  <td width="70" style="background:#faecc8" rowspan="2"><mark>Wald</mark></td>
   <td width="70" rowspan="2">df</td>
-  <td width="70" style="background:#faecc8" rowspan="2">Sig.</td>
-  <td width="70" style="background:#faecc8" rowspan="2">Exp(B)</td>
-  <td style="background:#faecc8" colspan="2">95.0% C.I.for Exp(B)</td>
+  <td width="70" style="background:#faecc8" rowspan="2"><mark>Sig.</mark></td>
+  <td width="70" style="background:#faecc8" rowspan="2"><mark>Exp(B)</mark></td>
+  <td style="background:#faecc8" colspan="2"><mark>95.0% C.I.for Exp(B)</mark></td>
 </tr>
 <tr>
-  <td width="70" style="background:#faecc8">Lower</td>
-  <td width="70" style="background:#faecc8">Upper</td>
+  <td width="70" style="background:#faecc8"><mark>Lower</mark></td>
+  <td width="70" style="background:#faecc8"><mark>Upper</mark></td>
 </tr>
 <tr>
   <td width="70" rowspan="2">Step 1</td>
-  <td align="left" style="background:#faecc8">smoking</td>
-  <td style="background:#faecc8" align="right">1.368</td>
+  <td align="left" style="background:#faecc8"><mark>smoking</mark></td>
+  <td style="background:#faecc8" align="right"><mark>1.368</mark></td>
   <td align="right">.354</td>
   <td align="right">14.960</td>
   <td align="right">1</td>
-  <td style="background:#faecc8" align="right">.000</td>
-  <td style="background:#faecc8" align="right">3.927</td>
-  <td style="background:#faecc8" align="right">1.694</td>
-  <td style="background:#faecc8" align="right">7.855</td>
+  <td style="background:#faecc8" align="right"><mark>.000</mark></td>
+  <td style="background:#faecc8" align="right"><mark>3.927</mark></td>
+  <td style="background:#faecc8" align="right"><mark>1.694</mark></td>
+  <td style="background:#faecc8" align="right"><mark>7.855</mark></td>
 </tr>
 <tr>
   <td align="left">Constant</td>
@@ -142,51 +142,51 @@ SPSS shows the following results in the final table "Variables in the Equation":
 </tr>
 <tr>
   <td colspan="2" rowspan="2">&nbsp;</td>
-  <td width="70" style="background:#faecc8" rowspan="2">B</td>
+  <td width="70" style="background:#faecc8" rowspan="2"><mark>B</mark></td>
   <td width="70" rowspan="2">S.E.</td>
-  <td width="70" style="background:#faecc8" rowspan="2">Wald</td>
+  <td width="70" style="background:#faecc8" rowspan="2"><mark>Wald</mark></td>
   <td width="70" rowspan="2">df</td>
-  <td width="70" style="background:#faecc8" rowspan="2">Sig.</td>
-  <td width="70" style="background:#faecc8" rowspan="2">Exp(B)</td>
-  <td style="background:#faecc8" colspan="2">95.0% C.I.for Exp(B)</td>
+  <td width="70" style="background:#faecc8" rowspan="2"><mark>Sig.</mark></td>
+  <td width="70" style="background:#faecc8" rowspan="2"><mark>Exp(B)</mark></td>
+  <td style="background:#faecc8" colspan="2"><mark>95.0% C.I.for Exp(B)</mark></td>
 </tr>
 <tr>
-  <td width="70" style="background:#faecc8">Lower</td>
-  <td width="70" style="background:#faecc8">Upper</td>
+  <td width="70" style="background:#faecc8"><mark>Lower</mark></td>
+  <td width="70" style="background:#faecc8"><mark>Upper</mark></td>
 </tr>
 <tr>
   <td width="70" rowspan="4">Step 1</td>
-  <td align="left" style="background:#faecc8">Cognition</td>
-  <td style="background:#faecc8" align="right">1.800</td>
+  <td align="left" style="background:#faecc8"><mark>Cognition</mark></td>
+  <td style="background:#faecc8" align="right"><mark>1.800</mark></td>
   <td align="right">.607</td>
   <td align="right">8.794</td>
   <td align="right">1</td>
-  <td style="background:#faecc8" align="right">.003</td>
-  <td style="background:#faecc8" align="right">6.047</td>
-  <td style="background:#faecc8" align="right">1.841</td>
-  <td style="background:#faecc8" align="right">19.863</td>
+  <td style="background:#faecc8" align="right"><mark>.003</mark></td>
+  <td style="background:#faecc8" align="right"><mark>6.047</mark></td>
+  <td style="background:#faecc8" align="right"><mark>1.841</mark></td>
+  <td style="background:#faecc8" align="right"><mark>19.863</mark></td>
 </tr>
 <tr>
-  <td align="left" style="background:#faecc8">ADL</td>
-  <td style="background:#faecc8" align="right">1.237</td>
+  <td align="left" style="background:#faecc8"><mark>ADL</mark></td>
+  <td style="background:#faecc8" align="right"><mark>1.237</mark></td>
   <td align="right">.508</td>
   <td align="right">5.928</td>
   <td align="right">1</td>
-  <td style="background:#faecc8" align="right">.015</td>
-  <td style="background:#faecc8" align="right">3.444</td>
-  <td style="background:#faecc8" align="right">1.273</td>
-  <td style="background:#faecc8" align="right">9.321</td>
+  <td style="background:#faecc8" align="right"><mark>.015</mark></td>
+  <td style="background:#faecc8" align="right"><mark>3.444</mark></td>
+  <td style="background:#faecc8" align="right"><mark>1.273</mark></td>
+  <td style="background:#faecc8" align="right"><mark>9.321</mark></td>
 </tr>
 <tr>
-  <td align="left" style="background:#faecc8">Age</td>
-  <td style="background:#faecc8" align="right">.028</td>
+  <td align="left" style="background:#faecc8"><mark>Age</mark></td>
+  <td style="background:#faecc8" align="right"><mark>.028</mark></td>
   <td align="right">.032</td>
   <td align="right">.761</td>
   <td align="right">1</td>
-  <td style="background:#faecc8" align="right">.383</td>
-  <td style="background:#faecc8" align="right">1.028</td>
-  <td style="background:#faecc8" align="right">.966</td>
-  <td style="background:#faecc8" align="right">1.094</td>
+  <td style="background:#faecc8" align="right"><mark>.383</mark></td>
+  <td style="background:#faecc8" align="right"><mark>1.028</mark></td>
+  <td style="background:#faecc8" align="right"><mark>.966</mark></td>
+  <td style="background:#faecc8" align="right"><mark>1.094</mark></td>
 </tr>
 <tr>
   <td align="left">Constant</td>
@@ -219,51 +219,51 @@ Your per-minute interpretation is correct. To get a more meaningful OR, you coul
 </tr>
 <tr>
   <td colspan="2" rowspan="2">&nbsp;</td>
-  <td width="70" style="background:#faecc8" rowspan="2">B</td>
+  <td width="70" style="background:#faecc8" rowspan="2"><mark>B</mark></td>
   <td width="70" rowspan="2">S.E.</td>
-  <td width="70" style="background:#faecc8" rowspan="2">Wald</td>
+  <td width="70" style="background:#faecc8" rowspan="2"><mark>Wald</mark></td>
   <td width="70" rowspan="2">df</td>
-  <td width="70" style="background:#faecc8" rowspan="2">Sig.</td>
-  <td width="70" style="background:#faecc8" rowspan="2">Exp(B)</td>
-  <td style="background:#faecc8" colspan="2">95.0% C.I.for Exp(B)</td>
+  <td width="70" style="background:#faecc8" rowspan="2"><mark>Sig.</mark></td>
+  <td width="70" style="background:#faecc8" rowspan="2"><mark>Exp(B)</mark></td>
+  <td style="background:#faecc8" colspan="2"><mark>95.0% C.I.for Exp(B)</mark></td>
 </tr>
 <tr>
-  <td width="70" style="background:#faecc8">Lower</td>
-  <td width="70" style="background:#faecc8">Upper</td>
+  <td width="70" style="background:#faecc8"><mark>Lower</mark></td>
+  <td width="70" style="background:#faecc8"><mark>Upper</mark></td>
 </tr>
 <tr>
   <td width="70" rowspan="4">Step 1</td>
-  <td align="left" style="background:#faecc8">HIV</td>
+  <td align="left" style="background:#faecc8"><mark>HIV</mark></td>
   <td style="background:#faecc8" align="right"></td>
   <td align="right"></td>
   <td align="right">1.591</td>
   <td align="right">2</td>
-  <td style="background:#faecc8" align="right">.451</td>
+  <td style="background:#faecc8" align="right"><mark>.451</mark></td>
   <td style="background:#faecc8" align="right"></td>
   <td style="background:#faecc8" align="right"></td>
   <td style="background:#faecc8" align="right"></td>
 </tr>
 <tr>
-  <td align="left" style="background:#faecc8">HIV(1)</td>
-  <td style="background:#faecc8" align="right">0.361</td>
+  <td align="left" style="background:#faecc8"><mark>HIV(1)</mark></td>
+  <td style="background:#faecc8" align="right"><mark>0.361</mark></td>
   <td align="right">0.425</td>
   <td align="right">0.722</td>
   <td align="right">1</td>
-  <td style="background:#faecc8" align="right">.396</td>
-  <td style="background:#faecc8" align="right">1.435</td>
-  <td style="background:#faecc8" align="right">0.624</td>
-  <td style="background:#faecc8" align="right">3.300</td>
+  <td style="background:#faecc8" align="right"><mark>.396</mark></td>
+  <td style="background:#faecc8" align="right"><mark>1.435</mark></td>
+  <td style="background:#faecc8" align="right"><mark>0.624</mark></td>
+  <td style="background:#faecc8" align="right"><mark>3.300</mark></td>
 </tr>
 <tr>
-  <td align="left" style="background:#faecc8">HIV(2)</td>
-  <td style="background:#faecc8" align="right">0.087</td>
+  <td align="left" style="background:#faecc8"><mark>HIV(2)</mark></td>
+  <td style="background:#faecc8" align="right"><mark>0.087</mark></td>
   <td align="right">0.431</td>
   <td align="right">0.041</td>
   <td align="right">1</td>
-  <td style="background:#faecc8" align="right">.840</td>
-  <td style="background:#faecc8" align="right">1.091</td>
-  <td style="background:#faecc8" align="right">0.469</td>
-  <td style="background:#faecc8" align="right">2.539</td>
+  <td style="background:#faecc8" align="right"><mark>.840</mark></td>
+  <td style="background:#faecc8" align="right"><mark>1.091</mark></td>
+  <td style="background:#faecc8" align="right"><mark>0.469</mark></td>
+  <td style="background:#faecc8" align="right"><mark>2.539</mark></td>
 </tr>
 <tr>
   <td align="left">Constant</td>

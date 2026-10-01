@@ -27,7 +27,7 @@ Cohen's kappa - or kappa for short - is a widely used statistical measure for de
 
 Kappa expresses a chance-corrected agreement, and is calculated as follows:
 
-$\kappa=\frac{\%\text{chance-corrected observed agreement}}{\%\text{chance-corrected potential agreement}}$
+$`\displaystyle\kappa=\frac{\%\text{ chance-corrected observed agreement}}{\%\text{ chance-corrected potential agreement}}`$
 
 ### Example calculation of kappa
 
@@ -50,14 +50,14 @@ Let's assume that we want to determine whether nurses can reliably assess the pu
 <tr>
   <td rowspan="2">rater 2</td>
   <td>absent</td>
-  <td style="background:#faecc8">20</td>
+  <td style="background:#faecc8"><mark>20</mark></td>
   <td>15</td>
   <td>35</td>
 </tr>
 <tr>
   <td>present</td>
   <td>10</td>
-  <td style="background:#faecc8">55</td>
+  <td style="background:#faecc8"><mark>55</mark></td>
   <td>65</td>
 </tr>
 <tr>
@@ -88,14 +88,14 @@ The observed agreement between the two ratings here is 75 / 100 = 75%. This perc
 <tr>
   <td rowspan="2">rater 2</td>
   <td>absent</td>
-  <td style="background:#faecc8">10.5</td>
+  <td style="background:#faecc8"><mark>10.5</mark></td>
   <td>&nbsp;</td>
   <td>35</td>
 </tr>
 <tr>
   <td>present</td>
   <td>&nbsp;</td>
-  <td style="background:#faecc8">45.5</td>
+  <td style="background:#faecc8"><mark>45.5</mark></td>
   <td>65</td>
 </tr>
 <tr>
@@ -107,9 +107,9 @@ The observed agreement between the two ratings here is 75 / 100 = 75%. This perc
 </tr>
 </table>
 
-The chance frequency of cell A is then $\frac{30\times 35}{100}=10.5$ and the chance frequency of cell D is $\frac{70\times 65}{100} = 45.5$. The chance agreement between the raters is therefore $\frac{56}{100}=56\%$. 
-Now we can calculate the chance-corrected observed agreement; in this example that is $75\% - 56\% = 19\%$. As an absolute number, this percentage doesn't say much yet. The 19% only becomes meaningful when set against the potential agreement that is possible (again, of course, chance-corrected). The chance-corrected potential agreement is $100\% - \text{the chance agreement of }56\% = 44\%$.
-Kappa (% chance-corrected observed agreement / % chance-corrected potential agreement) is therefore: $\frac{19\%}{44\%} = 0.43$ (a 'moderate' agreement).
+The chance frequency of cell A is then $\frac{30\times 35}{100}=10.5$ and the chance frequency of cell D is $\frac{70\times 65}{100} = 45.5$. The chance agreement between the raters is therefore $`\frac{56}{100}=56\%`$. 
+Now we can calculate the chance-corrected observed agreement; in this example that is $`75\% - 56\% = 19\%`$. As an absolute number, this percentage doesn't say much yet. The 19% only becomes meaningful when set against the potential agreement that is possible (again, of course, chance-corrected). The chance-corrected potential agreement is $`100\% - \text{the chance agreement of }56\% = 44\%`$.
+Kappa (% chance-corrected observed agreement / % chance-corrected potential agreement) is therefore: $`\frac{19\%}{44\%} = 0.43`$ (a 'moderate' agreement).
 
 ## How do I interpret Cohen's Kappa?
 

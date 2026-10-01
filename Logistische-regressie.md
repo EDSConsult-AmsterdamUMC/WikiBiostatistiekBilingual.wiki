@@ -57,14 +57,14 @@ In een case-control onderzoek wordt bij 100 patiënten en 100 controlepersonen d
 </tr>
 <tr>
   <td>rookt wel</td>
-  <td style="background:#faecc8">39</td>
-  <td style="background:#faecc8">14</td>
+  <td style="background:#faecc8"><mark>39</mark></td>
+  <td style="background:#faecc8"><mark>14</mark></td>
   <td>53</td>
 </tr>
 <tr>
   <td>rookt niet</td>
-  <td style="background:#faecc8">61</td>
-  <td style="background:#faecc8">86</td>
+  <td style="background:#faecc8"><mark>61</mark></td>
+  <td style="background:#faecc8"><mark>86</mark></td>
   <td>147</td>
 </tr>
 <tr>
@@ -77,7 +77,7 @@ In een case-control onderzoek wordt bij 100 patiënten en 100 controlepersonen d
 
 De odds ratio (OR) voor roken in vergelijking tot niet-roken op het krijgen van een hartinfarct kan op de volgende manier berekend worden:
 
-> $`OR = \frac{a/b}{c/d}=\frac{a*d}{b*c} = \frac{39*86}{14*61} = 3,93.`$ 
+> $`OR = \frac{a/b}{c/d}=\frac{a*d}{b*c} = \frac{39*86}{14*61} = 3\text{,}93.`$ 
 
 Het 95% [betrouwbaarheidsinterval](Betrouwbaarheidsinterval) loopt van 1,70 tot 7,86. Er is een significante associatie, want de waarde van de nulhypothese (er is geen associatie: OR = 1) ligt buiten het betrouwbaarheidsinterval.
 
@@ -89,29 +89,29 @@ We gaan deze analyse herhalen, maar nu met behulp van logistische regressie. Als
 </tr>
 <tr>
   <td colspan="2" rowspan="2">&nbsp;</td>
-  <td width="70" style="background:#faecc8" rowspan="2">B</td>
+  <td width="70" style="background:#faecc8" rowspan="2"><mark>B</mark></td>
   <td width="70" rowspan="2">S.E.</td>
-  <td width="70" style="background:#faecc8" rowspan="2">Wald</td>
+  <td width="70" style="background:#faecc8" rowspan="2"><mark>Wald</mark></td>
   <td width="70" rowspan="2">df</td>
-  <td width="70" style="background:#faecc8" rowspan="2">Sig.</td>
-  <td width="70" style="background:#faecc8" rowspan="2">Exp(B)</td>
-  <td style="background:#faecc8" colspan="2">95.0% C.I.for Exp(B)</td>
+  <td width="70" style="background:#faecc8" rowspan="2"><mark>Sig.</mark></td>
+  <td width="70" style="background:#faecc8" rowspan="2"><mark>Exp(B)</mark></td>
+  <td style="background:#faecc8" colspan="2"><mark>95.0% C.I.for Exp(B)</mark></td>
 </tr>
 <tr>
-  <td width="70" style="background:#faecc8">Lower</td>
-  <td width="70" style="background:#faecc8">Upper</td>
+  <td width="70" style="background:#faecc8"><mark>Lower</mark></td>
+  <td width="70" style="background:#faecc8"><mark>Upper</mark></td>
 </tr>
 <tr>
   <td width="70" rowspan="2">Step 1</td>
-  <td align="left" style="background:#faecc8">roken</td>
-  <td style="background:#faecc8" align="right">1.368</td>
+  <td align="left" style="background:#faecc8"><mark>roken</mark></td>
+  <td style="background:#faecc8" align="right"><mark>1.368</mark></td>
   <td align="right">.354</td>
   <td align="right">14.960</td>
   <td align="right">1</td>
-  <td style="background:#faecc8" align="right">.000</td>
-  <td style="background:#faecc8" align="right">3.927</td>
-  <td style="background:#faecc8" align="right">1.694</td>
-  <td style="background:#faecc8" align="right">7.855</td>
+  <td style="background:#faecc8" align="right"><mark>.000</mark></td>
+  <td style="background:#faecc8" align="right"><mark>3.927</mark></td>
+  <td style="background:#faecc8" align="right"><mark>1.694</mark></td>
+  <td style="background:#faecc8" align="right"><mark>7.855</mark></td>
 </tr>
 <tr>
   <td align="left">Constant</td>
@@ -126,7 +126,7 @@ We gaan deze analyse herhalen, maar nu met behulp van logistische regressie. Als
 </tr>
 </table>
 
-De logistische regressiecoëfficiënt voor roken heeft de waarde 1,368. De Wald-test geeft aan dat er sprake is van een significant verband (p < 0,001) tussen roken en het krijgen van een infarct. Omdat de logistische regressiecoëfficiënt gelijk is aan de natuurlijk logaritme van de OR, kunnen we de e-macht nemen van de regressiecoëfficiënt (exp(B)), waardoor de natuurlijke logaritme als het ware ‘wegvalt’ en de OR overblijft. De OR op het hebben van een hartinfarct voor rokers ten opzichte van niet-rokers is hier dus $e^{1,368}$ = 3,927 (95% CI: 1,694 - 7,855).
+De logistische regressiecoëfficiënt voor roken heeft de waarde 1,368. De Wald-test geeft aan dat er sprake is van een significant verband (p < 0,001) tussen roken en het krijgen van een infarct. Omdat de logistische regressiecoëfficiënt gelijk is aan de natuurlijk logaritme van de OR, kunnen we de e-macht nemen van de regressiecoëfficiënt (exp(B)), waardoor de natuurlijke logaritme als het ware ‘wegvalt’ en de OR overblijft. De OR op het hebben van een hartinfarct voor rokers ten opzichte van niet-rokers is hier dus $e^{1\text{,}368}$ = 3,927 (95% CI: 1,694 - 7,855).
 
 ## Hoe interpreteer ik mijn SPSS output bij gebruik van een meervoudig logistisch model?
 
@@ -140,51 +140,51 @@ SPSS laat in de concluderende tabel “Variables in the Equation” de  volgende
 </tr>
 <tr>
   <td colspan="2" rowspan="2">&nbsp;</td>
-  <td width="70" style="background:#faecc8" rowspan="2">B</td>
+  <td width="70" style="background:#faecc8" rowspan="2"><mark>B</mark></td>
   <td width="70" rowspan="2">S.E.</td>
-  <td width="70" style="background:#faecc8" rowspan="2">Wald</td>
+  <td width="70" style="background:#faecc8" rowspan="2"><mark>Wald</mark></td>
   <td width="70" rowspan="2">df</td>
-  <td width="70" style="background:#faecc8" rowspan="2">Sig.</td>
-  <td width="70" style="background:#faecc8" rowspan="2">Exp(B)</td>
-  <td style="background:#faecc8" colspan="2">95.0% C.I.for Exp(B)</td>
+  <td width="70" style="background:#faecc8" rowspan="2"><mark>Sig.</mark></td>
+  <td width="70" style="background:#faecc8" rowspan="2"><mark>Exp(B)</mark></td>
+  <td style="background:#faecc8" colspan="2"><mark>95.0% C.I.for Exp(B)</mark></td>
 </tr>
 <tr>
-  <td width="70" style="background:#faecc8">Lower</td>
-  <td width="70" style="background:#faecc8">Upper</td>
+  <td width="70" style="background:#faecc8"><mark>Lower</mark></td>
+  <td width="70" style="background:#faecc8"><mark>Upper</mark></td>
 </tr>
 <tr>
   <td width="70" rowspan="4">Step 1</td>
-  <td align="left" style="background:#faecc8">Cognitie</td>
-  <td style="background:#faecc8" align="right">1.800</td>
+  <td align="left" style="background:#faecc8"><mark>Cognitie</mark></td>
+  <td style="background:#faecc8" align="right"><mark>1.800</mark></td>
   <td align="right">.607</td>
   <td align="right">8.794</td>
   <td align="right">1</td>
-  <td style="background:#faecc8" align="right">.003</td>
-  <td style="background:#faecc8" align="right">6.047</td>
-  <td style="background:#faecc8" align="right">1.841</td>
-  <td style="background:#faecc8" align="right">19.863</td>
+  <td style="background:#faecc8" align="right"><mark>.003</mark></td>
+  <td style="background:#faecc8" align="right"><mark>6.047</mark></td>
+  <td style="background:#faecc8" align="right"><mark>1.841</mark></td>
+  <td style="background:#faecc8" align="right"><mark>19.863</mark></td>
 </tr>
 <tr>
-  <td align="left" style="background:#faecc8">ADL</td>
-  <td style="background:#faecc8" align="right">1.237</td>
+  <td align="left" style="background:#faecc8"><mark>ADL</mark></td>
+  <td style="background:#faecc8" align="right"><mark>1.237</mark></td>
   <td align="right">.508</td>
   <td align="right">5.928</td>
   <td align="right">1</td>
-  <td style="background:#faecc8" align="right">.015</td>
-  <td style="background:#faecc8" align="right">3.444</td>
-  <td style="background:#faecc8" align="right">1.273</td>
-  <td style="background:#faecc8" align="right">9.321</td>
+  <td style="background:#faecc8" align="right"><mark>.015</mark></td>
+  <td style="background:#faecc8" align="right"><mark>3.444</mark></td>
+  <td style="background:#faecc8" align="right"><mark>1.273</mark></td>
+  <td style="background:#faecc8" align="right"><mark>9.321</mark></td>
 </tr>
 <tr>
-  <td align="left" style="background:#faecc8">Leeftijd</td>
-  <td style="background:#faecc8" align="right">.028</td>
+  <td align="left" style="background:#faecc8"><mark>Leeftijd</mark></td>
+  <td style="background:#faecc8" align="right"><mark>.028</mark></td>
   <td align="right">.032</td>
   <td align="right">.761</td>
   <td align="right">1</td>
-  <td style="background:#faecc8" align="right">.383</td>
-  <td style="background:#faecc8" align="right">1.028</td>
-  <td style="background:#faecc8" align="right">.966</td>
-  <td style="background:#faecc8" align="right">1.094</td>
+  <td style="background:#faecc8" align="right"><mark>.383</mark></td>
+  <td style="background:#faecc8" align="right"><mark>1.028</mark></td>
+  <td style="background:#faecc8" align="right"><mark>.966</mark></td>
+  <td style="background:#faecc8" align="right"><mark>1.094</mark></td>
 </tr>
 <tr>
   <td align="left">Constant</td>
@@ -217,51 +217,51 @@ Je interpretatie per minuut is juist. Om een meer sprekende OR te krijgen zou oo
 </tr>
 <tr>
   <td colspan="2" rowspan="2">&nbsp;</td>
-  <td width="70" style="background:#faecc8" rowspan="2">B</td>
+  <td width="70" style="background:#faecc8" rowspan="2"><mark>B</mark></td>
   <td width="70" rowspan="2">S.E.</td>
-  <td width="70" style="background:#faecc8" rowspan="2">Wald</td>
+  <td width="70" style="background:#faecc8" rowspan="2"><mark>Wald</mark></td>
   <td width="70" rowspan="2">df</td>
-  <td width="70" style="background:#faecc8" rowspan="2">Sig.</td>
-  <td width="70" style="background:#faecc8" rowspan="2">Exp(B)</td>
-  <td style="background:#faecc8" colspan="2">95.0% C.I.for Exp(B)</td>
+  <td width="70" style="background:#faecc8" rowspan="2"><mark>Sig.</mark></td>
+  <td width="70" style="background:#faecc8" rowspan="2"><mark>Exp(B)</mark></td>
+  <td style="background:#faecc8" colspan="2"><mark>95.0% C.I.for Exp(B)</mark></td>
 </tr>
 <tr>
-  <td width="70" style="background:#faecc8">Lower</td>
-  <td width="70" style="background:#faecc8">Upper</td>
+  <td width="70" style="background:#faecc8"><mark>Lower</mark></td>
+  <td width="70" style="background:#faecc8"><mark>Upper</mark></td>
 </tr>
 <tr>
   <td width="70" rowspan="4">Step 1</td>
-  <td align="left" style="background:#faecc8">HIV</td>
+  <td align="left" style="background:#faecc8"><mark>HIV</mark></td>
   <td style="background:#faecc8" align="right"></td>
   <td align="right"></td>
   <td align="right">1.591</td>
   <td align="right">2</td>
-  <td style="background:#faecc8" align="right">.451</td>
+  <td style="background:#faecc8" align="right"><mark>.451</mark></td>
   <td style="background:#faecc8" align="right"></td>
   <td style="background:#faecc8" align="right"></td>
   <td style="background:#faecc8" align="right"></td>
 </tr>
 <tr>
-  <td align="left" style="background:#faecc8">HIV(1)</td>
-  <td style="background:#faecc8" align="right">0.361</td>
+  <td align="left" style="background:#faecc8"><mark>HIV(1)</mark></td>
+  <td style="background:#faecc8" align="right"><mark>0.361</mark></td>
   <td align="right">0.425</td>
   <td align="right">0.722</td>
   <td align="right">1</td>
-  <td style="background:#faecc8" align="right">.396</td>
-  <td style="background:#faecc8" align="right">1.435</td>
-  <td style="background:#faecc8" align="right">0.624</td>
-  <td style="background:#faecc8" align="right">3.300</td>
+  <td style="background:#faecc8" align="right"><mark>.396</mark></td>
+  <td style="background:#faecc8" align="right"><mark>1.435</mark></td>
+  <td style="background:#faecc8" align="right"><mark>0.624</mark></td>
+  <td style="background:#faecc8" align="right"><mark>3.300</mark></td>
 </tr>
 <tr>
-  <td align="left" style="background:#faecc8">HIV(2)</td>
-  <td style="background:#faecc8" align="right">0.087</td>
+  <td align="left" style="background:#faecc8"><mark>HIV(2)</mark></td>
+  <td style="background:#faecc8" align="right"><mark>0.087</mark></td>
   <td align="right">0.431</td>
   <td align="right">0.041</td>
   <td align="right">1</td>
-  <td style="background:#faecc8" align="right">.840</td>
-  <td style="background:#faecc8" align="right">1.091</td>
-  <td style="background:#faecc8" align="right">0.469</td>
-  <td style="background:#faecc8" align="right">2.539</td>
+  <td style="background:#faecc8" align="right"><mark>.840</mark></td>
+  <td style="background:#faecc8" align="right"><mark>1.091</mark></td>
+  <td style="background:#faecc8" align="right"><mark>0.469</mark></td>
+  <td style="background:#faecc8" align="right"><mark>2.539</mark></td>
 </tr>
 <tr>
   <td align="left">Constant</td>

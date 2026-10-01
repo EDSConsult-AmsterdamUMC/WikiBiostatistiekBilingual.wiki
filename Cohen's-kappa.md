@@ -25,7 +25,7 @@ Cohen’s kappa - of kortweg kappa - is een veel gebruikte statistische maat om 
 
 Kappa drukt een voor kans gecorrigeerde overeenkomst uit, en wordt als volgt berekend:
 
-$\kappa=\frac{\%\text{voor kans gecorrigeerde geobserveerde overeenkomst}}{\%\text{voor kans gecorrigeerde potentiele overeenkomst}}$
+$`\displaystyle\kappa=\frac{\%\text{ voor kans gecorrigeerde geobserveerde overeenkomst}}{\%\text{ voor kans gecorrigeerde potentiële overeenkomst}}`$
 
 ### Voorbeeld berekening kappa
 
@@ -48,14 +48,14 @@ Laten we ervan uitgaan dat we willen nagaan of verpleegkundigen de pupilreflexen
 <tr>
   <td rowspan="2">beoordelaar 2</td>
   <td>afwezig</td>
-  <td style="background:#faecc8">20</td>
+  <td style="background:#faecc8"><mark>20</mark></td>
   <td>15</td>
   <td>35</td>
 </tr>
 <tr>
   <td>aanwezig</td>
   <td>10</td>
-  <td style="background:#faecc8">55</td>
+  <td style="background:#faecc8"><mark>55</mark></td>
   <td>65</td>
 </tr>
 <tr>
@@ -86,14 +86,14 @@ De geobserveerde overeenkomst tussen beide beoordelingen is hier 75 / 100 = 75%.
 <tr>
   <td rowspan="2">beoordelaar 2</td>
   <td>afwezig</td>
-  <td style="background:#faecc8">10.5</td>
+  <td style="background:#faecc8"><mark>10.5</mark></td>
   <td>&nbsp;</td>
   <td>35</td>
 </tr>
 <tr>
   <td>aanwezig</td>
   <td>&nbsp;</td>
-  <td style="background:#faecc8">45.5</td>
+  <td style="background:#faecc8"><mark>45.5</mark></td>
   <td>65</td>
 </tr>
 <tr>
@@ -105,9 +105,9 @@ De geobserveerde overeenkomst tussen beide beoordelingen is hier 75 / 100 = 75%.
 </tr>
 </table>
 
-De kansfrequentie van cel A is dan $\frac{30\times 35}{100}=10,5$ en de kansfrequentie van cel D is $\frac{70\times 65}{100} = 45,5$. De kansovereenkomst tussen de beoordelaars is derhalve $\frac{56}{100}=56\%$. 
-Nu kunnen we de voor kans gecorrigeerde geobserveerde overeenkomst uitrekenen; in dit voorbeeld is dat $75\% - 56\% = 19\%$. Als absoluut getal zegt dit percentage nog niet zo veel. De 19% krijgt pas betekenis als het wordt afgezet tegen hetgeen potentieel (uiteraard opnieuw voor kans gecorrigeerd) aan overeenkomst mogelijk is.  De voor kans gecorrigeerde potentiële overeenkomst is  $100\% - \text{de kansovereenkomst van }56\% = 44\%$.
-Kappa (% voor kans gecorrigeerde geobserveerde overeenkomst / % voor kans gecorrigeerde potentiële overeenkomst) is dus: $\frac{19\%}{44\%} = 0,43$ (een ‘redelijke’ overeenkomst).
+De kansfrequentie van cel A is dan $\frac{30\times 35}{100}=10\text{,}5$ en de kansfrequentie van cel D is $\frac{70\times 65}{100} = 45\text{,}5$. De kansovereenkomst tussen de beoordelaars is derhalve $`\frac{56}{100}=56\%`$. 
+Nu kunnen we de voor kans gecorrigeerde geobserveerde overeenkomst uitrekenen; in dit voorbeeld is dat $`75\% - 56\% = 19\%`$. Als absoluut getal zegt dit percentage nog niet zo veel. De 19% krijgt pas betekenis als het wordt afgezet tegen hetgeen potentieel (uiteraard opnieuw voor kans gecorrigeerd) aan overeenkomst mogelijk is.  De voor kans gecorrigeerde potentiële overeenkomst is  $`100\% - \text{de kansovereenkomst van }56\% = 44\%`$.
+Kappa (% voor kans gecorrigeerde geobserveerde overeenkomst / % voor kans gecorrigeerde potentiële overeenkomst) is dus: $`\frac{19\%}{44\%} = 0\text{,}43`$ (een ‘redelijke’ overeenkomst).
 
 ## Hoe interpreteer ik Cohen’s Kappa?
 

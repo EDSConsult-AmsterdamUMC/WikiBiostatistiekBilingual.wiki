@@ -78,10 +78,10 @@ H0 waar</td>
 resultaat</td>
   <td align="center">effect gemeten
 H0 verworpen</td>
-  <td align="center" style="background:#faecc8">terecht positief
-power (1-β)
+  <td align="center" style="background:#faecc8"><mark>terecht positief</mark>
+<mark>power (1-β)</mark>
 
-80%</td>
+<mark>80%</mark></td>
   <td align="center">fout positief
 type I fout (α)
 
@@ -215,7 +215,7 @@ Er is een relatie tussen het aantal proefpersonen in een cluster en het aantal c
 
 > Na interventie (placebo/experiment) wil men bij patiënten een gemiddelde afname van 0,1 mmol/L cholesterol met een power van 90% en een significantie van 5% aantonen. De interventie wordt gerandomiseerd over huisartspraktijken. Bij 10 patiënten per praktijk zijn 558 praktijken nodig (4% meer patiënten dan in een trial waarbij per patiënt gerandomiseerd wordt). Bij 50 patiënten per praktijk heb ik 126 praktijken nodig (17% meer patiënten dan een gewone trial). Bij 500 patiënten per praktijk ben ik met 32 clusters klaar, maar ik heb bijna 3 keer zoveel patiënten nodig als in een gewone gerandomiseerde trial. De extra patiënten t.g.v. het clustereffect noemt men het designeffect of de inflatiefactor.
 
-Je hebt voor de berekening van de sample size bij een cluster-gerandomiseerde trial de volgende gegevens nodig: significantieniveau; power; standaarddeviatie; klinisch relevant verschil; het aantal patiënten per cluster (k); correlatie tussen patiënten in hetzelfde cluster $\rho$ (gebruikelijk is $\rho > 0,05$). Bij de berekening van steekproefgrootte bij cluster-gerandomiseerde trials wordt vaak aangeraden een zogenaamde inflatiefactor van $1+(n-1)\rho$ te gebruiken met n = de gemiddelde clustergrootte en $\rho$ de [intraclass correlatiecoëfficiënt](Intraclass-correlatie-coefficient). Er is een stap voor stap uitleg hierover verschenen [<a href="#ref-mccarthy2007">15</a>].
+Je hebt voor de berekening van de sample size bij een cluster-gerandomiseerde trial de volgende gegevens nodig: significantieniveau; power; standaarddeviatie; klinisch relevant verschil; het aantal patiënten per cluster (k); correlatie tussen patiënten in hetzelfde cluster $\rho$ (gebruikelijk is $\rho > 0\text{,}05$). Bij de berekening van steekproefgrootte bij cluster-gerandomiseerde trials wordt vaak aangeraden een zogenaamde inflatiefactor van $1+(n-1)\rho$ te gebruiken met n = de gemiddelde clustergrootte en $\rho$ de [intraclass correlatiecoëfficiënt](Intraclass-correlatie-coefficient). Er is een stap voor stap uitleg hierover verschenen [<a href="#ref-mccarthy2007">15</a>].
 
 ### Hoe kan ik een sample size berekening doen in een hiërarchisch design?
 
