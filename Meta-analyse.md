@@ -111,37 +111,37 @@ Veel studenten moeten in de loop van hun studie een of meer systematische review
   <td align="left">Koopman, 2013</td>
   <td align="right">1096</td>
   <td align="right">94</td>
-  <td align="right">0.09</td>
+  <td align="right">0,09</td>
   <td align="left">Yes</td>
-  <td align="right">4.6</td>
-  <td align="right">2.1</td>
+  <td align="right">4,6</td>
+  <td align="right">2,1</td>
 </tr>
 <tr>
   <td align="left">Buurman, 2011</td>
   <td align="right">532</td>
   <td align="right">0</td>
-  <td align="right">0.00</td>
+  <td align="right">0,00</td>
   <td align="left">Yes</td>
-  <td align="right">5.5</td>
-  <td align="right">3.0</td>
+  <td align="right">5,5</td>
+  <td align="right">3,0</td>
 </tr>
 <tr>
   <td align="left">Smit, 2011</td>
   <td align="right">789</td>
   <td align="right">562</td>
-  <td align="right">0.71</td>
+  <td align="right">0,71</td>
   <td align="left">Yes</td>
-  <td align="right">7.5</td>
-  <td align="right">5.9</td>
+  <td align="right">7,5</td>
+  <td align="right">5,9</td>
 </tr>
 <tr>
   <td align="left">Jansen, 2015</td>
   <td align="right">372</td>
   <td align="right">102</td>
-  <td align="right">0.27</td>
+  <td align="right">0,27</td>
   <td align="left">No</td>
-  <td align="right">8.3</td>
-  <td align="right">5.1</td>
+  <td align="right">8,3</td>
+  <td align="right">5,1</td>
 </tr>
 <tr>
   <td align="left">van de Berg, 2009</td>
@@ -149,17 +149,17 @@ Veel studenten moeten in de loop van hun studie een of meer systematische review
   <td align="right">Unknown</td>
   <td align="right">Unknown</td>
   <td align="left">Unknown</td>
-  <td align="right">6.7</td>
-  <td align="right">3.7</td>
+  <td align="right">6,7</td>
+  <td align="right">3,7</td>
 </tr>
 <tr>
   <td align="left">Bakker, 1996</td>
   <td align="right">57</td>
   <td align="right">57</td>
-  <td align="right">1.00</td>
+  <td align="right">1,00</td>
   <td align="left">No</td>
-  <td align="right">16.3</td>
-  <td align="right">10.1</td>
+  <td align="right">16,3</td>
+  <td align="right">10,1</td>
 </tr>
 <tr>
   <td align="left">Meijer, 1973</td>
@@ -167,17 +167,17 @@ Veel studenten moeten in de loop van hun studie een of meer systematische review
   <td align="right">Unknown</td>
   <td align="right">Unknown</td>
   <td align="left">Yes</td>
-  <td align="right">4.8</td>
-  <td align="right">1.7</td>
+  <td align="right">4,8</td>
+  <td align="right">1,7</td>
 </tr>
 <tr>
   <td align="left">Visser, 1981</td>
   <td align="right">30</td>
   <td align="right">10</td>
-  <td align="right">0.33</td>
+  <td align="right">0,33</td>
   <td align="left">Unknown</td>
-  <td align="right">10.4</td>
-  <td align="right">5.1</td>
+  <td align="right">10,4</td>
+  <td align="right">5,1</td>
 </tr>
 </table>
 

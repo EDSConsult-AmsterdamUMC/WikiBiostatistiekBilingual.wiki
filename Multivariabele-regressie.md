@@ -67,7 +67,7 @@ Dit artikel van Sullivan et al. [<a href="#ref-Sullivan2004">1</a>] kan je daarb
 
 *Wij analyseren de verschillen in uitkomst (success rate) tussen twee operaties. We hebben eerst een aantal factoren los getest op invloed op success rate. Daarna de significante factoren overgebracht naar een multivariabele logistische regressie. Is dit een goede methodiek?* 
 
-Bij dergelijke 'univariabele preselectie' is het methodologisch te prefereren om niet alleen variabelen die significant zijn in de univariabele analyse door te schuiven naar multivariabele, maar daarbij een meer coulante p-waarde aan te houden (bijv variabelen met univariabele p<0.20 of p<0.30).
+Bij dergelijke 'univariabele preselectie' is het methodologisch te prefereren om niet alleen variabelen die significant zijn in de univariabele analyse door te schuiven naar multivariabele, maar daarbij een meer coulante p-waarde aan te houden (bijv variabelen met univariabele p<0,20 of p<0,30).
 
 ## Wanneer is het noodzakelijk om leeftijd en geslacht als covariaat mee te nemen in mijn analyses?
 
@@ -94,10 +94,10 @@ Zie hierbij ook de voorgaande vraag over [preselectie](Multivariabele-regressie#
 
 Er zijn veel verschillende manieren om een multivariabele model te bouwen. We geven hier een voorbeeld van een eenvoudige procedure. Deze procedure is toepasbaar op verschillende vormen van regressie analyse. 
 - **Stap 1**. Voer een reeks regressie analyses uit, waarbij je steeds een verklarende variabel tegelijk meeneemt. Noteer bij elke analyse de p-waarde van de verklarende variabel in de regressie analyse.
-- **Stap 2**. Neem alle variabelen die in stap 1 een p-waarde kleiner dan 0.3 hebben. Voer een regressie analyse met deze variabelen allemaal tegelijk. 
+- **Stap 2**. Neem alle variabelen die in stap 1 een p-waarde kleiner dan 0,3 hebben. Voer een regressie analyse met deze variabelen allemaal tegelijk. 
 - **Stap 3**. Verwijder de variabel uit stap 2 met de grootste p-waarde en voer de regressie analyse opnieuw uit.
-- **Stap 4**. Herhaal stap 3 totdat alle variabelen die nog in het model zijn een p-waarde kleiner dan 0.05 hebben. 
-- **Stap 5**. Als alle variabelen een p-waarde kleiner dan 0.05 hebben, heb je je uiteindelijke model. Je kunt dit model verder in je manuscript beschrijven.
+- **Stap 4**. Herhaal stap 3 totdat alle variabelen die nog in het model zijn een p-waarde kleiner dan 0,05 hebben. 
+- **Stap 5**. Als alle variabelen een p-waarde kleiner dan 0,05 hebben, heb je je uiteindelijke model. Je kunt dit model verder in je manuscript beschrijven.
 
 ## Er is overlap tussen twee van onze voorspellers, mogen deze samen in een multivariabel model?
 

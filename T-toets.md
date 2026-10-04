@@ -44,15 +44,15 @@ Voorbeeld van het gebruik van een ongepaarde t-toets:
 </tr>
 <tr>
   <td>Age - yr</td>
-  <td align="center">67 (5.0)</td>
-  <td align="center">64 (4.2)</td>
-  <td align="center">0.12</td>
+  <td align="center">67 (5,0)</td>
+  <td align="center">64 (4,2)</td>
+  <td align="center">0,12</td>
 </tr>
 <tr>
   <td>Weight - kg</td>
-  <td align="center">79 (10.2)</td>
-  <td align="center">85 (15.4)</td>
-  <td align="center">0.33</td>
+  <td align="center">79 (10,2)</td>
+  <td align="center">85 (15,4)</td>
+  <td align="center">0,33</td>
 </tr>
 <tr>
   <td colspan="4" rowspan="2">*Variables are denoted as mean (SD). **Group differences were tested with the two sample unpaired t-test.</td>
@@ -91,7 +91,7 @@ De gepaarde t-toets veronderstelt dat het verschil tussen twee gepaarde metingen
 
 ## Wanneer gebruik ik de one sample t-toets?
 
-Als je wilt toetsen of het gemiddelde van een variabele (bijvoorbeeld lengte) in een populatie gelijk is aan een bepaalde, vooraf gespecificeerde, waarde kun je de one sample t-toets gebruiken. Bijvoorbeeld als je de hypothese wilt toetsen of de gemiddelde lengte van mannen met bepaalde aandoening lager is dan de (bekende) Nederlands gemiddelde lengte van mannen (1.82 m).
+Als je wilt toetsen of het gemiddelde van een variabele (bijvoorbeeld lengte) in een populatie gelijk is aan een bepaalde, vooraf gespecificeerde, waarde kun je de one sample t-toets gebruiken. Bijvoorbeeld als je de hypothese wilt toetsen of de gemiddelde lengte van mannen met bepaalde aandoening lager is dan de (bekende) Nederlands gemiddelde lengte van mannen (1,82 m).
 
 De one sample t-toets veronderstelt dat de variabele een normale verdeling heeft in de populatie. Om redelijkerwijs aan te kunnen nemen dat de gemeten waardes in een studie sample uit een normale verdeling afkomstig zijn kun je een histogram maken van de data.
 

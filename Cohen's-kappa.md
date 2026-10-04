@@ -86,14 +86,14 @@ De geobserveerde overeenkomst tussen beide beoordelingen is hier 75 / 100 = 75%.
 <tr>
   <td rowspan="2">beoordelaar 2</td>
   <td>afwezig</td>
-  <td style="background:#faecc8">10.5</td>
+  <td style="background:#faecc8">10,5</td>
   <td>&nbsp;</td>
   <td>35</td>
 </tr>
 <tr>
   <td>aanwezig</td>
   <td>&nbsp;</td>
-  <td style="background:#faecc8">45.5</td>
+  <td style="background:#faecc8">45,5</td>
   <td>65</td>
 </tr>
 <tr>

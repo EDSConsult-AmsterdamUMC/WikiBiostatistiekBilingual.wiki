@@ -95,7 +95,7 @@ We gaan deze analyse herhalen, maar nu met behulp van logistische regressie. Als
   <td width="70" rowspan="2">df</td>
   <td width="70" style="background:#faecc8" rowspan="2">Sig.</td>
   <td width="70" style="background:#faecc8" rowspan="2">Exp(B)</td>
-  <td style="background:#faecc8" colspan="2">95.0% C.I.for Exp(B)</td>
+  <td style="background:#faecc8" colspan="2">95,0% C.I.for Exp(B)</td>
 </tr>
 <tr>
   <td width="70" style="background:#faecc8">Lower</td>
@@ -104,23 +104,23 @@ We gaan deze analyse herhalen, maar nu met behulp van logistische regressie. Als
 <tr>
   <td width="70" rowspan="2">Step 1</td>
   <td align="left" style="background:#faecc8">roken</td>
-  <td style="background:#faecc8" align="right">1.368</td>
-  <td align="right">.354</td>
-  <td align="right">14.960</td>
+  <td style="background:#faecc8" align="right">1,368</td>
+  <td align="right">,354</td>
+  <td align="right">14,960</td>
   <td align="right">1</td>
-  <td style="background:#faecc8" align="right">.000</td>
-  <td style="background:#faecc8" align="right">3.927</td>
-  <td style="background:#faecc8" align="right">1.694</td>
-  <td style="background:#faecc8" align="right">7.855</td>
+  <td style="background:#faecc8" align="right">,000</td>
+  <td style="background:#faecc8" align="right">3,927</td>
+  <td style="background:#faecc8" align="right">1,694</td>
+  <td style="background:#faecc8" align="right">7,855</td>
 </tr>
 <tr>
   <td align="left">Constant</td>
-  <td align="right">-.343</td>
-  <td align="right">.167</td>
-  <td align="right">4.210</td>
+  <td align="right">-,343</td>
+  <td align="right">,167</td>
+  <td align="right">4,210</td>
   <td align="right">1</td>
-  <td align="right">.040</td>
-  <td align="right">.709</td>
+  <td align="right">,040</td>
+  <td align="right">,709</td>
   <td>&nbsp;</td>
   <td>&nbsp;</td>
 </tr>
@@ -146,7 +146,7 @@ SPSS laat in de concluderende tabel “Variables in the Equation” de  volgende
   <td width="70" rowspan="2">df</td>
   <td width="70" style="background:#faecc8" rowspan="2">Sig.</td>
   <td width="70" style="background:#faecc8" rowspan="2">Exp(B)</td>
-  <td style="background:#faecc8" colspan="2">95.0% C.I.for Exp(B)</td>
+  <td style="background:#faecc8" colspan="2">95,0% C.I.for Exp(B)</td>
 </tr>
 <tr>
   <td width="70" style="background:#faecc8">Lower</td>
@@ -155,45 +155,45 @@ SPSS laat in de concluderende tabel “Variables in the Equation” de  volgende
 <tr>
   <td width="70" rowspan="4">Step 1</td>
   <td align="left" style="background:#faecc8">Cognitie</td>
-  <td style="background:#faecc8" align="right">1.800</td>
-  <td align="right">.607</td>
-  <td align="right">8.794</td>
+  <td style="background:#faecc8" align="right">1,800</td>
+  <td align="right">,607</td>
+  <td align="right">8,794</td>
   <td align="right">1</td>
-  <td style="background:#faecc8" align="right">.003</td>
-  <td style="background:#faecc8" align="right">6.047</td>
-  <td style="background:#faecc8" align="right">1.841</td>
-  <td style="background:#faecc8" align="right">19.863</td>
+  <td style="background:#faecc8" align="right">,003</td>
+  <td style="background:#faecc8" align="right">6,047</td>
+  <td style="background:#faecc8" align="right">1,841</td>
+  <td style="background:#faecc8" align="right">19,863</td>
 </tr>
 <tr>
   <td align="left" style="background:#faecc8">ADL</td>
-  <td style="background:#faecc8" align="right">1.237</td>
-  <td align="right">.508</td>
-  <td align="right">5.928</td>
+  <td style="background:#faecc8" align="right">1,237</td>
+  <td align="right">,508</td>
+  <td align="right">5,928</td>
   <td align="right">1</td>
-  <td style="background:#faecc8" align="right">.015</td>
-  <td style="background:#faecc8" align="right">3.444</td>
-  <td style="background:#faecc8" align="right">1.273</td>
-  <td style="background:#faecc8" align="right">9.321</td>
+  <td style="background:#faecc8" align="right">,015</td>
+  <td style="background:#faecc8" align="right">3,444</td>
+  <td style="background:#faecc8" align="right">1,273</td>
+  <td style="background:#faecc8" align="right">9,321</td>
 </tr>
 <tr>
   <td align="left" style="background:#faecc8">Leeftijd</td>
-  <td style="background:#faecc8" align="right">.028</td>
-  <td align="right">.032</td>
-  <td align="right">.761</td>
+  <td style="background:#faecc8" align="right">,028</td>
+  <td align="right">,032</td>
+  <td align="right">,761</td>
   <td align="right">1</td>
-  <td style="background:#faecc8" align="right">.383</td>
-  <td style="background:#faecc8" align="right">1.028</td>
-  <td style="background:#faecc8" align="right">.966</td>
-  <td style="background:#faecc8" align="right">1.094</td>
+  <td style="background:#faecc8" align="right">,383</td>
+  <td style="background:#faecc8" align="right">1,028</td>
+  <td style="background:#faecc8" align="right">,966</td>
+  <td style="background:#faecc8" align="right">1,094</td>
 </tr>
 <tr>
   <td align="left">Constant</td>
-  <td align="right">-5.034</td>
-  <td align="right">2.527</td>
-  <td align="right">3.970</td>
+  <td align="right">-5,034</td>
+  <td align="right">2,527</td>
+  <td align="right">3,970</td>
   <td align="right">1</td>
-  <td align="right">.046</td>
-  <td align="right">.007</td>
+  <td align="right">,046</td>
+  <td align="right">,007</td>
   <td>&nbsp;</td>
   <td>&nbsp;</td>
 </tr>
@@ -223,7 +223,7 @@ Je interpretatie per minuut is juist. Om een meer sprekende OR te krijgen zou oo
   <td width="70" rowspan="2">df</td>
   <td width="70" style="background:#faecc8" rowspan="2">Sig.</td>
   <td width="70" style="background:#faecc8" rowspan="2">Exp(B)</td>
-  <td style="background:#faecc8" colspan="2">95.0% C.I.for Exp(B)</td>
+  <td style="background:#faecc8" colspan="2">95,0% C.I.for Exp(B)</td>
 </tr>
 <tr>
   <td width="70" style="background:#faecc8">Lower</td>
@@ -234,43 +234,43 @@ Je interpretatie per minuut is juist. Om een meer sprekende OR te krijgen zou oo
   <td align="left" style="background:#faecc8">HIV</td>
   <td style="background:#faecc8" align="right"></td>
   <td align="right"></td>
-  <td align="right">1.591</td>
+  <td align="right">1,591</td>
   <td align="right">2</td>
-  <td style="background:#faecc8" align="right">.451</td>
+  <td style="background:#faecc8" align="right">,451</td>
   <td style="background:#faecc8" align="right"></td>
   <td style="background:#faecc8" align="right"></td>
   <td style="background:#faecc8" align="right"></td>
 </tr>
 <tr>
   <td align="left" style="background:#faecc8">HIV(1)</td>
-  <td style="background:#faecc8" align="right">0.361</td>
-  <td align="right">0.425</td>
-  <td align="right">0.722</td>
+  <td style="background:#faecc8" align="right">0,361</td>
+  <td align="right">0,425</td>
+  <td align="right">0,722</td>
   <td align="right">1</td>
-  <td style="background:#faecc8" align="right">.396</td>
-  <td style="background:#faecc8" align="right">1.435</td>
-  <td style="background:#faecc8" align="right">0.624</td>
-  <td style="background:#faecc8" align="right">3.300</td>
+  <td style="background:#faecc8" align="right">,396</td>
+  <td style="background:#faecc8" align="right">1,435</td>
+  <td style="background:#faecc8" align="right">0,624</td>
+  <td style="background:#faecc8" align="right">3,300</td>
 </tr>
 <tr>
   <td align="left" style="background:#faecc8">HIV(2)</td>
-  <td style="background:#faecc8" align="right">0.087</td>
-  <td align="right">0.431</td>
-  <td align="right">0.041</td>
+  <td style="background:#faecc8" align="right">0,087</td>
+  <td align="right">0,431</td>
+  <td align="right">0,041</td>
   <td align="right">1</td>
-  <td style="background:#faecc8" align="right">.840</td>
-  <td style="background:#faecc8" align="right">1.091</td>
-  <td style="background:#faecc8" align="right">0.469</td>
-  <td style="background:#faecc8" align="right">2.539</td>
+  <td style="background:#faecc8" align="right">,840</td>
+  <td style="background:#faecc8" align="right">1,091</td>
+  <td style="background:#faecc8" align="right">0,469</td>
+  <td style="background:#faecc8" align="right">2,539</td>
 </tr>
 <tr>
   <td align="left">Constant</td>
-  <td align="right">-0.375</td>
-  <td align="right">0.392</td>
-  <td align="right">0.915</td>
+  <td align="right">-0,375</td>
+  <td align="right">0,392</td>
+  <td align="right">0,915</td>
   <td align="right">1</td>
-  <td align="right">.339</td>
-  <td align="right">.688</td>
+  <td align="right">,339</td>
+  <td align="right">,688</td>
   <td>&nbsp;</td>
   <td>&nbsp;</td>
 </tr>
@@ -296,28 +296,28 @@ Voor interpretatie van de odds ratio bij categorische variabelen, is het van bel
   <td rowspan="3" align="top">HIV</td>
   <td>Positive</td>
   <td>147</td>
-  <td>1.000</td>
-  <td>.000</td>
+  <td>1,000</td>
+  <td>,000</td>
 </tr>
 <tr>
   <td>Negative</td>
   <td>126</td>
-  <td>.000</td>
-  <td>1.000</td>
+  <td>,000</td>
+  <td>1,000</td>
 </tr>
 <tr>
   <td>unknown</td>
   <td>27</td>
-  <td>.000</td>
-  <td>.000</td>
+  <td>,000</td>
+  <td>,000</td>
 </tr>
 </table>
 
 De categorie die alleen maar 0-en in zijn rijtje heeft staan is de referentiecategorie. Dit is in jouw geval ‘unknown’. De andere categorieën worden genummerd door de '1' in een bepaalde kolom. Bijvoorbeeld HIV-Positive is gecodeerd met een (1) en HIV-Negative met een (2). Verderop in de uitkomsttabellen kom je deze codering opnieuw tegen, in de 'variables in the equation tabel'. 
 
-Je ziet hier in dat de HIV-positieven (HIV(1)) een 1.4 maal hogere odds op klachten hebben dan de personen met onbekende HIV-status. Evenzo zie je dat de HIV-negatieven een 1.1 maal hogere odds hebben op klachten vergeleken met personen met onbekende HIV-status. Om robuuste odds ratio’s te krijgen (met klein [confidence interval](Betrouwbaarheidsinterval)) is het aan te raden om een referentiecategorie te gebruiken met redelijke grootte. De ‘unknown’ categorie is juist de kleinste, dus dat is niet zo’n handige referentiecategorie. Het kiezen van de referentiecategorie kan in het 'Categorical' scherm (keuze uit 'first' of 'last' + vergeet niet op change te klikken). Door de uitkomstcategorieën anders te coderen kun je iedere gewenste categorie als 'first' of 'last' verkrijgen.
+Je ziet hier in dat de HIV-positieven (HIV(1)) een 1,4 maal hogere odds op klachten hebben dan de personen met onbekende HIV-status. Evenzo zie je dat de HIV-negatieven een 1,1 maal hogere odds hebben op klachten vergeleken met personen met onbekende HIV-status. Om robuuste odds ratio’s te krijgen (met klein [confidence interval](Betrouwbaarheidsinterval)) is het aan te raden om een referentiecategorie te gebruiken met redelijke grootte. De ‘unknown’ categorie is juist de kleinste, dus dat is niet zo’n handige referentiecategorie. Het kiezen van de referentiecategorie kan in het 'Categorical' scherm (keuze uit 'first' of 'last' + vergeet niet op change te klikken). Door de uitkomstcategorieën anders te coderen kun je iedere gewenste categorie als 'first' of 'last' verkrijgen.
 
-Overigens lijkt de variabele HIV in dit model niet significant bij te dragen (overall test op alle drie de categorieën geeft p=0.451), dus je kunt hier niet met statistische zekerheid spreken over meer of minder kans op klachten.
+Overigens lijkt de variabele HIV in dit model niet significant bij te dragen (overall test op alle drie de categorieën geeft p=0,451), dus je kunt hier niet met statistische zekerheid spreken over meer of minder kans op klachten.
 
 ## Hoe bepaal ik of ik age als continue voorspeller of opgedeeld in categorieën meegeef aan het model?
 
@@ -336,19 +336,19 @@ Statistisch is het mooier om age als continue voorspeller mee te nemen en daarbi
 </tr>
 <tr>
   <td>30-40</td>
-  <td>1.10</td>
+  <td>1,10</td>
 </tr>
 <tr>
   <td>40-50</td>
-  <td>1.21</td>
+  <td>1,21</td>
 </tr>
 <tr>
   <td>50-60</td>
-  <td>1.46</td>
+  <td>1,46</td>
 </tr>
 </table>
 
-loopt prachtig linear op (iedere 10 jaar verder wordt de OR vermenigvuldigd met 1.1), terwijl een uitslag als
+loopt prachtig linear op (iedere 10 jaar verder wordt de OR vermenigvuldigd met 1,1), terwijl een uitslag als
 
 <table>
 <tr>
@@ -361,15 +361,15 @@ loopt prachtig linear op (iedere 10 jaar verder wordt de OR vermenigvuldigd met 
 </tr>
 <tr>
   <td>30-40</td>
-  <td>1.20</td>
+  <td>1,20</td>
 </tr>
 <tr>
   <td>40-50</td>
-  <td>0.63</td>
+  <td>0,63</td>
 </tr>
 <tr>
   <td>50-60</td>
-  <td>1.01</td>
+  <td>1,01</td>
 </tr>
 </table>
 
@@ -388,17 +388,17 @@ afhankelijke = onderzoek ja/nee dichotoom)
 onafhankelijke = leeftijd (numeriek)
 Hier heb ik logistische regressie gebruikt, wat er eerst erg interessant uitzag: Exp(B) is 0.951. Ik dacht dat je per toename van levensjaar 5% minder kans had om onderzoek te krijgen. Maar later zag ik dat zowel de a (-0.05) als de b (-0.0556) negatief waren. Nu kan ik het niet meer interpreteren, dat zou betekenen dat voor iedere leeftijd de kans op het krijgen van het onderzoek kleiner dan 0 is? Heb ik iets over het hoofd gezien?*
 
-De eerste interpretatie is de juiste. OR van 0.951 zegt inderdaad dat met ieder levensjaar de kans (eigenlijk de odds) op onderzoek krijgen met ~5% afneemt. De a is meestal niet van belang. Die geeft binnen het model de intercept weer (dus de verwachte waarde bij een leeftijd van 0). De a staat op de logit schaal genoteerd. De proportie behorend bij een a van -0.05 kan als volgt hieruit berekend worden:
+De eerste interpretatie is de juiste. OR van 0,951 zegt inderdaad dat met ieder levensjaar de kans (eigenlijk de odds) op onderzoek krijgen met ~5% afneemt. De a is meestal niet van belang. Die geeft binnen het model de intercept weer (dus de verwachte waarde bij een leeftijd van 0). De a staat op de logit schaal genoteerd. De proportie behorend bij een a van -0,05 kan als volgt hieruit berekend worden:
 
-> $\ln(odds)= \ln{\frac{p}{1-p}} = -0.05$
+> $\ln(odds)= \ln{\frac{p}{1-p}} = -0\text{,}05$
 
-> $p = \frac{e^{-0.05}}{1+e^{-0.05}} = 0.49.$
+> $p = \frac{e^{-0\text{,}05}}{1+e^{-0\text{,}05}} = 0.49.$
 
-Je ziet dus dat er voor kinderen met leeftijd 0 een proportie van 0.49 onderzoek ja geschat wordt. Vaak is een patiënt met de covariabele waarde 0 niet aanwezig binnen de studiepopulatie en heeft deze intercept minder betekenis, maar het is wel goed om te kijken of deze waarde redelijk lijkt.
+Je ziet dus dat er voor kinderen met leeftijd 0 een proportie van 0,49 onderzoek ja geschat wordt. Vaak is een patiënt met de covariabele waarde 0 niet aanwezig binnen de studiepopulatie en heeft deze intercept minder betekenis, maar het is wel goed om te kijken of deze waarde redelijk lijkt.
 
 De b staat ook genoteerd in de logit context. Een negatieve b betekent dat de kans op onderzoek afneemt bij toenemende leeftijd. De b is direct gekoppeld aan de OR. 
 
-> $OR = e^{b} = e^{-0.0556} = 0.95$
+> $OR = e^{b} = e^{-0\text{,}0556} = 0\text{,}95$
 
 Let er dus op dat de regressiecoëfficiënten (a en b) niet op dezelfde manier geïnterpreteerd kunnen worden als bij [lineaire regressie](Lineaire-regressie).
 
@@ -461,7 +461,7 @@ De P is 'kans op het event', maar kan ook geïnterpreteerd worden als (voorspeld
 
 *Het probleem is dus die 0. Hoe kan ik hiervoor alsnog een logistische regressie uitvoeren?* 
 
-Het berekenen van een [odds ratio](Associatiematen-2x2-tabel#odds-ratio) lukt niet vanwege de 0. De odds ratio op geen detectie is hier (3/17)/(0/7) = oneindig (delen door nul is flauwekul). Indien je alleen een univariabele analyse doet (wat met deze aantallen het hoogst haalbare lijkt), is een simpele truc voor het alsnog berekenen van odds ratio het optellen van 0.5 in ieder van de 4 cellen. Je krijgt dan (3.5/17.5)/(0.5/7.5) = 3. Voor het berekenen van een bijbehorende p-waarde zou je bijvoorbeeld een [Fisher's exact toets](Fisher's-exact-toets) kunnen gebruiken.
+Het berekenen van een [odds ratio](Associatiematen-2x2-tabel#odds-ratio) lukt niet vanwege de 0. De odds ratio op geen detectie is hier (3/17)/(0/7) = oneindig (delen door nul is flauwekul). Indien je alleen een univariabele analyse doet (wat met deze aantallen het hoogst haalbare lijkt), is een simpele truc voor het alsnog berekenen van odds ratio het optellen van 0,5 in ieder van de 4 cellen. Je krijgt dan (3,5/17.5)/(0,5/7.5) = 3. Voor het berekenen van een bijbehorende p-waarde zou je bijvoorbeeld een [Fisher's exact toets](Fisher's-exact-toets) kunnen gebruiken.
 
 Er bestaan ook statistisch meer geavanceerdere oplossingen hiervoor. Deze zijn vooral handig als je een multivariabele analyse wilt doen waarin ook deze factor moet worden opgenomen. Je kunt dan gebruik maken van zogeheten 'penalized-likelihood logistic regression'. Daarbij wordt tijdens het schatten ervoor gezorgd dat de OR 'eindig' blijft door een 'penalty' te geven aan grote ORs. Dergelijke methoden zijn nog niet in [SPSS](Statistische-software#spss) geïmplementeerd. Wel in bijvoorbeeld de logistf package van [R](Statistische-software#r). In jouw geval zou een univariabele penalized regression uitkomen op een OR van 3.000008.
 
@@ -469,7 +469,7 @@ Er bestaan ook statistisch meer geavanceerdere oplossingen hiervoor. Deze zijn v
 
 *Ik heb een enkelvoudige logistische regressie analyse uitgevoerd met als uitkomstmaat prognose (niet-ernstig n=26 of ernstig n=14) en de variabele is een continue maat. Uitkomst:: B 9.970, SE 5.722, Wald 3.035, df1, Sign 0.081, Exp(B) 21371.871, 95%CI 0.288 to 1587561235. Ik begrijp echter niet hoe de OR zo ontzettend hoog kan zijn en op internet lees ik dat dit ook vaak een bias betreft. Kunt u mij echter uitleggen om wat voor bias het dan gaat en hoe ik deze resultaten kan interpreteren? Mag ik deze analyse nu wel gebruiken?*
 
-Het eerste wat ik in zo'n geval zou controleren is de orde grootte van de continue voorspeller. Welke waarden kan deze voorspeller aannemen? Als dit iets is dat in kleine eenheden uitgedrukt wordt (bijvoorbeeld 0.0012 oid), dan kan dat leiden tot dergelijke grote odds ratio's. Het is voor de interpretatie van de OR handig om de continue voorspeller uit te drukken in getallen binnen een normale range, bijvoorbeeld tussen 0 en 100. Om dit te bewerkstelligen kun je de metingen uitdrukken in bijvoorbeeld 'promille (=duizendsten). Dit kun je doen door alle waarden van de voorspeller te vermenigvuldigen met 1000. De voorbeeldwaarde van 0.0012 wordt dan 1.2. De interpretatie van de OR wordt dan 'hoeveel neemt de odds op het event toe als de voorspeller 1 duizendste toeneemt'. Iets soortgelijks kan natuurlijk ook met andere schalingsfactoren zoals 10^4 (0.0012 wordt dan 12) of 10^5 (0.0012 wordt dan 120) etc.
+Het eerste wat ik in zo'n geval zou controleren is de orde grootte van de continue voorspeller. Welke waarden kan deze voorspeller aannemen? Als dit iets is dat in kleine eenheden uitgedrukt wordt (bijvoorbeeld 0,0012 oid), dan kan dat leiden tot dergelijke grote odds ratio's. Het is voor de interpretatie van de OR handig om de continue voorspeller uit te drukken in getallen binnen een normale range, bijvoorbeeld tussen 0 en 100. Om dit te bewerkstelligen kun je de metingen uitdrukken in bijvoorbeeld 'promille (=duizendsten). Dit kun je doen door alle waarden van de voorspeller te vermenigvuldigen met 1000. De voorbeeldwaarde van 0,0012 wordt dan 1.2. De interpretatie van de OR wordt dan 'hoeveel neemt de odds op het event toe als de voorspeller 1 duizendste toeneemt'. Iets soortgelijks kan natuurlijk ook met andere schalingsfactoren zoals 10^4 (0,0012 wordt dan 12) of 10^5 (0,0012 wordt dan 120) etc.
 
 Ook raad ik je aan te kijken naar de verdeling van de voorspeller. Er is strikt gezien geen normale verdeling voor de voorspeller nodig. Maar er wordt in het logistische model wel de aanname gemaakt dat 1 unit toename op de voorspeller correspondeert met een vaste toename van (log) odds op het event (lineaire relatie tussen voorspeller en log odds). Als de voorspeller zeer scheef verdeeld is, is deze lineariteitsaanname waarschijnlijk niet plausibel. Een transformatie van de voorspeller kan zorgen voor een meer symmetrisch verdeelde voorspeller die mogelijk beter past bij de aanname.
 

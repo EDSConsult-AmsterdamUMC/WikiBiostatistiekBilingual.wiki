@@ -37,11 +37,11 @@ Voorbeeld van het gebruik van de Friedman-toets:
 </tr>
 <tr>
   <td>glucose</td>
-  <td align="center">5.0 [4.7;5.7]</td>
-  <td align="center">5.2 [4.4;5.8]</td>
-  <td align="center">4.9 [4.5;5.4]</td>
-  <td align="center">5.4 [4.9;5.8]</td>
-  <td align="center">0.56</td>
+  <td align="center">5,0 [4,7;5,7]</td>
+  <td align="center">5,2 [4,4;5,8]</td>
+  <td align="center">4,9 [4,5;5,4]</td>
+  <td align="center">5,4 [4,9;5,8]</td>
+  <td align="center">0,56</td>
 </tr>
 <tr>
   <td colspan="6" rowspan="2">*Variables are denoted as median [min;max]. **Group differences were tested with the Friedman test.</td>
@@ -73,19 +73,19 @@ Je vindt deze test onder Analyze -> Nonparametric Tests -> Legacy Dialogs -> K R
 </tr>
 <tr>
   <td>1</td>
-  <td>4.5</td>
-  <td>4.7</td>
-  <td>4.6</td>
+  <td>4,5</td>
+  <td>4,7</td>
+  <td>4,6</td>
   <td>...</td>
-  <td>4.4</td>
+  <td>4,4</td>
 </tr>
 <tr>
   <td>2</td>
-  <td>4.9</td>
-  <td>4.6</td>
-  <td>5.2</td>
+  <td>4,9</td>
+  <td>4,6</td>
+  <td>5,2</td>
   <td>...</td>
-  <td>4.6</td>
+  <td>4,6</td>
 </tr>
 </table>
 

@@ -35,13 +35,13 @@ Voorbeeld van het gebuik van de Chi-kwadraat toets:
   <td>Gender - Male</td>
   <td align="center">61% (146/240)</td>
   <td align="center">69% (161/234)</td>
-  <td align="center">0.07</td>
+  <td align="center">0,07</td>
 </tr>
 <tr>
   <td>Family history disease</td>
   <td align="center">21% (50/240)</td>
   <td align="center">15% (36/234)</td>
-  <td align="center">0.12</td>
+  <td align="center">0,12</td>
 </tr>
 <tr>
   <td colspan="4" rowspan="2">*Variables are denoted as percentage (cases/n). **Group differences were tested with the chi-square test.</td>

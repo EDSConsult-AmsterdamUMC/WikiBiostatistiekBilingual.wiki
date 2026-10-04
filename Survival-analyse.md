@@ -148,9 +148,9 @@ Je vindt de Kaplan-Meier-analyse in SPSS 28 onder Analyze -> Survival -> Kaplan-
 
 ## Wanneer gebruik ik een Cox proportional hazards model?
 
-Wanneer er bij een survivalanalyse slechts één voorspellende factor onderzocht wordt die slechts een paar mogelijke waardes kan aannemen, kan een [Kaplan Meier analyse](Survival-analyse#kaplan-meier-analyse) volstaan. Zijn er echter meerdere factoren die de overleving kunnen beïnvloeden, dan is een uitgebreider model nodig. Een veel gebruikt model is het Cox proportional hazards model. Hiermee kun je net als met andere [multivariabele regressie modellen](Multivariabele-regressie) meerdere voorspellers tegelijk bestuderen. Voordeel van het Cox-model boven een Kaplan-Meier-analyse is bovendien dat er naast de vraag "is er een effect" ook antwoord gegeven wordt op de vraag "hoe groot is het effect" van een bepaalde voorspeller. Het Cox-model geeft de grootte van een effect weer met behulp van hazard ratio's (HR), waarbij een HR van 1 aangeeft dat er geen verschil is. De hazard is de instantane kans om een event te krijgen, en een hazard ratio is vergelijkbaar met een relatief risico. Bijvoorbeeld: "During the 20-year follow-up, 83 women developed lung cancer. There was a moderate association between hormone use and lung cancer (hazard ratio, 1.13; 95% CI, 1.08-1.73)." 
+Wanneer er bij een survivalanalyse slechts één voorspellende factor onderzocht wordt die slechts een paar mogelijke waardes kan aannemen, kan een [Kaplan Meier analyse](Survival-analyse#kaplan-meier-analyse) volstaan. Zijn er echter meerdere factoren die de overleving kunnen beïnvloeden, dan is een uitgebreider model nodig. Een veel gebruikt model is het Cox proportional hazards model. Hiermee kun je net als met andere [multivariabele regressie modellen](Multivariabele-regressie) meerdere voorspellers tegelijk bestuderen. Voordeel van het Cox-model boven een Kaplan-Meier-analyse is bovendien dat er naast de vraag "is er een effect" ook antwoord gegeven wordt op de vraag "hoe groot is het effect" van een bepaalde voorspeller. Het Cox-model geeft de grootte van een effect weer met behulp van hazard ratio's (HR), waarbij een HR van 1 aangeeft dat er geen verschil is. De hazard is de instantane kans om een event te krijgen, en een hazard ratio is vergelijkbaar met een relatief risico. Bijvoorbeeld: "During the 20-year follow-up, 83 women developed lung cancer. There was a moderate association between hormone use and lung cancer (hazard ratio, 1,13; 95% CI, 1,08-1.73)." 
 
-Het Cox-model maakt een belangrijke aanname: de proportional hazards assumptie. Deze zegt dat de HR's constant zijn in de tijd. Dit betekent dat het relatieve verschil in hazard veroorzaakt door verschillende waardes van een voorspeller gelijk blijft in de tijd. Er wordt in het bovenstaande voorbeeld dus vanuit gegaan dat het wel of niet gebruiken van hormonen een zelfde invloed heeft na 1 jaar als na 20 jaar follow up: op ieder tijdstip wordt de kans op het optreden van longkanker bij hormoongebruik 1.13 keer hoger geschat dan dezelfde kans als er geen hormonen werden gebruikt. Bij een Cox-regressie, zijn er verder geen specifieke aannames over de verdeling van de hazard functie of voorspellende variabelen. Ze hoeven dus niet normaal verdeeld te zijn .
+Het Cox-model maakt een belangrijke aanname: de proportional hazards assumptie. Deze zegt dat de HR's constant zijn in de tijd. Dit betekent dat het relatieve verschil in hazard veroorzaakt door verschillende waardes van een voorspeller gelijk blijft in de tijd. Er wordt in het bovenstaande voorbeeld dus vanuit gegaan dat het wel of niet gebruiken van hormonen een zelfde invloed heeft na 1 jaar als na 20 jaar follow up: op ieder tijdstip wordt de kans op het optreden van longkanker bij hormoongebruik 1,13 keer hoger geschat dan dezelfde kans als er geen hormonen werden gebruikt. Bij een Cox-regressie, zijn er verder geen specifieke aannames over de verdeling van de hazard functie of voorspellende variabelen. Ze hoeven dus niet normaal verdeeld te zijn .
 
 ## Hoe test ik de proportional hazards-aanname binnen een Cox-model?
 
@@ -191,7 +191,7 @@ Het is niet zo dat als de lijnen kruisen dat je de variabele dan sowieso niet me
   <td width="70" rowspan="2">df</td>
   <td width="70" rowspan="2">Sig.</td>
   <td width="70" rowspan="2">Exp(B)</td>
-  <td colspan="2">95.0% C.I.for Exp(B)</td>
+  <td colspan="2">95,0% C.I.for Exp(B)</td>
 </tr>
 <tr>
   <td width="70">Lower</td>
@@ -202,45 +202,45 @@ Het is niet zo dat als de lijnen kruisen dat je de variabele dan sowieso niet me
   <td align="left">leeftijd</td>
   <td align="right"></td>
   <td align="right"></td>
-  <td align="right">23.539</td>
+  <td align="right">23,539</td>
   <td align="right">3</td>
-  <td align="right">.000</td>
+  <td align="right">,000</td>
   <td align="right"></td>
   <td align="right"></td>
   <td align="right"></td>
 </tr>
 <tr>
   <td align="left">leeftijd(1)</td>
-  <td align="right">1.094</td>
-  <td align="right">.261</td>
-  <td align="right">17.613</td>
+  <td align="right">1,094</td>
+  <td align="right">,261</td>
+  <td align="right">17,613</td>
   <td align="right">1</td>
-  <td align="right">.000</td>
-  <td align="right">2.985</td>
-  <td align="right">1.791</td>
-  <td align="right">4.795</td>
+  <td align="right">,000</td>
+  <td align="right">2,985</td>
+  <td align="right">1,791</td>
+  <td align="right">4,795</td>
 </tr>
 <tr>
   <td>leeftijd(2)</td>
-  <td align="right">.773</td>
-  <td align="right">.211</td>
-  <td align="right">13.379</td>
+  <td align="right">,773</td>
+  <td align="right">,211</td>
+  <td align="right">13,379</td>
   <td align="right">1</td>
-  <td align="right">.000</td>
-  <td align="right">2.166</td>
-  <td align="right">1.431</td>
-  <td align="right">3.276</td>
+  <td align="right">,000</td>
+  <td align="right">2,166</td>
+  <td align="right">1,431</td>
+  <td align="right">3,276</td>
 </tr>
 <tr>
   <td align="left">leeftijd(3)</td>
-  <td align="right">.351</td>
-  <td align="right">.236</td>
-  <td align="right">2.206</td>
+  <td align="right">,351</td>
+  <td align="right">,236</td>
+  <td align="right">2,206</td>
   <td align="right">1</td>
-  <td align="right">.137</td>
-  <td align="right">1.420</td>
-  <td align="right">.894</td>
-  <td align="right">2.256</td>
+  <td align="right">,137</td>
+  <td align="right">1,420</td>
+  <td align="right">,894</td>
+  <td align="right">2,256</td>
 </tr>
 </table>
 

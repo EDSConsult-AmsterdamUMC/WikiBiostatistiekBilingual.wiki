@@ -48,7 +48,7 @@ Stel we vergelijken of de diagnose "bandletsel" na kneuzing van de enkel op basi
 </tr>
 </table>
 
-In dit geval zijn de proporties 161/200 en 159/200 zeer vergelijkbaar en concludeert de McNemar toets dat beide methodes evenvaak bandletsel aanwijzen (p=0.64).
+In dit geval zijn de proporties 161/200 en 159/200 zeer vergelijkbaar en concludeert de McNemar toets dat beide methodes evenvaak bandletsel aanwijzen (p=0,64).
 
 ## Kan ik de McNemar gebruiken bij het vergelijken van sens en spec van twee testen uitgevoerd bij dezelfde patienten ?
 

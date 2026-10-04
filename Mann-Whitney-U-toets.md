@@ -39,13 +39,13 @@ Voorbeeld van het gebruik van de Mann-Whitney U toets:
   <td>Number of lesions treated</td>
   <td align="center">4 [2;5]</td>
   <td align="center">3 [1;4]</td>
-  <td align="center">0.45</td>
+  <td align="center">0,45</td>
 </tr>
 <tr>
   <td>Stent length (cm)</td>
-  <td align="center">2.2 [1.8;4.0]</td>
-  <td align="center">2.5 [1.7;3.8]</td>
-  <td align="center">0.33</td>
+  <td align="center">2,2 [1,8;4,0]</td>
+  <td align="center">2,5 [1,7;3,8]</td>
+  <td align="center">0,33</td>
 </tr>
 <tr>
   <td colspan="4" rowspan="2">*Variables are denoted as median [inter quartile range]. **Group differences were tested with the Mann-Whitney U test.</td>

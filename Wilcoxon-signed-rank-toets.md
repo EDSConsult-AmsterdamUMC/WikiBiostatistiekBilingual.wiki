@@ -34,7 +34,7 @@ Voorbeeld van het gebruik van de Wilcoxon signed-rank toets:
   <td>CT measurement</td>
   <td align="center">1004 [565;1222]</td>
   <td align="center">1114 [668;1485]</td>
-  <td align="center">0.03</td>
+  <td align="center">0,03</td>
 </tr>
 <tr>
   <td colspan="4" rowspan="2">*Variables are denoted as median [inter quartile range]. **Differences between the two scans were tested with the Wilcoxon signed-rank test.</td>

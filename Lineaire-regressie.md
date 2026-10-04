@@ -46,7 +46,7 @@ $Y$ is de afhankelijke, uitkomstvariabele; $X$ de onafhankelijke voorspeller; en
 
 ## Hoe interpreteer ik mijn SPSS output bij gebruik van een enkelvoudig lineair model?
 
-Stel dat in een steekproef van n=25 de [Pearson’s correlatie](Correlatie) tussen de leeftijd van proefpersonen en hun lichaamsvetpercentage 0.81 is. We willen deze samenhang echter niet alleen beschrijven, maar op basis van de leeftijd van de persoon nu ook een voorspelling doen over zijn of haar lichaamsvetpercentage. Als we in [SPSS](Statistische-software#spss) in de schermen van de module Linear Regression de variabelen ‘vetpercentage’ als afhankelijke (*dependent*) variabele opgeven, en de variabele leeftijd als onafhankelijke (*independent*),  dan zullen de volgende tabellen worden gegenereerd: Model Summary, ANOVA en Coeficients. NB: in de hierna volgende voorbeelden worden sommige SPSS tabellen in verkorte vorm weergegeven.
+Stel dat in een steekproef van n=25 de [Pearson’s correlatie](Correlatie) tussen de leeftijd van proefpersonen en hun lichaamsvetpercentage 0,81 is. We willen deze samenhang echter niet alleen beschrijven, maar op basis van de leeftijd van de persoon nu ook een voorspelling doen over zijn of haar lichaamsvetpercentage. Als we in [SPSS](Statistische-software#spss) in de schermen van de module Linear Regression de variabelen ‘vetpercentage’ als afhankelijke (*dependent*) variabele opgeven, en de variabele leeftijd als onafhankelijke (*independent*),  dan zullen de volgende tabellen worden gegenereerd: Model Summary, ANOVA en Coeficients. NB: in de hierna volgende voorbeelden worden sommige SPSS tabellen in verkorte vorm weergegeven.
 
 <table>
 <tr>
@@ -61,10 +61,10 @@ Stel dat in een steekproef van n=25 de [Pearson’s correlatie](Correlatie) tuss
 </tr>
 <tr>
   <td align="left">1</td>
-  <td align="right" style="background:#faecc8">.821</td>
-  <td align="right" style="background:#faecc8">.659</td>
-  <td align="right">.645</td>
-  <td align="right">6.3898</td>
+  <td align="right" style="background:#faecc8">,821</td>
+  <td align="right" style="background:#faecc8">,659</td>
+  <td align="right">,645</td>
+  <td align="right">6,3898</td>
 </tr>
 </table>
 
@@ -185,9 +185,9 @@ Stel dat we bij 100 kinderen een onderzoek doen naar de relatie tussen gewicht e
 </tr>
 <tr>
   <td align="left">1</td>
-  <td align="right">.564</td>
-  <td align="right">.318</td>
-  <td align="right" style="background:#faecc8">.297</td>
+  <td align="right">,564</td>
+  <td align="right">,318</td>
+  <td align="right" style="background:#faecc8">,297</td>
 </tr>
 </table>
 a. Adjusted R square betekent dat bij berekening van de verklaarde variantie rekening is gehouden met het aantal verklarende variabelen in het model.
@@ -320,7 +320,7 @@ Dan is dit, gebruikmakend van de rekenregels, gelijk aan:
 
 > cortisol = exp(intercept + B*X)*exp(B) 
 
-Nu is het gearceerde gedeelte van bovenstaande vergelijking precies gelijk aan de cortisolwaarde op het "beginpunt", dus inderdaad: een unit extra X geeft vermenigvuldiging van de cortisolwaarde met de factor exp(B). En ook inderdaad: indien de exp(B) = 0.97, dan geeft vermenigvuldiging hiermee een afname van 3%.
+Nu is het gearceerde gedeelte van bovenstaande vergelijking precies gelijk aan de cortisolwaarde op het "beginpunt", dus inderdaad: een unit extra X geeft vermenigvuldiging van de cortisolwaarde met de factor exp(B). En ook inderdaad: indien de exp(B) = 0,97, dan geeft vermenigvuldiging hiermee een afname van 3%.
 
 Je interpretatie was dus juist. (In het bovenstaande ben ik er wel vanuit gegaan dat de cortisolwaardes met de natuurlijke logaritme getransformeerd zijn en niet bijvoorbeeld met een 10log).
 

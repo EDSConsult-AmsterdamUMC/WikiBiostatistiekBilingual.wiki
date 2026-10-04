@@ -145,7 +145,7 @@ Dit artikel van Sullivan et al. [<a href="#ref-Sullivan2004">17</a>] kan je daar
 
 *Wij analyseren de verschillen in uitkomst (success rate) tussen twee operaties. We hebben eerst een aantal factoren los getest op invloed op success rate. Daarna de significante factoren overgebracht naar een multivariabele logistische regressie. Is dit een goede methodiek?* 
 
-Bij dergelijke 'univariabele preselectie' is het methodologisch te prefereren om niet alleen variabelen die significant zijn in de univariabele analyse door te schuiven naar multivariabele, maar daarbij een meer coulante p-waarde aan te houden (bijv variabelen met univariabele p<0.20 of zelfs p<0.50 (Steyerberg volgens Babyak)).
+Bij dergelijke 'univariabele preselectie' is het methodologisch te prefereren om niet alleen variabelen die significant zijn in de univariabele analyse door te schuiven naar multivariabele, maar daarbij een meer coulante p-waarde aan te houden (bijv variabelen met univariabele p<0,20 of zelfs p<0,50 (Steyerberg volgens Babyak)).
 
 ## Hoe kies ik welke variabelen ik in mijn model moet meenemen?
 

@@ -15,7 +15,7 @@ Een interimanalyse is een tussentijdse analyse van de studie data.
 *Kloppen mijn overwegingen?*
 
 Je overwegingen kloppen:
-Het probleem van het verliezen van power bij een interimanalyse zit 'm erin dat je dan op twee momenten (tijdens interim en tijdens eindanalyse) een "false positive" kans van 0.05 accepteert. Samen telt dit op tot een grotere kans om de nulhypothese onterecht te verwerpen. Een verantwoorde manier om toch een interimanalyse te kunnen doen zou in het geval van een positieve uitkomst gaan richting het kleiner maken van de p-waarde. In het geval van een negatieve uitkomst is de afweging gecompliceerder. Je houdt het probleem dat je studie niet [gepowered](Poweranalyse) is op dit aantal personen.
+Het probleem van het verliezen van power bij een interimanalyse zit 'm erin dat je dan op twee momenten (tijdens interim en tijdens eindanalyse) een "false positive" kans van 0,05 accepteert. Samen telt dit op tot een grotere kans om de nulhypothese onterecht te verwerpen. Een verantwoorde manier om toch een interimanalyse te kunnen doen zou in het geval van een positieve uitkomst gaan richting het kleiner maken van de p-waarde. In het geval van een negatieve uitkomst is de afweging gecompliceerder. Je houdt het probleem dat je studie niet [gepowered](Poweranalyse) is op dit aantal personen.
 Je bias overweging klopt ook. Stel er wordt nu naar buiten gebracht dat de ene behandeling beter werkt dan de ander, dan kan dat via allerlei biasmechanismes de volgende inclusies beinvloeden (self-fulfilling prophecy, niet volledige inzet) etc.
 
 ## Referenties

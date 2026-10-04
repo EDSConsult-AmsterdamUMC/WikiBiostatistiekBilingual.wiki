@@ -280,9 +280,9 @@ coefficients</td>
 </tr>
 <tr>
   <td style="background:#faecc8" align="left">Height</td>
-  <td align="right" style="background:#faecc8">-,031</td>
+  <td align="right" style="background:#faecc8">-.031</td>
   <td align="right">.172</td>
-  <td align="right">-,181</td>
+  <td align="right">-.181</td>
   <td align="right">.857</td>
 </tr>
 <tr>

@@ -35,11 +35,11 @@ Stel je wilt testen of het aantal kinderen per gezin gelijk is in Nederland, Bel
 </tr>
 <tr>
   <td>Family size</td>
-  <td align="center">1.8 (1.1 ; 3.4)</td>
-  <td align="center">1.6 (0.9 ; 4.1)</td>
-  <td align="center">2.2 (1.2 ; 4.2)</td>
-  <td align="center">2.1 (1.5 ; 3.6)</td>
-  <td align="center">0.12</td>
+  <td align="center">1,8 (1,1 ; 3,4)</td>
+  <td align="center">1,6 (0,9 ; 4,1)</td>
+  <td align="center">2,2 (1,2 ; 4,2)</td>
+  <td align="center">2,1 (1,5 ; 3,6)</td>
+  <td align="center">0,12</td>
 </tr>
 <tr>
   <td colspan="6" rowspan="2">*Variables are denoted as median (25%th quartile ; 75%th quartile). **Group differences were tested with Kruskal Wallis.</td>

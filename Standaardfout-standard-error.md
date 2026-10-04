@@ -29,7 +29,7 @@ $\frac{mean_2-mean_1}{mean_1} = e^{ln(\frac{mean_2}{mean_1})} - 1$
 
 De standard error van de schatting van een standaarddeviatie kan berekend worden als: 
 
-$SE_s = \frac {s}{\sqrt{2*(n-1)}}$ **≈** $0.71 *  SE_{mean}$,
+$SE_s = \frac {s}{\sqrt{2*(n-1)}}$ **≈** $0\text{,}71 *  SE_{mean}$,
 
 waarbij s de sample standaarddeviatie en n het aantal waarnemingen. Zie ook deze [tutorial](http://www.minerazzi.com/tutorials/a-tutorial-on-standard-errors.pdf) en het paper van [Harding et al. 2014](https://www.tqmp.org/RegularArticles/vol10-2/p107/p107.pdf).
 

@@ -34,7 +34,7 @@ Laten we ervan uitgaan dat we in een grootschalige, placebogecontroleerde klinis
 
 Het RR wordt berekend door:
 
-(a/(a+b)) / (c/(c+d)) = (182/2221) / (256/2223) = 0.71
+(a/(a+b)) / (c/(c+d)) = (182/2221) / (256/2223) = 0,71
 
 Men deelt dus de kans op het optreden van sterfte in de behandelgroep door de kans op het optreden van sterfte in de placebogroep. Anders geformuleerd; het RR drukt de verhouding uit tussen de sterfte incidentie onder patiënten die wel of niet behandeld zijn. RR < 1 betekent in dit voorbeeld een gunstig behandeleffect, een RR > 1 een ongunstig effect. Met andere woorden: statine reduceert de kans op sterfte met een factor 0,71. De associatie tussen behandeling en uitkomst blijkt ook significant te zijn: p < 0,001 ([Chi-kwadraat toets](Chi-kwadraat-toets)).
 
@@ -138,7 +138,7 @@ NB: Het heeft geen zin bij de [diagnostische OR](Associatiematen-2x2-tabel#hoe-w
 
 *Ik heb altijd geleerd dat odds ratio's niet geïnterpreteerd mogen worden als risico's. In dit [artikel uit de Lancet](http://www.ncbi.nlm.nih.gov/pubmed/24581683), zoeken ze naar een verband tussen verpleging (aantal per patiënten / opleiding) en ziekenhuissterfte. Daar eindigen ze uiteindelijk met odds ratio's (1.068 en 0.929) waaruit ze concluderen dat het een stap ophogen van de ene een toename van 7% in mortaliteit oplevert en een toename van de andere een afname van mortaliteit oplevert van 7%. Waarom mag je hier de OR wel interpreteren als een risico waarde?*
 
-Je hebt gelijk, een OR van 1.068 betekent dat de odds op mortaliteit 7% hoger is en niet dat sec het risico op mortaliteet 7% hoger is. Echter, wanneer prevalentie laag is (weinig mortaliteit overall), dan zullen de OR en RR erg op elkaar gaan lijken en dan kan de OR ook gebruikt worden als een benadering voor de RR ([Cummings 2009](https://pubmed.ncbi.nlm.nih.gov/19414690/)).
+Je hebt gelijk, een OR van 1,068 betekent dat de odds op mortaliteit 7% hoger is en niet dat sec het risico op mortaliteet 7% hoger is. Echter, wanneer prevalentie laag is (weinig mortaliteit overall), dan zullen de OR en RR erg op elkaar gaan lijken en dan kan de OR ook gebruikt worden als een benadering voor de RR ([Cummings 2009](https://pubmed.ncbi.nlm.nih.gov/19414690/)).
 
 ## Aanvullende bronnen
 

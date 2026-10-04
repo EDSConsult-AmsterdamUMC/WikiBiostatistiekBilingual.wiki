@@ -29,7 +29,7 @@ Let wel op: sommige journals zijn heel streng op overlappende informatie in de t
 
 *Wat kan ik het beste rapporteren?*
 
-In het algemeen is afronden ok, alleen als er dan 0.00 uitkomt is onduidelijk of dit bijv is 0.004 of 0.0000000000000000000000000000001 is. Het beste kun je zo'n getal rapporteren met meer cijfers achter de komma (0.004), of met bijvoorbeeld <0.001 wanneer er nog steeds nullen zijn op 3 cijfers achter de komma.
+In het algemeen is afronden ok, alleen als er dan 0,00 uitkomt is onduidelijk of dit bijv is 0,004 of 0,0000000000000000000000000000001 is. Het beste kun je zo'n getal rapporteren met meer cijfers achter de komma (0,004), of met bijvoorbeeld <0,001 wanneer er nog steeds nullen zijn op 3 cijfers achter de komma.
 
 ## Richtlijnen
 
