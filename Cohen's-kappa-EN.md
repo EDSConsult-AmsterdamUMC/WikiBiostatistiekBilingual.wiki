@@ -50,14 +50,14 @@ Let's assume that we want to determine whether nurses can reliably assess the pu
 <tr>
   <td rowspan="2">rater 2</td>
   <td>absent</td>
-  <td style="background:#faecc8"><mark>20</mark></td>
+  <td style="background:#faecc8">20</td>
   <td>15</td>
   <td>35</td>
 </tr>
 <tr>
   <td>present</td>
   <td>10</td>
-  <td style="background:#faecc8"><mark>55</mark></td>
+  <td style="background:#faecc8">55</td>
   <td>65</td>
 </tr>
 <tr>
@@ -88,14 +88,14 @@ The observed agreement between the two ratings here is 75 / 100 = 75%. This perc
 <tr>
   <td rowspan="2">rater 2</td>
   <td>absent</td>
-  <td style="background:#faecc8"><mark>10.5</mark></td>
+  <td style="background:#faecc8">10.5</td>
   <td>&nbsp;</td>
   <td>35</td>
 </tr>
 <tr>
   <td>present</td>
   <td>&nbsp;</td>
-  <td style="background:#faecc8"><mark>45.5</mark></td>
+  <td style="background:#faecc8">45.5</td>
   <td>65</td>
 </tr>
 <tr>

@@ -48,14 +48,14 @@ Laten we ervan uitgaan dat we willen nagaan of verpleegkundigen de pupilreflexen
 <tr>
   <td rowspan="2">beoordelaar 2</td>
   <td>afwezig</td>
-  <td style="background:#faecc8"><mark>20</mark></td>
+  <td style="background:#faecc8">20</td>
   <td>15</td>
   <td>35</td>
 </tr>
 <tr>
   <td>aanwezig</td>
   <td>10</td>
-  <td style="background:#faecc8"><mark>55</mark></td>
+  <td style="background:#faecc8">55</td>
   <td>65</td>
 </tr>
 <tr>
@@ -86,14 +86,14 @@ De geobserveerde overeenkomst tussen beide beoordelingen is hier 75 / 100 = 75%.
 <tr>
   <td rowspan="2">beoordelaar 2</td>
   <td>afwezig</td>
-  <td style="background:#faecc8"><mark>10.5</mark></td>
+  <td style="background:#faecc8">10.5</td>
   <td>&nbsp;</td>
   <td>35</td>
 </tr>
 <tr>
   <td>aanwezig</td>
   <td>&nbsp;</td>
-  <td style="background:#faecc8"><mark>45.5</mark></td>
+  <td style="background:#faecc8">45.5</td>
   <td>65</td>
 </tr>
 <tr>

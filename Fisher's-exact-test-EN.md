@@ -39,14 +39,14 @@ Example of a classic 2x2 table:
 </tr>
 <tr>
   <td>Men</td>
-  <td align="right" style="background:#faecc8"><mark>0</mark></td>
-  <td align="right" style="background:#faecc8"><mark>10</mark></td>
+  <td align="right" style="background:#faecc8">0</td>
+  <td align="right" style="background:#faecc8">10</td>
   <td align="right">10</td>
 </tr>
 <tr>
   <td>Women</td>
-  <td align="right" style="background:#faecc8"><mark>12</mark></td>
-  <td align="right" style="background:#faecc8"><mark>2</mark></td>
+  <td align="right" style="background:#faecc8">12</td>
+  <td align="right" style="background:#faecc8">2</td>
   <td align="right">14</td>
 </tr>
 <tr>
