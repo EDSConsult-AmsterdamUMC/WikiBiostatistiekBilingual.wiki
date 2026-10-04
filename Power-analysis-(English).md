@@ -203,7 +203,7 @@ it to all 2 by 2 tables since the correction gives a better approximation to the
 distribution. (Garson, G. David, 2009).
 We here accept that our study is not powered on finding a difference smaller than 15%
 between groups. Anticipating on a 10% attrition rate and keeping our initial assumptions
-for the difference in proportions, we decide to include 135 (121/0.9 = 134,44) persons per
+for the difference in proportions, we decide to include 135 (121/0.9 = 134.44) persons per
 group, or 270 in total.
 
 ## Software
